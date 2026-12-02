@@ -1,0 +1,1344 @@
+{
+  "generated_at": "2026-12-02T22:41:10.220Z",
+  "account": "ankelkoss",
+  "status": "complete",
+  "repository_analysis": {
+    "public_repositories_reviewed": 106,
+    "selected_repositories": 67,
+    "previously_existing_forks": 1,
+    "new_forks_created": 66,
+    "unavailable_selected_repositories": 0
+  },
+  "git_integrity": {
+    "forks_verified": 67,
+    "upstream_branches_verified": 160,
+    "upstream_tags_verified": 76,
+    "missing_refs": 0,
+    "divergent_refs_left_untouched": 0,
+    "special_author_branch": {
+      "repository": "ankelkoss/ROG-Map",
+      "ref": "refs/heads/neural_mapping",
+      "sha": "ebe0e9b44847a6c14570618a6aabda0883c7d661"
+    },
+    "audit": [
+      {
+        "source": "hku-mars/BALM",
+        "target": "ankelkoss/BALM",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 2,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/BDM",
+        "target": "ankelkoss/BDM",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/btc_descriptor",
+        "target": "ankelkoss/btc_descriptor",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/D-Map",
+        "target": "ankelkoss/D-Map",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/DALIO",
+        "target": "ankelkoss/DALIO",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/decentralized_loam",
+        "target": "ankelkoss/decentralized_loam",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 2,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/FAST_LIO",
+        "target": "ankelkoss/FAST_LIO",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 2,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/FAST-Calib",
+        "target": "ankelkoss/FAST-Calib",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 2,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/FAST-LIVO",
+        "target": "ankelkoss/FAST-LIVO",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/FAST-LIVO-RS",
+        "target": "ankelkoss/FAST-LIVO-RS",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/FAST-LIVO2",
+        "target": "ankelkoss/FAST-LIVO2",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/GS-SDF",
+        "target": "ankelkoss/GS-SDF",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 2,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/HBA",
+        "target": "ankelkoss/HBA",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/iBTC",
+        "target": "ankelkoss/iBTC",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/ikd-Tree",
+        "target": "ankelkoss/ikd-Tree",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 2,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 3,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/IKFoM",
+        "target": "ankelkoss/IKFoM",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 2,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/ImMesh",
+        "target": "ankelkoss/ImMesh",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/LAMM",
+        "target": "ankelkoss/LAMM",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/lidar_car_platfrom",
+        "target": "ankelkoss/lidar_car_platfrom",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/LiDAR_IMU_Init",
+        "target": "ankelkoss/LiDAR_IMU_Init",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/LIV_handhold_2",
+        "target": "ankelkoss/LIV_handhold_2",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/livox_camera_calib",
+        "target": "ankelkoss/livox_camera_calib",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/Livox_handheld",
+        "target": "ankelkoss/Livox_handheld",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/loam_livox",
+        "target": "ankelkoss/loam_livox",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/LTAOM",
+        "target": "ankelkoss/LTAOM",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/M-detector",
+        "target": "ankelkoss/M-detector",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/M2Mapping",
+        "target": "ankelkoss/M2Mapping",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/mapping_eval",
+        "target": "ankelkoss/mapping_eval",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/MARSIM",
+        "target": "ankelkoss/MARSIM",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 4,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 2,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/Mesh-Learner",
+        "target": "ankelkoss/Mesh-Learner",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/mlcc",
+        "target": "ankelkoss/mlcc",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/multi_lidar_calib",
+        "target": "ankelkoss/multi_lidar_calib",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/MultiMap",
+        "target": "ankelkoss/MultiMap",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/Point-LIO",
+        "target": "ankelkoss/Point-LIO",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 2,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/PULSAR",
+        "target": "ankelkoss/PULSAR",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/r2live",
+        "target": "ankelkoss/r2live",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/r3live",
+        "target": "ankelkoss/r3live",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/ROG-Map",
+        "target": "ankelkoss/ROG-Map",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/SLAM-HKU-MaRS-LAB",
+        "target": "ankelkoss/SLAM-HKU-MaRS-LAB",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/slope_inspection",
+        "target": "ankelkoss/slope_inspection",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/SpaRV",
+        "target": "ankelkoss/SpaRV",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/STD",
+        "target": "ankelkoss/STD",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/SUPER-Hardware",
+        "target": "ankelkoss/SUPER-Hardware",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/Swarm-LIO2",
+        "target": "ankelkoss/Swarm-LIO2",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/UMI-3D",
+        "target": "ankelkoss/UMI-3D",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/Voxel-SLAM",
+        "target": "ankelkoss/Voxel-SLAM",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "hku-mars/VoxelMap",
+        "target": "ankelkoss/VoxelMap",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "jianhengLiu/gsplat",
+        "target": "ankelkoss/gsplat",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 68,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 21,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "jianhengLiu/gsplat_cpp",
+        "target": "ankelkoss/gsplat_cpp",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 2,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "jianhengLiu/kaolin",
+        "target": "ankelkoss/kaolin",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 9,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 13,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "jianhengLiu/kaolin_wisp_cpp",
+        "target": "ankelkoss/kaolin_wisp_cpp",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "jianhengLiu/llog",
+        "target": "ankelkoss/llog",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "jianhengLiu/nerfacc",
+        "target": "ankelkoss/nerfacc",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 7,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 29,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "jianhengLiu/nerfacc_cpp",
+        "target": "ankelkoss/nerfacc_cpp",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "jianhengLiu/ply_utils",
+        "target": "ankelkoss/ply_utils",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "jianhengLiu/simple-knn",
+        "target": "ankelkoss/simple-knn",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "jianhengLiu/tcnn_binding",
+        "target": "ankelkoss/tcnn_binding",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "lawrence-cn/PULSAR_PX4",
+        "target": "ankelkoss/PULSAR_PX4",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "Physical-Intelligence-Laboratory/UMI-3D-Dataset",
+        "target": "ankelkoss/UMI-3D-Dataset",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "Physical-Intelligence-Laboratory/UMI-3D-Hardware",
+        "target": "ankelkoss/UMI-3D-Hardware",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "xuankuzcr/LIV_handhold",
+        "target": "ankelkoss/LIV_handhold",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "xuankuzcr/Global-LVBA",
+        "target": "ankelkoss/Global-LVBA",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "ziv-lin/livox_ros_driver_for_R2LIVE",
+        "target": "ankelkoss/livox_ros_driver_for_R2LIVE",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "ziv-lin/My_solidworks",
+        "target": "ankelkoss/My_solidworks",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "ziv-lin/r3live_dataset",
+        "target": "ankelkoss/r3live_dataset",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "ziv-lin/r3live_preview",
+        "target": "ankelkoss/r3live_preview",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "ziv-lin/rxlive_handheld",
+        "target": "ankelkoss/rxlive_handheld",
+        "status": "audited",
+        "branches": {
+          "upstream_count": 1,
+          "created": [],
+          "divergent_untouched": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "created": [],
+          "divergent_untouched": []
+        }
+      },
+      {
+        "source": "jianhengLiu/ROG-Map",
+        "target": "ankelkoss/ROG-Map",
+        "status": "author-branch-present",
+        "ref": "refs/heads/neural_mapping",
+        "source_sha": "ebe0e9b44847a6c14570618a6aabda0883c7d661",
+        "target_sha": "ebe0e9b44847a6c14570618a6aabda0883c7d661"
+      }
+    ]
+  },
+  "ancillary_checks": {
+    "repositories_with_git_lfs": 0,
+    "populated_wikis_found": 0,
+    "selected_repositories_with_unique_submodule_or_hardware_dependencies": 11
+  },
+  "releases": {
+    "target_releases_verified": 9,
+    "urls": [
+      "https://github.com/ankelkoss/LiDAR_IMU_Init/releases/tag/v1.0",
+      "https://github.com/ankelkoss/loam_livox/releases/tag/V1.0.0",
+      "https://github.com/ankelkoss/M-detector/releases/tag/FAST_LIO",
+      "https://github.com/ankelkoss/MARSIM/releases/tag/high_res_maps",
+      "https://github.com/ankelkoss/MARSIM/releases/tag/low_res_maps",
+      "https://github.com/ankelkoss/r3live/releases/tag/R3LIVE_V1.0",
+      "https://github.com/ankelkoss/UMI-3D/releases/tag/v0.1.0",
+      "https://github.com/ankelkoss/UMI-3D-Hardware/releases/tag/v0.1.0",
+      "https://github.com/ankelkoss/r3live_dataset/releases/tag/r3live-dataset-archive-2026-12-02"
+    ]
+  },
+  "archived_materials": {
+    "unique_source_files": 35,
+    "original_payload_bytes": 65002765236,
+    "uploaded_release_asset_bytes_including_manifests": 65002779350,
+    "marsim": {
+      "files": 20,
+      "original_bytes": 9143916443,
+      "release_assets": 40,
+      "all_sizes_match": true,
+      "all_sha256_match": true,
+      "files_detail": [
+        {
+          "tag": "high_res_maps",
+          "name": "common_forest_005.pcd",
+          "size_bytes": 1021879508,
+          "sha256": "027e7da18f5e3cc384658715869f04883de62926e985f3bd028f7d9d54f59bc2",
+          "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/common_forest_005.pcd"
+        },
+        {
+          "tag": "high_res_maps",
+          "name": "complex_forest_005.pcd",
+          "size_bytes": 449380203,
+          "sha256": "dfbd04b584a6cffb6b579f36be1538f62f0764666e2288272ec41e6f2acd6e3f",
+          "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/complex_forest_005.pcd"
+        },
+        {
+          "tag": "high_res_maps",
+          "name": "complex_parking_garage_001.pcd",
+          "size_bytes": 1464910916,
+          "sha256": "fabf3333a1634730177abe2f891f68d1f31ed7708d75730de26debdf338651e8",
+          "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/complex_parking_garage_001.pcd"
+        },
+        {
+          "tag": "high_res_maps",
+          "name": "historical_building_001.pcd",
+          "size_bytes": 2090207978,
+          "sha256": "1ef8556e307599fd3b4581dcd1c99ed39b1803d8bcf5ad44823feb09f2a8aa1d",
+          "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/historical_building_001.pcd"
+        },
+        {
+          "tag": "high_res_maps",
+          "name": "indoor1_001.pcd",
+          "size_bytes": 636894140,
+          "sha256": "46569d0b961ad2b01f13a89971e802fc8b504fe517be5d925604e498035130a2",
+          "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/indoor1_001.pcd"
+        },
+        {
+          "tag": "high_res_maps",
+          "name": "indoor2_001.pcd",
+          "size_bytes": 728142164,
+          "sha256": "c2711cf19bf866bf796e5958fc531c1a4899a74647b1bddff99d31cea7046b2d",
+          "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/indoor2_001.pcd"
+        },
+        {
+          "tag": "high_res_maps",
+          "name": "indoor3_001.pcd",
+          "size_bytes": 736934170,
+          "sha256": "268616284b6490c8b3356927d646d7c952a4c36cf813fb2555cd8037afb68b4c",
+          "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/indoor3_001.pcd"
+        },
+        {
+          "tag": "high_res_maps",
+          "name": "large_office_001.pcd",
+          "size_bytes": 1225583198,
+          "sha256": "ba0c601533ea1f48cd46bd004d303bda7703e09cb578e700f2abe08bb7e675f8",
+          "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/large_office_001.pcd"
+        },
+        {
+          "tag": "high_res_maps",
+          "name": "simple_parking_garage_001.pcd",
+          "size_bytes": 585044022,
+          "sha256": "8381a83ad6fc3adb55fc8fa524a3eb453d48e1f2e571e9a5cb535d969ef31f10",
+          "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/simple_parking_garage_001.pcd"
+        },
+        {
+          "tag": "high_res_maps",
+          "name": "small_forest_002.pcd",
+          "size_bytes": 36519176,
+          "sha256": "8245c509b0957c1a4ab7a228609da8ec481f9d4d5dd62b067cec2d559fa0811b",
+          "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/small_forest_002.pcd"
+        },
+        {
+          "tag": "low_res_maps",
+          "name": "common_forest_01.pcd",
+          "size_bytes": 46398991,
+          "sha256": "61408bbd8b7d4a41789dfe7cdbcddf80ae4d408a927d69a535a5bc4975901800",
+          "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/common_forest_01.pcd"
+        },
+        {
+          "tag": "low_res_maps",
+          "name": "complex_forest_01.pcd",
+          "size_bytes": 61138945,
+          "sha256": "12c2d62888719be20c36cceb0d12899d721732503bcd23322783677b7d5e5c64",
+          "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/complex_forest_01.pcd"
+        },
+        {
+          "tag": "low_res_maps",
+          "name": "complex_parking_garage_01.pcd",
+          "size_bytes": 16743928,
+          "sha256": "6dad717534771e98efb6264730c53b4e3d55d843df7131a7f5f81054c176e951",
+          "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/complex_parking_garage_01.pcd"
+        },
+        {
+          "tag": "low_res_maps",
+          "name": "historical_building_01.pcd",
+          "size_bytes": 13117212,
+          "sha256": "b712e6c678fd3257a776267f0be1ee1cac8fb11f93ae03d9706c6bded8b8e1d7",
+          "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/historical_building_01.pcd"
+        },
+        {
+          "tag": "low_res_maps",
+          "name": "indoor1_01.pcd",
+          "size_bytes": 4312936,
+          "sha256": "50c5865e81a2a106e6825536dbefed37ebdbfd896221f357cdbc68a670aa0c3b",
+          "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/indoor1_01.pcd"
+        },
+        {
+          "tag": "low_res_maps",
+          "name": "indoor2_01.pcd",
+          "size_bytes": 5232880,
+          "sha256": "813583c87cfaacd4a70b2eb544784be0c8d6a6f02bd9018e2b76cbf989812abc",
+          "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/indoor2_01.pcd"
+        },
+        {
+          "tag": "low_res_maps",
+          "name": "indoor3_01.pcd",
+          "size_bytes": 5640172,
+          "sha256": "e839b07233db3198d62e578361142dc5c8a40945ecab3552097527956ff6d7c3",
+          "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/indoor3_01.pcd"
+        },
+        {
+          "tag": "low_res_maps",
+          "name": "large_office_01.pcd",
+          "size_bytes": 7032034,
+          "sha256": "65ecc28cebed1142ac36bec4f5ade6f330b278c43e7f7b106d6dda0f2139c94e",
+          "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/large_office_01.pcd"
+        },
+        {
+          "tag": "low_res_maps",
+          "name": "simple_parking_garage_01.pcd",
+          "size_bytes": 3712360,
+          "sha256": "c46c80544a716d2a88f7d48b5a408ba73d5e9840c929b8a1e85e26df8628c4cf",
+          "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/simple_parking_garage_01.pcd"
+        },
+        {
+          "tag": "low_res_maps",
+          "name": "small_forest_01.pcd",
+          "size_bytes": 5091510,
+          "sha256": "4efc2ce35c6a21f83769c873a00c3a45b810573a9824e770b8a784dea56b14f1",
+          "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/small_forest_01.pcd"
+        }
+      ]
+    },
+    "m_detector": {
+      "files": 1,
+      "original_bytes": 238366,
+      "name": "FAST_LIO.zip",
+      "sha256": "b8a81e567b0949447ff0ea73ae519fe5fd494340fd83c0f00e49dcb6f9f30954",
+      "verified": true,
+      "url": "https://github.com/ankelkoss/M-detector/releases/download/FAST_LIO/FAST_LIO.zip"
+    },
+    "r3live_dataset": {
+      "license": "CC BY-NC-SA 4.0",
+      "files": 14,
+      "original_bytes": 55858610427,
+      "release_assets": 96,
+      "all_files_valid": true,
+      "release": "https://github.com/ankelkoss/r3live_dataset/releases/tag/r3live-dataset-archive-2026-12-02",
+      "workflow_run": "https://github.com/ankelkoss/r3live_dataset/actions/runs/46978477734",
+      "files_detail": [
+        {
+          "name": "degenerate_seq_00.bag",
+          "mode": "split",
+          "size_bytes": 2107462208,
+          "sha256": "cfe55bb7e72627d6b547732c5aa305c7b8ac64874c8d3b82e81e4526eef1bcf4",
+          "data_assets": 3
+        },
+        {
+          "name": "degenerate_seq_01.bag",
+          "mode": "split",
+          "size_bytes": 2082174561,
+          "sha256": "7ff6ff1b9e5b6ff9425bbc24d99798febd7dc332cab64abea4e185127e9616f9",
+          "data_assets": 2
+        },
+        {
+          "name": "degenerate_seq_02.bag",
+          "mode": "whole",
+          "size_bytes": 864816525,
+          "sha256": "bd9706b84d1673d9271e9673399a32ebc57787a608437a742af5b8f061f8dfcb",
+          "data_assets": 1
+        },
+        {
+          "name": "hku_campus_seq_00.bag",
+          "mode": "whole",
+          "size_bytes": 1435329021,
+          "sha256": "f425d1197808aca1e4a79c6773cd7934ba5c56d1c4a2e7b181a95397c0b937be",
+          "data_assets": 1
+        },
+        {
+          "name": "hku_campus_seq_01.bag",
+          "mode": "split",
+          "size_bytes": 2171385042,
+          "sha256": "80031a9990e853b6952f08f59847b8be2d05942d0ed4ec975edcd44424d5d647",
+          "data_assets": 3
+        },
+        {
+          "name": "hku_campus_seq_02.bag",
+          "mode": "split",
+          "size_bytes": 2300902065,
+          "sha256": "cc17be4acdfc08b7a8f2692bb748b0f702a4e5fd9a35584920093c188a14b1fa",
+          "data_assets": 3
+        },
+        {
+          "name": "hku_campus_seq_03.bag",
+          "mode": "whole",
+          "size_bytes": 1262219463,
+          "sha256": "f46c44f583525b52167da8b3b00d3c6973e24e4811d62b9bba5e0caebb4f0f0f",
+          "data_assets": 1
+        },
+        {
+          "name": "hku_main_building.bag",
+          "mode": "split",
+          "size_bytes": 8442925822,
+          "sha256": "7654af0fedac0ac4838173bc3dcb4a6fce37bb77cca9c78edb1c69bbf64b18fd",
+          "data_assets": 9
+        },
+        {
+          "name": "hku_park_00.bag",
+          "mode": "whole",
+          "size_bytes": 1786275226,
+          "sha256": "661c561bf341b0a0ac3ed4f37bc371ad886643458fe38e7d173e79ec8a7f95da",
+          "data_assets": 1
+        },
+        {
+          "name": "hku_park_01.bag",
+          "mode": "split",
+          "size_bytes": 2741625851,
+          "sha256": "4803771fac123a67262522bfe6e2b4d98640a4ff35eed001c1c2e2b58f225c64",
+          "data_assets": 3
+        },
+        {
+          "name": "hkust_campus_00.bag",
+          "mode": "split",
+          "size_bytes": 7497026324,
+          "sha256": "ad5aff802dc473b765c49265c8790f07247e107c62dcd10598bb8136a82fe76b",
+          "data_assets": 8
+        },
+        {
+          "name": "hkust_campus_01.bag",
+          "mode": "split",
+          "size_bytes": 8165595367,
+          "sha256": "530344853b38259ad507c11a448c2d9e78c175b931a1e07489fe3ef2975711bc",
+          "data_assets": 8
+        },
+        {
+          "name": "hkust_campus_02.bag",
+          "mode": "split",
+          "size_bytes": 3504316841,
+          "sha256": "781933e457893f9b112316754e39fbea48559353d25cf010b2477750921d74e1",
+          "data_assets": 4
+        },
+        {
+          "name": "hkust_campus_03.bag",
+          "mode": "split",
+          "size_bytes": 11496556111,
+          "sha256": "6a91aeb0a600fee95a4e5632643b8f0f9c8bd2fe09be9b5a5bca990922aeface",
+          "data_assets": 11
+        }
+      ]
+    }
+  },
+  "excluded": {
+    "lidar_imu_init_ceres_asset": {
+      "name": "ceres-solver-2.0.0.zip",
+      "size_bytes": 12069643,
+      "reason": "Common independently available third-party dependency"
+    },
+    "public_datasets_and_libraries": "Not duplicated when independently available",
+    "materials_without_redistribution_permission": "Links and metadata only"
+  },
+  "known_events": [
+    "GitHub fork endpoint secondary rate limit was handled with exponential cooldown and 370-second pacing.",
+    "A legacy owner alias for LIV_handhold returned 401; the fork was created from canonical xuankuzcr/LIV_handhold.",
+    "GitHub Actions had a service incident during the task; final MARSIM and R3LIVE runs completed successfully."
+  ]
+}
+
