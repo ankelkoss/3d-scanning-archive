@@ -1,0 +1,2878 @@
+{
+  "generated_at": "2026-12-02T00:00:00+02:00",
+  "account": "ankelkoss",
+  "repositories": [
+    {
+      "name": "BALM",
+      "source": "hku-mars/BALM",
+      "source_url": "https://github.com/hku-mars/BALM",
+      "fork": "ankelkoss/BALM",
+      "fork_url": "https://github.com/ankelkoss/BALM",
+      "category": "Оптимизация карт",
+      "description_ru": "Эффективная bundle adjustment для согласования LiDAR-карт.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "5dc1bf927fcb65ef17f0e687f553c234d6b17365",
+      "upstream_branches": [
+        {
+          "name": "add-license-1",
+          "target": {
+            "oid": "b842ab7e99f03517afe7be0894b378235f59e303"
+          }
+        },
+        {
+          "name": "master",
+          "target": {
+            "oid": "5dc1bf927fcb65ef17f0e687f553c234d6b17365"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "BDM",
+      "source": "hku-mars/BDM",
+      "source_url": "https://github.com/hku-mars/BDM",
+      "fork": "ankelkoss/BDM",
+      "fork_url": "https://github.com/ankelkoss/BDM",
+      "category": "Картографирование",
+      "description_ru": "Компактная boundary-карта занятости для крупномасштабных сцен.",
+      "license": "GPL-3.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "00bf1707847a0703496872fb9b77d7d1c9876f4b",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "00bf1707847a0703496872fb9b77d7d1c9876f4b"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "btc_descriptor",
+      "source": "hku-mars/btc_descriptor",
+      "source_url": "https://github.com/hku-mars/btc_descriptor",
+      "fork": "ankelkoss/btc_descriptor",
+      "fork_url": "https://github.com/ankelkoss/btc_descriptor",
+      "category": "Loop closure",
+      "description_ru": "Дескриптор BTC для распознавания мест по 3D-облакам точек.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "742af157036144edad9a8350330c0158ea1a40d5",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "742af157036144edad9a8350330c0158ea1a40d5"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "D-Map",
+      "source": "hku-mars/D-Map",
+      "source_url": "https://github.com/hku-mars/D-Map",
+      "fork": "ankelkoss/D-Map",
+      "fork_url": "https://github.com/ankelkoss/D-Map",
+      "category": "Картографирование",
+      "description_ru": "Высокодетальная карта занятости для современных LiDAR.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "44680dba4c370534ee867eff90ad25daae88c232",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "44680dba4c370534ee867eff90ad25daae88c232"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "DALIO",
+      "source": "hku-mars/DALIO",
+      "source_url": "https://github.com/hku-mars/DALIO",
+      "fork": "ankelkoss/DALIO",
+      "fork_url": "https://github.com/ankelkoss/DALIO",
+      "category": "SLAM и одометрия",
+      "description_ru": "LIO с распознаванием геометрического вырождения; особенно полезен в тоннелях и коридорах.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "7956787c48513d1057b6321b6cc343e6283427b3",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "7956787c48513d1057b6321b6cc343e6283427b3"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "decentralized_loam",
+      "source": "hku-mars/decentralized_loam",
+      "source_url": "https://github.com/hku-mars/decentralized_loam",
+      "fork": "ankelkoss/decentralized_loam",
+      "fork_url": "https://github.com/ankelkoss/decentralized_loam",
+      "category": "SLAM и одометрия",
+      "description_ru": "Децентрализованные калибровка, локализация и картографирование несколькими LiDAR.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "b8c42cd250b13705c73e535038f204475abc215e",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "b8c42cd250b13705c73e535038f204475abc215e"
+          }
+        },
+        {
+          "name": "master",
+          "target": {
+            "oid": "7789808d5d37a60d96517aafc482c4febdb972e0"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "FAST_LIO",
+      "source": "hku-mars/FAST_LIO",
+      "source_url": "https://github.com/hku-mars/FAST_LIO",
+      "fork": "ankelkoss/FAST_LIO",
+      "fork_url": "https://github.com/ankelkoss/FAST_LIO",
+      "category": "SLAM и одометрия",
+      "description_ru": "Быстрая и устойчивая LiDAR-inertial odometry, базовая технология семейства HKU‑MARS.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "7cc4175de6f8ba2edf34bab02a42195b141027e9",
+      "upstream_branches": [
+        {
+          "name": "ROS2",
+          "target": {
+            "oid": "cc3c9e8b1469b33b8072764d6db2348ed6dc597f"
+          }
+        },
+        {
+          "name": "main",
+          "target": {
+            "oid": "7cc4175de6f8ba2edf34bab02a42195b141027e9"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": "[submodule \"include/ikd-Tree\"]\n\tpath = include/ikd-Tree\n\turl = https://github.com/hku-mars/ikd-Tree.git\n\tbranch = fast_lio\n",
+      "lfs_rules": null
+    },
+    {
+      "name": "FAST-Calib",
+      "source": "hku-mars/FAST-Calib",
+      "source_url": "https://github.com/hku-mars/FAST-Calib",
+      "fork": "ankelkoss/FAST-Calib",
+      "fork_url": "https://github.com/ankelkoss/FAST-Calib",
+      "category": "Калибровка",
+      "description_ru": "Практическая внешняя калибровка LiDAR–камера.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "1018ecfdf9deda51b91a8a11bd11972a0b159008",
+      "upstream_branches": [
+        {
+          "name": "fast-calib2",
+          "target": {
+            "oid": "ffb4dd49779bafd0cb1e96201474786908f6c2cb"
+          }
+        },
+        {
+          "name": "main",
+          "target": {
+            "oid": "1018ecfdf9deda51b91a8a11bd11972a0b159008"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "FAST-LIVO",
+      "source": "hku-mars/FAST-LIVO",
+      "source_url": "https://github.com/hku-mars/FAST-LIVO",
+      "fork": "ankelkoss/FAST-LIVO",
+      "fork_url": "https://github.com/ankelkoss/FAST-LIVO",
+      "category": "SLAM и одометрия",
+      "description_ru": "Тесно связанная LiDAR–IMU–visual odometry с прямым использованием изображения.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "f7e1af5b10c89ba38c5e2c5e4d458195c58eba6b",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "f7e1af5b10c89ba38c5e2c5e4d458195c58eba6b"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "FAST-LIVO-RS",
+      "source": "hku-mars/FAST-LIVO-RS",
+      "source_url": "https://github.com/hku-mars/FAST-LIVO-RS",
+      "fork": "ankelkoss/FAST-LIVO-RS",
+      "fork_url": "https://github.com/ankelkoss/FAST-LIVO-RS",
+      "category": "SLAM и одометрия",
+      "description_ru": "LIVO с учётом rolling-shutter искажений камеры.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "f9408ebf7181895c963ade92c9ce0ee1c41a3566",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "f9408ebf7181895c963ade92c9ce0ee1c41a3566"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "FAST-LIVO2",
+      "source": "hku-mars/FAST-LIVO2",
+      "source_url": "https://github.com/hku-mars/FAST-LIVO2",
+      "fork": "ankelkoss/FAST-LIVO2",
+      "fork_url": "https://github.com/ankelkoss/FAST-LIVO2",
+      "category": "SLAM и одометрия",
+      "description_ru": "Быстрая LIVO для цветных облаков точек, mesh и нейронной реконструкции.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "0d2c0346107b75b59934975adec9a6eeeb913c64",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "0d2c0346107b75b59934975adec9a6eeeb913c64"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "Global-LVBA",
+      "source": "xuankuzcr/Global-LVBA",
+      "source_url": "https://github.com/xuankuzcr/Global-LVBA",
+      "fork": "ankelkoss/Global-LVBA",
+      "fork_url": "https://github.com/ankelkoss/Global-LVBA",
+      "category": "Оптимизация карт",
+      "description_ru": "Глобальная LiDAR‑visual bundle adjustment после FAST‑LIVO2.",
+      "license": "MIT",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "10493a2b0f695e32db83dde49dad843a4826e090",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "10493a2b0f695e32db83dde49dad843a4826e090"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": "[submodule \"src/SiftGPU\"]\n\tpath = src/SiftGPU\n\turl = https://github.com/pitzer/SiftGPU.git\n",
+      "lfs_rules": null
+    },
+    {
+      "name": "GS-SDF",
+      "source": "hku-mars/GS-SDF",
+      "source_url": "https://github.com/hku-mars/GS-SDF",
+      "fork": "ankelkoss/GS-SDF",
+      "fork_url": "https://github.com/ankelkoss/GS-SDF",
+      "category": "3D-реконструкция",
+      "description_ru": "LiDAR-augmented Gaussian Splatting и neural SDF для геометрически согласованной реконструкции.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "a7372eb911f3d92a0200c6989ba131072622e3fd",
+      "upstream_branches": [
+        {
+          "name": "dev",
+          "target": {
+            "oid": "ece43abc521e2ce7ba9051613c327ee63d89e4f2"
+          }
+        },
+        {
+          "name": "master",
+          "target": {
+            "oid": "a7372eb911f3d92a0200c6989ba131072622e3fd"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "iros2025",
+          "target": {
+            "oid": "9b8586874ebbe2169b67f4539da3e0b1826c05f2"
+          }
+        }
+      ],
+      "releases": [],
+      "submodules": "[submodule \"include/utils/ply_utils\"]\n\tpath = include/utils/ply_utils\n\turl = https://github.com/jianhengLiu/ply_utils.git\n[submodule \"submodules/llog\"]\n\tpath = submodules/llog\n\turl = https://github.com/jianhengLiu/llog.git\n[submodule \"submodules/kaolin_wisp_cpp\"]\n\tpath = submodules/kaolin_wisp_cpp\n\turl = https://github.com/jianhengLiu/kaolin_wisp_cpp.git\n[submodule \"submodules/tcnn_binding\"]\n\tpath = submodules/tcnn_binding\n\turl = https://github.com/jianhengLiu/tcnn_binding.git\n[submodule \"submodules/gsplat_cpp\"]\n\tpath = submodules/gsplat_cpp\n\turl = https://github.com/jianhengLiu/gsplat_cpp.git\n[submodule \"submodules/simple-knn\"]\n\tpath = submodules/simple-knn\n\turl = https://github.com/jianhengLiu/simple-knn\n",
+      "lfs_rules": null
+    },
+    {
+      "name": "gsplat",
+      "source": "jianhengLiu/gsplat",
+      "source_url": "https://github.com/jianhengLiu/gsplat",
+      "fork": "ankelkoss/gsplat",
+      "fork_url": "https://github.com/ankelkoss/gsplat",
+      "category": "Авторские модификации зависимостей",
+      "description_ru": "Авторская версия CUDA-растеризатора Gaussian Splatting, необходимая для точного воспроизведения зависимых проектов.",
+      "license": "Apache-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "37f2ed95388592a76d268bf4dc0933625a77d850",
+      "upstream_branches": [
+        {
+          "name": "absgrad",
+          "target": {
+            "oid": "13e71fbcf8a2199fdf3bd480d2e1a4c892fc0c4b"
+          }
+        },
+        {
+          "name": "backwards-speedup",
+          "target": {
+            "oid": "df1b3efab23c0f7310c9a1ae653dc7a738558961"
+          }
+        },
+        {
+          "name": "batch",
+          "target": {
+            "oid": "2b0de894232d21e8963179a7bbbd315f27c52c9c"
+          }
+        },
+        {
+          "name": "brent/project_backward",
+          "target": {
+            "oid": "0239a7b413e9df20d6162a29c28039e25af0566d"
+          }
+        },
+        {
+          "name": "compress",
+          "target": {
+            "oid": "7a3ee73ae4cda7211effc28ec0df0a9a3bdee7df"
+          }
+        },
+        {
+          "name": "cuda_v2",
+          "target": {
+            "oid": "f4d455e63df0282612aa852a28c3803778f7bd08"
+          }
+        },
+        {
+          "name": "density_as_opacity",
+          "target": {
+            "oid": "bcee61906d18a1e22bb89452dd4e1138e5335950"
+          }
+        },
+        {
+          "name": "density",
+          "target": {
+            "oid": "4723fe8edfac5fd8fb5c21a6076ac321b2208127"
+          }
+        },
+        {
+          "name": "device_guard",
+          "target": {
+            "oid": "003aac955cf1a71e642cab8f81f4ddcb74bb5f23"
+          }
+        },
+        {
+          "name": "distloss",
+          "target": {
+            "oid": "a88cb6021959d93e1d0a5f399d3b9080c264f0d2"
+          }
+        },
+        {
+          "name": "docs_nd_rast",
+          "target": {
+            "oid": "c83fef32bc4204a3b9f1f93316740488acece89d"
+          }
+        },
+        {
+          "name": "eval_table",
+          "target": {
+            "oid": "51959275161aff54a0e7b8f37e818473753d2be3"
+          }
+        },
+        {
+          "name": "fix_get_tile_bin_edges",
+          "target": {
+            "oid": "b3eb390a4ce3bf3a4e783ed55bcf1514f1eca3db"
+          }
+        },
+        {
+          "name": "fix",
+          "target": {
+            "oid": "e9fb2a9011c36fa96f4aff36c37b6eb5a860649e"
+          }
+        },
+        {
+          "name": "gh-pages",
+          "target": {
+            "oid": "c2e09779fac283d609f7bb1d891cba5e246afcc6"
+          }
+        },
+        {
+          "name": "gsplat",
+          "target": {
+            "oid": "8d495222c362ccb3354db47356194d58f4f12bd9"
+          }
+        },
+        {
+          "name": "hash",
+          "target": {
+            "oid": "496107749573c498f4192f938ce7cb708c697019"
+          }
+        },
+        {
+          "name": "jagged",
+          "target": {
+            "oid": "f3be1560040896518e56dc734b295d8c83713276"
+          }
+        },
+        {
+          "name": "jc/opa",
+          "target": {
+            "oid": "3f7bd3488f5800b8c726fbb583889d1283a331c2"
+          }
+        },
+        {
+          "name": "jc/tet_density",
+          "target": {
+            "oid": "2859368dfbde870c6072cdc5e1eef4e899a9e79f"
+          }
+        },
+        {
+          "name": "jc/tet",
+          "target": {
+            "oid": "5033112f1b39ff15cfcb382cf4b52ed78fa7edbe"
+          }
+        },
+        {
+          "name": "jonathan/backward_tests",
+          "target": {
+            "oid": "0fad5f3d654b183dd15069060bc30e91bc342b9c"
+          }
+        },
+        {
+          "name": "jonathan/tests",
+          "target": {
+            "oid": "dfd6f19eed4cb71ce4ee4f8756c2805850941d2a"
+          }
+        },
+        {
+          "name": "justin/faster_nd",
+          "target": {
+            "oid": "1e9cf9a1b5461699b968601fbc87eb5b68bc10ab"
+          }
+        },
+        {
+          "name": "justin/nd-unroll",
+          "target": {
+            "oid": "2bd161324124cd3ace75afef92de0f23519c323f"
+          }
+        },
+        {
+          "name": "justin/optimize_nd",
+          "target": {
+            "oid": "4e887eed7fc5cf1db85c8315e8d33dd337fae9d1"
+          }
+        },
+        {
+          "name": "justin/python_refactor",
+          "target": {
+            "oid": "925a367ab72e30498c9f41965769c43cb381100d"
+          }
+        },
+        {
+          "name": "justin/refactor_block_size",
+          "target": {
+            "oid": "5ab4fb553e5fc5b3ed2fa568a81694ba785f420c"
+          }
+        },
+        {
+          "name": "justin/remove-projmat",
+          "target": {
+            "oid": "4334323176657475dcddf2481bb448b62f64e592"
+          }
+        },
+        {
+          "name": "justin/warpagg",
+          "target": {
+            "oid": "1e421357818c56b696f596c89c494243f6e81ec1"
+          }
+        },
+        {
+          "name": "main",
+          "target": {
+            "oid": "37f2ed95388592a76d268bf4dc0933625a77d850"
+          }
+        },
+        {
+          "name": "main_0928",
+          "target": {
+            "oid": "40cbe9d0e1913634e18921db7edc10e71865bd3c"
+          }
+        },
+        {
+          "name": "matias/docs_init",
+          "target": {
+            "oid": "3ed55eda6f7fb56303c0917e06184c9b92c93862"
+          }
+        },
+        {
+          "name": "matias/test_forward",
+          "target": {
+            "oid": "85d2ebdba3f9ce220895ab94ae98e81f421a957a"
+          }
+        },
+        {
+          "name": "maturk/fix_pytorch_forward_rasterizer",
+          "target": {
+            "oid": "e56c2a9d9453824eadb7ba328ceead646b48af16"
+          }
+        },
+        {
+          "name": "maturk/update_docs",
+          "target": {
+            "oid": "af59c258854b8717584541c87fda45b0f8ed86ee"
+          }
+        },
+        {
+          "name": "normal_consistency",
+          "target": {
+            "oid": "866f9d749e1e1c6b9c83a1c5dd7d63f37acce700"
+          }
+        },
+        {
+          "name": "patch_strategy",
+          "target": {
+            "oid": "f91cb3baeb4ed80224c41a6c4c45b18b5b12f5ba"
+          }
+        },
+        {
+          "name": "proper-depth",
+          "target": {
+            "oid": "2cddf377341ef9ec923cba6e3180b12773fd5aa4"
+          }
+        },
+        {
+          "name": "ruilong-dev",
+          "target": {
+            "oid": "e641ccab3df490f838894335e64cc47c34d6b5d6"
+          }
+        },
+        {
+          "name": "sh_derivatives",
+          "target": {
+            "oid": "71eb305ee46f92e1fbfb7fe1d99097453cef4ee1"
+          }
+        },
+        {
+          "name": "shapable-3dgs",
+          "target": {
+            "oid": "5e3f32baf0c4d2fae0254d6e1b22373b809b87e8"
+          }
+        },
+        {
+          "name": "tancik/docs_github_link",
+          "target": {
+            "oid": "28392840ca725156b1d98df7ca4bc05e8417e915"
+          }
+        },
+        {
+          "name": "tet",
+          "target": {
+            "oid": "116e003ecf543653a11f07fb55faed2268a5081a"
+          }
+        },
+        {
+          "name": "tet-density",
+          "target": {
+            "oid": "239af15e7079953f9a31720b0b8113fa9239f943"
+          }
+        },
+        {
+          "name": "timing_update",
+          "target": {
+            "oid": "6194152d14a982aee10b6654c19fbd9f1ae2aee2"
+          }
+        },
+        {
+          "name": "tree",
+          "target": {
+            "oid": "e15c3eec6c93ebfa57c610bcd0f54b835d46b851"
+          }
+        },
+        {
+          "name": "v0.1",
+          "target": {
+            "oid": "b08e0833a99163f7f20fcc636ae2f4608ac68b07"
+          }
+        },
+        {
+          "name": "v0.1.3",
+          "target": {
+            "oid": "0853aba57f3eb2153920544d647c2d661542274b"
+          }
+        },
+        {
+          "name": "v0.1.6",
+          "target": {
+            "oid": "7d0f08844a65c120f6677a81f8813bf266f560da"
+          }
+        },
+        {
+          "name": "v0.1.9bump",
+          "target": {
+            "oid": "8bef9c45d35cb36c69e4e0868d4e5ca315aeda54"
+          }
+        },
+        {
+          "name": "vickie/camera-grads",
+          "target": {
+            "oid": "68fdc16fd4b0d3b096b45688a09399689a07b954"
+          }
+        },
+        {
+          "name": "vickie/citation",
+          "target": {
+            "oid": "fcdd4a3cde5139d61feddbc30e5a5357e84a87cb"
+          }
+        },
+        {
+          "name": "vickie/cleanup_cmakelists",
+          "target": {
+            "oid": "0cef10bccfacc06ea013b4b169349c915df76ade"
+          }
+        },
+        {
+          "name": "vickie/fix-single",
+          "target": {
+            "oid": "2e735a66636767dd2cf9487c96eabdda085aacc1"
+          }
+        },
+        {
+          "name": "vickie/nd-support",
+          "target": {
+            "oid": "5754db68171a5d09874bca3864e984bd7959117f"
+          }
+        },
+        {
+          "name": "vickie/numerical-tests",
+          "target": {
+            "oid": "81b178a8f53b1036b8e47875de15dc54319f257a"
+          }
+        },
+        {
+          "name": "vickie/opt-shared-back",
+          "target": {
+            "oid": "d1fcefb5dfbe630511b6ab1ae3d1e357561d340c"
+          }
+        },
+        {
+          "name": "vickie/project-torch-impl",
+          "target": {
+            "oid": "fa834bbfdf05092836b4a7b1631f11434ba87e76"
+          }
+        },
+        {
+          "name": "vickie/prop-xy-grad",
+          "target": {
+            "oid": "01f76c709acb0d777aff03ae32c88cfb51784f60"
+          }
+        },
+        {
+          "name": "vickie/shared-mem",
+          "target": {
+            "oid": "fa417276747a62c23da2c453a92b56f9f90d8703"
+          }
+        },
+        {
+          "name": "vickie/zero_intersects",
+          "target": {
+            "oid": "d46beb141cc6c71f0996bedc3a456c8213d9ea6a"
+          }
+        },
+        {
+          "name": "vitchyr/fix-check-serial-backward",
+          "target": {
+            "oid": "8d3801cff715f8ff87ae3e674bc14c22874cec31"
+          }
+        },
+        {
+          "name": "vitchyr/maybe-fix-backward-bug",
+          "target": {
+            "oid": "cf36d02bff3b711fff1544a14fbb5303214bab74"
+          }
+        },
+        {
+          "name": "zhuoyang/alpha-backward",
+          "target": {
+            "oid": "9d744e93847642faa5adcf7fbdecb884f735c32f"
+          }
+        },
+        {
+          "name": "zhuoyang/bindings",
+          "target": {
+            "oid": "3d168e6a2d183cd1949e98af6b6da0e31d422a82"
+          }
+        },
+        {
+          "name": "zhuoyang/bindingtests",
+          "target": {
+            "oid": "c9d5b9720ca7829190436f05f5e4a6dbe403f4e2"
+          }
+        },
+        {
+          "name": "zhuoyang/pybindingcheck",
+          "target": {
+            "oid": "06c018b81975bad5578c673ec2be1a3790bf37d5"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "v1.4.0",
+          "target": {
+            "oid": "4d3a3b69db4de0326f983ccf7b7b255271a17b01"
+          }
+        },
+        {
+          "name": "v1.3.0",
+          "target": {
+            "oid": "507f26e118afb78ef0224ad5e0d0701f1b973853"
+          }
+        },
+        {
+          "name": "v1.2.0",
+          "target": {
+            "oid": "7816033ef1ec0b1fe890cb251412efde19e37f36"
+          }
+        },
+        {
+          "name": "v1.1.1",
+          "target": {
+            "oid": "5fc940b648e32218ba0979355d7e4d7910f54476"
+          }
+        },
+        {
+          "name": "v1.1.0",
+          "target": {
+            "oid": "9979ed6f73fa0fd46a271923e214b35269f5feb6"
+          }
+        },
+        {
+          "name": "v1.0.0",
+          "target": {
+            "oid": "c7b0a383657307a13dff56cb2f832e3ab7f029fd"
+          }
+        },
+        {
+          "name": "v0.1.13",
+          "target": {
+            "oid": "b08e0833a99163f7f20fcc636ae2f4608ac68b07"
+          }
+        },
+        {
+          "name": "v0.1.12",
+          "target": {
+            "oid": "2d456983e345ebbfa65ab3b119a02113b84b4cf6"
+          }
+        },
+        {
+          "name": "v0.1.11",
+          "target": {
+            "oid": "2ddee2a7d62d079dc2e169b5aca86c795db9753e"
+          }
+        },
+        {
+          "name": "v0.1.10",
+          "target": {
+            "oid": "c54fe8b5fa54f0c1b64c576da62516265e4d3dc8"
+          }
+        },
+        {
+          "name": "v0.1.9",
+          "target": {
+            "oid": "2135488e27f2ee3c00de13d16b583605050614f0"
+          }
+        },
+        {
+          "name": "v0.1.8",
+          "target": {
+            "oid": "fecca4f02752dd65f6349396d88243e640dd22f1"
+          }
+        },
+        {
+          "name": "v0.1.7",
+          "target": {
+            "oid": "c45cbdc86fbf1b8b7dc41a33b6f741e9d08f08dc"
+          }
+        },
+        {
+          "name": "v0.1.6",
+          "target": {
+            "oid": "487b0a86bbbd25f1433f7e8ed8f95276cfd5318f"
+          }
+        },
+        {
+          "name": "v0.1.5",
+          "target": {
+            "oid": "aa1ff651cf0bfdc0919bf55c3176d58c7c8043cd"
+          }
+        },
+        {
+          "name": "v0.1.4",
+          "target": {
+            "oid": "0f71be883fd3c4b61a99ba72afa1f9cd95f1cc2e"
+          }
+        },
+        {
+          "name": "v0.1.3",
+          "target": {
+            "oid": "2e6ae0e7502c4ed789c28653c2f546cd0b235e4f"
+          }
+        },
+        {
+          "name": "v0.1.2.1",
+          "target": {
+            "oid": "0c305abd816c74245ecdbb66395c841be72407cf"
+          }
+        },
+        {
+          "name": "v0.1.2",
+          "target": {
+            "oid": "e8696bd7d7669f84e1add2733d3798f96c800919"
+          }
+        },
+        {
+          "name": "v0.1.1",
+          "target": {
+            "oid": "9b56b475e8459d56e3b020e57676e409cac26aab"
+          }
+        },
+        {
+          "name": "v0.1.0",
+          "target": {
+            "oid": "dbd0cab31d0ad2e811c8b7511fc03dc65dcecf6a"
+          }
+        }
+      ],
+      "releases": [],
+      "submodules": "[submodule \"gsplat/cuda/csrc/third_party/glm\"]\n\tpath = gsplat/cuda/csrc/third_party/glm\n\turl = https://github.com/g-truc/glm.git\n",
+      "lfs_rules": null
+    },
+    {
+      "name": "gsplat_cpp",
+      "source": "jianhengLiu/gsplat_cpp",
+      "source_url": "https://github.com/jianhengLiu/gsplat_cpp",
+      "fork": "ankelkoss/gsplat_cpp",
+      "fork_url": "https://github.com/ankelkoss/gsplat_cpp",
+      "category": "Уникальные зависимости",
+      "description_ru": "C++-компоненты Gaussian Splatting для GS‑SDF.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "bc813d9341b6523baf45313949f54b0f8e2c0461",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "bc813d9341b6523baf45313949f54b0f8e2c0461"
+          }
+        },
+        {
+          "name": "shapable-3dgs",
+          "target": {
+            "oid": "d34337cedbee520d605d155292dfd78c2d3532cf"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": "[submodule \"submodules/gsplat\"]\n\tpath = submodules/gsplat\n\turl = https://github.com/jianhengLiu/gsplat.git\n",
+      "lfs_rules": null
+    },
+    {
+      "name": "HBA",
+      "source": "hku-mars/HBA",
+      "source_url": "https://github.com/hku-mars/HBA",
+      "fork": "ankelkoss/HBA",
+      "fork_url": "https://github.com/ankelkoss/HBA",
+      "category": "Оптимизация карт",
+      "description_ru": "Глобальная иерархическая оптимизация больших LiDAR-карт.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "a0cdd474996fd9bb76888c8d1839b49b70aa0818",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "a0cdd474996fd9bb76888c8d1839b49b70aa0818"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "iBTC",
+      "source": "hku-mars/iBTC",
+      "source_url": "https://github.com/hku-mars/iBTC",
+      "fork": "ankelkoss/iBTC",
+      "fork_url": "https://github.com/ankelkoss/iBTC",
+      "category": "Loop closure",
+      "description_ru": "LiDAR-camera place recognition для сложных и вырожденных сцен, включая длинные коридоры.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "9f3bf49e26ff254d28043e8e5d404f3348da8ef2",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "9f3bf49e26ff254d28043e8e5d404f3348da8ef2"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "ikd-Tree",
+      "source": "hku-mars/ikd-Tree",
+      "source_url": "https://github.com/hku-mars/ikd-Tree",
+      "fork": "ankelkoss/ikd-Tree",
+      "fork_url": "https://github.com/ankelkoss/ikd-Tree",
+      "category": "Библиотеки",
+      "description_ru": "Инкрементальное k-d дерево для быстрых операций с облаками точек.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "c0e36a16b6e4d557d3783b16911207f6398dd478",
+      "upstream_branches": [
+        {
+          "name": "fast_lio",
+          "target": {
+            "oid": "e2e3f4e9d3b95a9e66b1ba83dc98d4a05ed8a3c4"
+          }
+        },
+        {
+          "name": "main",
+          "target": {
+            "oid": "c0e36a16b6e4d557d3783b16911207f6398dd478"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "v0.0",
+          "target": {
+            "oid": "8ff9e5f8de565cd8a8c7cb95e10dfdcc249ff070"
+          }
+        },
+        {
+          "name": "v1.0-stable",
+          "target": {
+            "oid": "b44ac359b92e9b80b702d3e209edcc33cb0eac83"
+          }
+        },
+        {
+          "name": "v2.0-stable",
+          "target": {
+            "oid": "c6fd9e657dfee612c88b403dd337720a21c45c3a"
+          }
+        }
+      ],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "IKFoM",
+      "source": "hku-mars/IKFoM",
+      "source_url": "https://github.com/hku-mars/IKFoM",
+      "fork": "ankelkoss/IKFoM",
+      "fork_url": "https://github.com/ankelkoss/IKFoM",
+      "category": "Библиотеки",
+      "description_ru": "Инструментарий iterated Kalman filter, используемый в системах LIO.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "59cfc095ca74425f9b330c7c04a5d74f68c6dd62",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "59cfc095ca74425f9b330c7c04a5d74f68c6dd62"
+          }
+        },
+        {
+          "name": "toolkit",
+          "target": {
+            "oid": "6cb2df40d2cc7897d19f5e31402daff100b6d2a1"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "ImMesh",
+      "source": "hku-mars/ImMesh",
+      "source_url": "https://github.com/hku-mars/ImMesh",
+      "fork": "ankelkoss/ImMesh",
+      "fork_url": "https://github.com/ankelkoss/ImMesh",
+      "category": "3D-реконструкция",
+      "description_ru": "Немедленная локализация и построение полигональной сетки по LiDAR.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "3bbc89e4cd2acfa4797834e79b06e8e86b3fa891",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "3bbc89e4cd2acfa4797834e79b06e8e86b3fa891"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "kaolin",
+      "source": "jianhengLiu/kaolin",
+      "source_url": "https://github.com/jianhengLiu/kaolin",
+      "fork": "ankelkoss/kaolin",
+      "fork_url": "https://github.com/ankelkoss/kaolin",
+      "category": "Авторские модификации зависимостей",
+      "description_ru": "Авторская версия NVIDIA Kaolin, зафиксированная как подмодуль для 3D deep learning и нейронной реконструкции.",
+      "license": "Apache-2.0",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "208653a4281d7a1f67da076e5956224f5c62b342",
+      "upstream_branches": [
+        {
+          "name": "dependabot/pip/docs/torch-1.13.1",
+          "target": {
+            "oid": "2367e0b72b65064d1367b43753798c33c6b24d5a"
+          }
+        },
+        {
+          "name": "dependabot/pip/tools/setuptools-65.5.1",
+          "target": {
+            "oid": "5a234092721a1f32b5fe2ea9ef8e9089a4e4de1b"
+          }
+        },
+        {
+          "name": "master",
+          "target": {
+            "oid": "208653a4281d7a1f67da076e5956224f5c62b342"
+          }
+        },
+        {
+          "name": "raymarch",
+          "target": {
+            "oid": "d284a2b20acfbc92b9f74d291d700373f1393e56"
+          }
+        },
+        {
+          "name": "ttakikawa/multiscale_query",
+          "target": {
+            "oid": "1fd08d8274772c3a3c6bd715ed395add350132a9"
+          }
+        },
+        {
+          "name": "ttakikawa/spc_interpolate_kernel",
+          "target": {
+            "oid": "f42791a478620873d3e2943b9dc8ded1c522c08a"
+          }
+        },
+        {
+          "name": "ttakikawa/spc_interpolate_patch",
+          "target": {
+            "oid": "c772d9d00f22b988437dea4dd10399a6411a8703"
+          }
+        },
+        {
+          "name": "ttakikawa/spc_query_flooredgebug",
+          "target": {
+            "oid": "f2eb7c423d662df37284f73e94547b504cb2f0c2"
+          }
+        },
+        {
+          "name": "ttakikawa/spc_trilinear_warning",
+          "target": {
+            "oid": "aaabbb3a39430e87bf964a4cff4ebfd8a33989e1"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "v0.15.0",
+          "target": {
+            "oid": "5406915c3a020596384b1a36679ff68afd04d455"
+          }
+        },
+        {
+          "name": "v0.14.0",
+          "target": {
+            "oid": "89dfbc92ae5ed6bb884b7ba37b97358e4a7a87fd"
+          }
+        },
+        {
+          "name": "v0.13.0",
+          "target": {
+            "oid": "a6977863eb1918924ed87b91e58e10232fc209c6"
+          }
+        },
+        {
+          "name": "v0.12.0",
+          "target": {
+            "oid": "a00029e5e093b5a7fe7d3a10bf695c0f01e3bd98"
+          }
+        },
+        {
+          "name": "v0.11.0",
+          "target": {
+            "oid": "abe006921b5d522ecd0f7c5e30abe760a4459dc7"
+          }
+        },
+        {
+          "name": "v0.10.0",
+          "target": {
+            "oid": "e5148d05e9c1e2ce92a07881ce3593b1c5c3f166"
+          }
+        },
+        {
+          "name": "v0.10.0-rc3",
+          "target": {
+            "oid": "9340f8d0ab7cff48044e03f07ea608910c21fb0e"
+          }
+        },
+        {
+          "name": "v0.10.0-rc2",
+          "target": {
+            "oid": "889283262bc4b97c0251d6f5f2e3331531b3022b"
+          }
+        },
+        {
+          "name": "v0.10.0-rc1",
+          "target": {
+            "oid": "ac5bf684d89cdeefc17b0b082345bcb76b0ee69a"
+          }
+        },
+        {
+          "name": "v0.9.1",
+          "target": {
+            "oid": "a9b007a81debf2129110f3d27acbefa517262a54"
+          }
+        },
+        {
+          "name": "v0.9.0",
+          "target": {
+            "oid": "e38afcab7f48d1bff7d3b8a8f16bba94b1901bba"
+          }
+        },
+        {
+          "name": "v0.1",
+          "target": {
+            "oid": "c537bf76111153b83555787354b6f8f20d4d58a0"
+          }
+        },
+        {
+          "name": "doctest",
+          "target": {
+            "oid": "32c24867d47c1fe533ca5e442700051456827b50"
+          }
+        }
+      ],
+      "releases": [],
+      "submodules": "[submodule \"third_party/cub\"]\n\tpath = third_party/cub\n\turl = https://github.com/NVIDIA/cub\n",
+      "lfs_rules": null
+    },
+    {
+      "name": "kaolin_wisp_cpp",
+      "source": "jianhengLiu/kaolin_wisp_cpp",
+      "source_url": "https://github.com/jianhengLiu/kaolin_wisp_cpp",
+      "fork": "ankelkoss/kaolin_wisp_cpp",
+      "fork_url": "https://github.com/ankelkoss/kaolin_wisp_cpp",
+      "category": "Уникальные зависимости",
+      "description_ru": "C++-адаптация компонентов Kaolin Wisp для GS‑SDF/M2Mapping.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "9aac9d108ef06ce79baa6867d31335c753320719",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "9aac9d108ef06ce79baa6867d31335c753320719"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": "[submodule \"submodules/kaolin\"]\n\tpath = submodules/kaolin\n\turl = https://github.com/jianhengLiu/kaolin.git\n",
+      "lfs_rules": null
+    },
+    {
+      "name": "LAMM",
+      "source": "hku-mars/LAMM",
+      "source_url": "https://github.com/hku-mars/LAMM",
+      "fork": "ankelkoss/LAMM",
+      "fork_url": "https://github.com/ankelkoss/LAMM",
+      "category": "Оптимизация карт",
+      "description_ru": "Слияние крупномасштабных многосессионных point-cloud карт и удаление динамики.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "58bc87f3559d367092295818c116d3c4c71be7d5",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "58bc87f3559d367092295818c116d3c4c71be7d5"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "lidar_car_platfrom",
+      "source": "hku-mars/lidar_car_platfrom",
+      "source_url": "https://github.com/hku-mars/lidar_car_platfrom",
+      "fork": "ankelkoss/lidar_car_platfrom",
+      "fork_url": "https://github.com/ankelkoss/lidar_car_platfrom",
+      "category": "Аппаратные платформы",
+      "description_ru": "CAD и печатаемые детали много-LiDAR платформы на UGV.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "18f1a6d0f2897f76da0e70aacada114d7eaa595c",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "18f1a6d0f2897f76da0e70aacada114d7eaa595c"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "LiDAR_IMU_Init",
+      "source": "hku-mars/LiDAR_IMU_Init",
+      "source_url": "https://github.com/hku-mars/LiDAR_IMU_Init",
+      "fork": "ankelkoss/LiDAR_IMU_Init",
+      "fork_url": "https://github.com/ankelkoss/LiDAR_IMU_Init",
+      "category": "Калибровка",
+      "description_ru": "Надёжная начальная оценка и калибровка связки LiDAR–IMU.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "66b157afa30bf6637d7f9defa6ddba46f417000b",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "66b157afa30bf6637d7f9defa6ddba46f417000b"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "v1.0",
+          "target": {
+            "oid": "4c010c222815734a84d88785b514d1774551026e"
+          }
+        }
+      ],
+      "releases": [
+        {
+          "tag": "v1.0",
+          "name": "ceres-solver-2.0.0",
+          "url": "https://github.com/hku-mars/LiDAR_IMU_Init/releases/tag/v1.0",
+          "assets": [
+            {
+              "name": "ceres-solver-2.0.0.zip",
+              "size": 12069643,
+              "url": "https://github.com/hku-mars/LiDAR_IMU_Init/releases/download/v1.0/ceres-solver-2.0.0.zip"
+            }
+          ]
+        }
+      ],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "LIV_handhold",
+      "source": "xuankuzcr/LIV_handhold",
+      "source_url": "https://github.com/xuankuzcr/LIV_handhold",
+      "fork": "ankelkoss/LIV_handhold",
+      "fork_url": "https://github.com/ankelkoss/LIV_handhold",
+      "category": "Аппаратные платформы",
+      "description_ru": "Синхронизированная handheld/UAV LiDAR‑camera платформа FAST‑LIVO с CAD, STM32 и драйверами.",
+      "license": "GPL-3.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "4567a0543a2d8e7f098e69b2f3e3d7aa41933c90",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "4567a0543a2d8e7f098e69b2f3e3d7aa41933c90"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "LIV_handhold_2",
+      "source": "hku-mars/LIV_handhold_2",
+      "source_url": "https://github.com/hku-mars/LIV_handhold_2",
+      "fork": "ankelkoss/LIV_handhold_2",
+      "fork_url": "https://github.com/ankelkoss/LIV_handhold_2",
+      "category": "Аппаратные платформы",
+      "description_ru": "LIV‑Eye: недорогой портативный LiDAR–IMU–камера 3D‑сенсор.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "30507028a7c00c99ac992322507701e0efe72a2a",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "30507028a7c00c99ac992322507701e0efe72a2a"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "livox_camera_calib",
+      "source": "hku-mars/livox_camera_calib",
+      "source_url": "https://github.com/hku-mars/livox_camera_calib",
+      "fork": "ankelkoss/livox_camera_calib",
+      "fork_url": "https://github.com/ankelkoss/livox_camera_calib",
+      "category": "Калибровка",
+      "description_ru": "Автоматическая targetless-калибровка Livox LiDAR и камеры.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "061fdaa647fc806e59d73a8505a05a10dfcfdaa1",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "061fdaa647fc806e59d73a8505a05a10dfcfdaa1"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "Livox_handheld",
+      "source": "hku-mars/Livox_handheld",
+      "source_url": "https://github.com/hku-mars/Livox_handheld",
+      "fork": "ankelkoss/Livox_handheld",
+      "fork_url": "https://github.com/ankelkoss/Livox_handheld",
+      "category": "Аппаратные платформы",
+      "description_ru": "CAD, STEP, SolidWorks и STL портативного сканера на Livox MID‑40.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "31def48c50816932e5c5043d54c80a51fb80a6bf",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "31def48c50816932e5c5043d54c80a51fb80a6bf"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "livox_ros_driver_for_R2LIVE",
+      "source": "ziv-lin/livox_ros_driver_for_R2LIVE",
+      "source_url": "https://github.com/ziv-lin/livox_ros_driver_for_R2LIVE",
+      "fork": "ankelkoss/livox_ros_driver_for_R2LIVE",
+      "fork_url": "https://github.com/ankelkoss/livox_ros_driver_for_R2LIVE",
+      "category": "Драйверы",
+      "description_ru": "Уникально модифицированный Livox ROS driver с временной синхронизацией для R2LIVE.",
+      "license": "NOASSERTION",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "264238bc71dc85e2272ccde8e4a51deaff025e99",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "264238bc71dc85e2272ccde8e4a51deaff025e99"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "llog",
+      "source": "jianhengLiu/llog",
+      "source_url": "https://github.com/jianhengLiu/llog",
+      "fork": "ankelkoss/llog",
+      "fork_url": "https://github.com/ankelkoss/llog",
+      "category": "Уникальные зависимости",
+      "description_ru": "Лёгкая logging-библиотека автора нейронных mapping-проектов.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "cd03563e379f2d719cee732012cbb016d966b7a1",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "cd03563e379f2d719cee732012cbb016d966b7a1"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "loam_livox",
+      "source": "hku-mars/loam_livox",
+      "source_url": "https://github.com/hku-mars/loam_livox",
+      "fork": "ankelkoss/loam_livox",
+      "fork_url": "https://github.com/ankelkoss/loam_livox",
+      "category": "SLAM и одометрия",
+      "description_ru": "LOAM, адаптированный для неравномерной развёртки Livox.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "10778e4a4e22aa67913a20ba2249c67a67d83ef1",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "10778e4a4e22aa67913a20ba2249c67a67d83ef1"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "V1.0.0",
+          "target": {
+            "oid": "7aa011352399205f678c5816a3549d835a253dde"
+          }
+        }
+      ],
+      "releases": [
+        {
+          "tag": "V1.0.0",
+          "name": "Rlease",
+          "url": "https://github.com/hku-mars/loam_livox/releases/tag/V1.0.0",
+          "assets": []
+        }
+      ],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "LTAOM",
+      "source": "hku-mars/LTAOM",
+      "source_url": "https://github.com/hku-mars/LTAOM",
+      "fork": "ankelkoss/LTAOM",
+      "fork_url": "https://github.com/ankelkoss/LTAOM",
+      "category": "SLAM и одометрия",
+      "description_ru": "Долговременная ассоциация, loop closure и многосессионное LIO-картографирование.",
+      "license": "Apache-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "aeb0bedcdfe4ec51e0d12f7b3804552e6066c0ae",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "aeb0bedcdfe4ec51e0d12f7b3804552e6066c0ae"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "M-detector",
+      "source": "hku-mars/M-detector",
+      "source_url": "https://github.com/hku-mars/M-detector",
+      "fork": "ankelkoss/M-detector",
+      "fork_url": "https://github.com/ankelkoss/M-detector",
+      "category": "Обработка облаков",
+      "description_ru": "Микросекундное обнаружение движущихся точек в потоке LiDAR.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "0645dabe307a99f3b59a5a3d3007acfdcad1a39f",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "0645dabe307a99f3b59a5a3d3007acfdcad1a39f"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "FAST_LIO",
+          "target": {
+            "oid": "7deafead77de1ed20c560140982dca16620125cc"
+          }
+        }
+      ],
+      "releases": [
+        {
+          "tag": "FAST_LIO",
+          "name": "Singel FAST LIO ",
+          "url": "https://github.com/hku-mars/M-detector/releases/tag/FAST_LIO",
+          "assets": [
+            {
+              "name": "FAST_LIO.zip",
+              "size": 238366,
+              "url": "https://github.com/hku-mars/M-detector/releases/download/FAST_LIO/FAST_LIO.zip"
+            }
+          ]
+        }
+      ],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "M2Mapping",
+      "source": "hku-mars/M2Mapping",
+      "source_url": "https://github.com/hku-mars/M2Mapping",
+      "fork": "ankelkoss/M2Mapping",
+      "fork_url": "https://github.com/ankelkoss/M2Mapping",
+      "category": "3D-реконструкция",
+      "description_ru": "Нейронная реконструкция поверхности и рендеринг для LiDAR‑visual систем.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "52ed7062b74c4904619036809d82b1f89e3e23a3",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "52ed7062b74c4904619036809d82b1f89e3e23a3"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": "[submodule \"submodules/llog\"]\n\tpath = submodules/llog\n\turl = https://github.com/jianhengLiu/llog.git\n[submodule \"submodules/kaolin_wisp_cpp\"]\n\tpath = submodules/kaolin_wisp_cpp\n\turl = https://github.com/jianhengLiu/kaolin_wisp_cpp.git\n[submodule \"submodules/tcnn_binding\"]\n\tpath = submodules/tcnn_binding\n\turl = https://github.com/jianhengLiu/tcnn_binding.git\n[submodule \"submodules/nerfacc_cpp\"]\n\tpath = submodules/nerfacc_cpp\n\turl = https://github.com/jianhengLiu/nerfacc_cpp.git\n[submodule \"submodules/ROG-Map\"]\n\tpath = submodules/ROG-Map\n\turl = https://github.com/jianhengLiu/ROG-Map.git\n\tbranch = neural_mapping\n[submodule \"include/utils/ply_utils\"]\n\tpath = include/utils/ply_utils\n\turl = https://github.com/jianhengLiu/ply_utils.git\n",
+      "lfs_rules": null
+    },
+    {
+      "name": "mapping_eval",
+      "source": "hku-mars/mapping_eval",
+      "source_url": "https://github.com/hku-mars/mapping_eval",
+      "fork": "ankelkoss/mapping_eval",
+      "fork_url": "https://github.com/ankelkoss/mapping_eval",
+      "category": "Инструменты",
+      "description_ru": "Утилиты оценки качества LiDAR-карт.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "b576518fd85329b820e540ce86a01914123ac710",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "b576518fd85329b820e540ce86a01914123ac710"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "MARSIM",
+      "source": "hku-mars/MARSIM",
+      "source_url": "https://github.com/hku-mars/MARSIM",
+      "fork": "ankelkoss/MARSIM",
+      "fork_url": "https://github.com/ankelkoss/MARSIM",
+      "category": "Симуляция",
+      "description_ru": "Point-realistic LiDAR-симулятор с уникальными картами помещений, лесов и парковок.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "ubuntu20",
+      "default_commit": "2a287bb196eb35375636c3aa6ac6c6be45ebb1f3",
+      "upstream_branches": [
+        {
+          "name": "fuel_ubuntu20",
+          "target": {
+            "oid": "85ee60802fde624571deb30c8b5175e79011b232"
+          }
+        },
+        {
+          "name": "main",
+          "target": {
+            "oid": "eb3aff6bd3a48e810bab1da7dab9dc390ab71f59"
+          }
+        },
+        {
+          "name": "ubuntu20_ros2",
+          "target": {
+            "oid": "0d218c6dea1376a3243bd2bbce1cf684353fabb1"
+          }
+        },
+        {
+          "name": "ubuntu20",
+          "target": {
+            "oid": "2a287bb196eb35375636c3aa6ac6c6be45ebb1f3"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "high_res_maps",
+          "target": {
+            "oid": "373857f5b57ff3ffb0adbd657f4c567c57006c28"
+          }
+        },
+        {
+          "name": "low_res_maps",
+          "target": {
+            "oid": "373857f5b57ff3ffb0adbd657f4c567c57006c28"
+          }
+        }
+      ],
+      "releases": [
+        {
+          "tag": "high_res_maps",
+          "name": "Ten high-resolution realistic point cloud maps",
+          "url": "https://github.com/hku-mars/MARSIM/releases/tag/high_res_maps",
+          "assets": [
+            {
+              "name": "small_forest_002.pcd",
+              "size": 36519176,
+              "url": "https://github.com/hku-mars/MARSIM/releases/download/high_res_maps/small_forest_002.pcd"
+            },
+            {
+              "name": "indoor1_001.pcd",
+              "size": 636894140,
+              "url": "https://github.com/hku-mars/MARSIM/releases/download/high_res_maps/indoor1_001.pcd"
+            },
+            {
+              "name": "indoor2_001.pcd",
+              "size": 728142164,
+              "url": "https://github.com/hku-mars/MARSIM/releases/download/high_res_maps/indoor2_001.pcd"
+            },
+            {
+              "name": "large_office_001.pcd",
+              "size": 1225583198,
+              "url": "https://github.com/hku-mars/MARSIM/releases/download/high_res_maps/large_office_001.pcd"
+            },
+            {
+              "name": "historical_building_001.pcd",
+              "size": 2090207978,
+              "url": "https://github.com/hku-mars/MARSIM/releases/download/high_res_maps/historical_building_001.pcd"
+            },
+            {
+              "name": "indoor3_001.pcd",
+              "size": 736934170,
+              "url": "https://github.com/hku-mars/MARSIM/releases/download/high_res_maps/indoor3_001.pcd"
+            },
+            {
+              "name": "simple_parking_garage_001.pcd",
+              "size": 585044022,
+              "url": "https://github.com/hku-mars/MARSIM/releases/download/high_res_maps/simple_parking_garage_001.pcd"
+            },
+            {
+              "name": "common_forest_005.pcd",
+              "size": 1021879508,
+              "url": "https://github.com/hku-mars/MARSIM/releases/download/high_res_maps/common_forest_005.pcd"
+            },
+            {
+              "name": "complex_forest_005.pcd",
+              "size": 449380203,
+              "url": "https://github.com/hku-mars/MARSIM/releases/download/high_res_maps/complex_forest_005.pcd"
+            },
+            {
+              "name": "complex_parking_garage_001.pcd",
+              "size": 1464910916,
+              "url": "https://github.com/hku-mars/MARSIM/releases/download/high_res_maps/complex_parking_garage_001.pcd"
+            }
+          ]
+        },
+        {
+          "tag": "low_res_maps",
+          "name": "Ten low-resolution (0.1 m) realistic point cloud maps",
+          "url": "https://github.com/hku-mars/MARSIM/releases/tag/low_res_maps",
+          "assets": [
+            {
+              "name": "historical_building_01.pcd",
+              "size": 13117212,
+              "url": "https://github.com/hku-mars/MARSIM/releases/download/low_res_maps/historical_building_01.pcd"
+            },
+            {
+              "name": "large_office_01.pcd",
+              "size": 7032034,
+              "url": "https://github.com/hku-mars/MARSIM/releases/download/low_res_maps/large_office_01.pcd"
+            },
+            {
+              "name": "complex_parking_garage_01.pcd",
+              "size": 16743928,
+              "url": "https://github.com/hku-mars/MARSIM/releases/download/low_res_maps/complex_parking_garage_01.pcd"
+            },
+            {
+              "name": "complex_forest_01.pcd",
+              "size": 61138945,
+              "url": "https://github.com/hku-mars/MARSIM/releases/download/low_res_maps/complex_forest_01.pcd"
+            },
+            {
+              "name": "common_forest_01.pcd",
+              "size": 46398991,
+              "url": "https://github.com/hku-mars/MARSIM/releases/download/low_res_maps/common_forest_01.pcd"
+            },
+            {
+              "name": "small_forest_01.pcd",
+              "size": 5091510,
+              "url": "https://github.com/hku-mars/MARSIM/releases/download/low_res_maps/small_forest_01.pcd"
+            },
+            {
+              "name": "simple_parking_garage_01.pcd",
+              "size": 3712360,
+              "url": "https://github.com/hku-mars/MARSIM/releases/download/low_res_maps/simple_parking_garage_01.pcd"
+            },
+            {
+              "name": "indoor1_01.pcd",
+              "size": 4312936,
+              "url": "https://github.com/hku-mars/MARSIM/releases/download/low_res_maps/indoor1_01.pcd"
+            },
+            {
+              "name": "indoor2_01.pcd",
+              "size": 5232880,
+              "url": "https://github.com/hku-mars/MARSIM/releases/download/low_res_maps/indoor2_01.pcd"
+            },
+            {
+              "name": "indoor3_01.pcd",
+              "size": 5640172,
+              "url": "https://github.com/hku-mars/MARSIM/releases/download/low_res_maps/indoor3_01.pcd"
+            }
+          ]
+        }
+      ],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "Mesh-Learner",
+      "source": "hku-mars/Mesh-Learner",
+      "source_url": "https://github.com/hku-mars/Mesh-Learner",
+      "fork": "ankelkoss/Mesh-Learner",
+      "fork_url": "https://github.com/ankelkoss/Mesh-Learner",
+      "category": "3D-реконструкция",
+      "description_ru": "Обучаемое текстурирование mesh сферическими гармониками.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "34b217de1547da0233804c0a6b0766e84fe7d36b",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "34b217de1547da0233804c0a6b0766e84fe7d36b"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "mlcc",
+      "source": "hku-mars/mlcc",
+      "source_url": "https://github.com/hku-mars/mlcc",
+      "fork": "ankelkoss/mlcc",
+      "fork_url": "https://github.com/ankelkoss/mlcc",
+      "category": "Калибровка",
+      "description_ru": "Быстрая внешняя калибровка нескольких LiDAR и камер.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "20f3b3a42ed88cdc287fd93d24d24a2df2a81999",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "20f3b3a42ed88cdc287fd93d24d24a2df2a81999"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "multi_lidar_calib",
+      "source": "hku-mars/multi_lidar_calib",
+      "source_url": "https://github.com/hku-mars/multi_lidar_calib",
+      "fork": "ankelkoss/multi_lidar_calib",
+      "fork_url": "https://github.com/ankelkoss/multi_lidar_calib",
+      "category": "Калибровка",
+      "description_ru": "Специализированные средства калибровки нескольких LiDAR.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "733c36d95c5f8dee5afd107ed63f462d3ff39d78",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "733c36d95c5f8dee5afd107ed63f462d3ff39d78"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "MultiMap",
+      "source": "hku-mars/MultiMap",
+      "source_url": "https://github.com/hku-mars/MultiMap",
+      "fork": "ankelkoss/MultiMap",
+      "fork_url": "https://github.com/ankelkoss/MultiMap",
+      "category": "Картографирование",
+      "description_ru": "Адаптивное многомасштабное картографирование для DALIO.",
+      "license": "GPL-3.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "159c96962328aeedd32a69ed28690802a7763402",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "159c96962328aeedd32a69ed28690802a7763402"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "My_solidworks",
+      "source": "ziv-lin/My_solidworks",
+      "source_url": "https://github.com/ziv-lin/My_solidworks",
+      "fork": "ankelkoss/My_solidworks",
+      "fork_url": "https://github.com/ankelkoss/My_solidworks",
+      "category": "Аппаратные платформы",
+      "description_ru": "Исходные SolidWorks-модели автора R3LIVE, включая дополнительные детали сверх Livox_handheld.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "06174b17a35b5a7481a48ed1e3e86793b595a5d0",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "06174b17a35b5a7481a48ed1e3e86793b595a5d0"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "nerfacc",
+      "source": "jianhengLiu/nerfacc",
+      "source_url": "https://github.com/jianhengLiu/nerfacc",
+      "fork": "ankelkoss/nerfacc",
+      "fork_url": "https://github.com/ankelkoss/nerfacc",
+      "category": "Авторские модификации зависимостей",
+      "description_ru": "Авторская версия ускорителя NeRF, используемая вложенной C++-обвязкой и экспериментальными пайплайнами.",
+      "license": "NOASSERTION",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "ee9fdfade5b08ba8e68b591a2b9e8d89a7521b54",
+      "upstream_branches": [
+        {
+          "name": "0.4.1",
+          "target": {
+            "oid": "5e43aa2fc86398473e60af19642a39e4b70ba4f8"
+          }
+        },
+        {
+          "name": "csr",
+          "target": {
+            "oid": "950f08a5eb29afc0d2066ef25245125d42368f2e"
+          }
+        },
+        {
+          "name": "gh-pages",
+          "target": {
+            "oid": "456857e09d9cb58b4bb36fd4159c835aeec1323e"
+          }
+        },
+        {
+          "name": "hangg/main",
+          "target": {
+            "oid": "fcdff151a38447c21bb8861ad353efa77c08d147"
+          }
+        },
+        {
+          "name": "index",
+          "target": {
+            "oid": "a1c9597dafe2a68e0d2d69eabbd7cf932305196b"
+          }
+        },
+        {
+          "name": "master",
+          "target": {
+            "oid": "ee9fdfade5b08ba8e68b591a2b9e8d89a7521b54"
+          }
+        },
+        {
+          "name": "nuScenes",
+          "target": {
+            "oid": "6b38ad4cf5665d41f0fe0a29be1171975da1691c"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "v0.5.3",
+          "target": {
+            "oid": "433130618da036d64581e07dc1bf5520bd213129"
+          }
+        },
+        {
+          "name": "v0.5.2",
+          "target": {
+            "oid": "d84cdf3afd7dcfc42150e0f0506db58a5ce62812"
+          }
+        },
+        {
+          "name": "v0.5.1",
+          "target": {
+            "oid": "ebeb5ddf733c04b425d5070efae9c3d23f64b078"
+          }
+        },
+        {
+          "name": "v0.5.0",
+          "target": {
+            "oid": "077fda5bda268328bb9a4666f30e82620ff60882"
+          }
+        },
+        {
+          "name": "v0.4.1",
+          "target": {
+            "oid": "2d31cba9dce7ef5f8f58483c4ee7dff7499fdd0f"
+          }
+        },
+        {
+          "name": "v0.4.0",
+          "target": {
+            "oid": "e547490c41751365235f70dc22219375a276e0ea"
+          }
+        },
+        {
+          "name": "v0.3.5",
+          "target": {
+            "oid": "882d9927ce7cd08acc166e0848127e9fe2d17fa2"
+          }
+        },
+        {
+          "name": "v0.3.4",
+          "target": {
+            "oid": "df74091cbb0372d17536c230a60dc48cd33127e9"
+          }
+        },
+        {
+          "name": "v0.3.3",
+          "target": {
+            "oid": "58d6b4c46dfee36ab4b565ab0655b1a27ff4859f"
+          }
+        },
+        {
+          "name": "v0.3.2",
+          "target": {
+            "oid": "1714ba0b4ed5f38787322cee355a5191d1b94e32"
+          }
+        },
+        {
+          "name": "v0.3.1",
+          "target": {
+            "oid": "488bca66fc05b5bff5982170f204052e75ae2a67"
+          }
+        },
+        {
+          "name": "v0.3.0",
+          "target": {
+            "oid": "674424ec4aedf862685609d5f05ce9fec3d657fb"
+          }
+        },
+        {
+          "name": "v0.2.4",
+          "target": {
+            "oid": "e7bd2074c583c287b9d0f575398b68a2517cb546"
+          }
+        },
+        {
+          "name": "v0.2.2",
+          "target": {
+            "oid": "d24c2b7f139988b28b0d80def862ac623cef6f82"
+          }
+        },
+        {
+          "name": "v0.2.1",
+          "target": {
+            "oid": "f9be5ad3b181058e27d484ac2e441973e797db18"
+          }
+        },
+        {
+          "name": "v0.2.0",
+          "target": {
+            "oid": "127223b11401125a9fce5ce269bb0546ee4de6e8"
+          }
+        },
+        {
+          "name": "v0.1.8",
+          "target": {
+            "oid": "3d9583210295ae25d28c8ceb54c392af5dca0386"
+          }
+        },
+        {
+          "name": "v0.1.7",
+          "target": {
+            "oid": "601c4c3447e4043d146e9c4be9339f0db7f4cd48"
+          }
+        },
+        {
+          "name": "v0.1.6",
+          "target": {
+            "oid": "4007564600d98cfa710f26b005a6e27db6ec8b9c"
+          }
+        },
+        {
+          "name": "v0.1.5",
+          "target": {
+            "oid": "8c58be5075b569be3d7d7f7e7b3f36fdd46cd63c"
+          }
+        },
+        {
+          "name": "v0.1.4",
+          "target": {
+            "oid": "542f4310cd1e42f3d881806a0e16d97f345e14da"
+          }
+        },
+        {
+          "name": "v0.1.4.post1",
+          "target": {
+            "oid": "13f8cdfdeb7eceae71300ce224d90ab84a7e5c74"
+          }
+        },
+        {
+          "name": "v0.1.3",
+          "target": {
+            "oid": "daf3559a792a2f342cc6794a76d8093a322c71e0"
+          }
+        },
+        {
+          "name": "v0.1.2",
+          "target": {
+            "oid": "237b85e4f62db7571508e85d975bcd0547d4684a"
+          }
+        },
+        {
+          "name": "v0.1.1",
+          "target": {
+            "oid": "264cf468454878ff2682b0cd171ae15985127443"
+          }
+        },
+        {
+          "name": "v0.1.0",
+          "target": {
+            "oid": "8dcfbad94c2613871ff5959f8b7d00d7b6b40523"
+          }
+        },
+        {
+          "name": "v0.0.9",
+          "target": {
+            "oid": "01e12848c90370329bc5a5d7498438415af49398"
+          }
+        },
+        {
+          "name": "v0.0.8",
+          "target": {
+            "oid": "93c059ea71b95963cecd0929016a89d41665ef52"
+          }
+        },
+        {
+          "name": "v0.0.7",
+          "target": {
+            "oid": "08761ab8592a144781c91ee1a263d0a818ab5da2"
+          }
+        }
+      ],
+      "releases": [],
+      "submodules": "[submodule \"examples/pycolmap\"]\n\tpath = examples/pycolmap\n\turl = https://github.com/rmbrualla/pycolmap.git\n\n[submodule \"benchmarks/tensorf\"]\n\tpath = benchmarks/tensorf\n\turl = https://github.com/liruilong940607/tensorf.git\n\tbranch = nerfacc\n\n[submodule \"benchmarks/barf\"]\n\tpath = benchmarks/barf\n\turl = https://github.com/liruilong940607/barf.git\n\tbranch = nerfacc\n\n[submodule \"benchmarks/tineuvox\"]\n\tpath = benchmarks/tineuvox\n\turl = https://github.com/liruilong940607/tineuvox.git\n\tbranch = nerfacc\n\n[submodule \"benchmarks/kplanes\"]\n\tpath = benchmarks/kplanes\n\turl = https://github.com/liruilong940607/kplanes.git\n\tbranch = nerfacc\n",
+      "lfs_rules": null
+    },
+    {
+      "name": "nerfacc_cpp",
+      "source": "jianhengLiu/nerfacc_cpp",
+      "source_url": "https://github.com/jianhengLiu/nerfacc_cpp",
+      "fork": "ankelkoss/nerfacc_cpp",
+      "fork_url": "https://github.com/ankelkoss/nerfacc_cpp",
+      "category": "Уникальные зависимости",
+      "description_ru": "C++-компоненты NeRF acceleration для M2Mapping.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "e706e1ee3b7c21b02ef902677c83f9a3af49ba33",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "e706e1ee3b7c21b02ef902677c83f9a3af49ba33"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": "[submodule \"submodules/nerfacc\"]\n\tpath = submodules/nerfacc\n\turl = https://github.com/jianhengLiu/nerfacc.git\n",
+      "lfs_rules": null
+    },
+    {
+      "name": "ply_utils",
+      "source": "jianhengLiu/ply_utils",
+      "source_url": "https://github.com/jianhengLiu/ply_utils",
+      "fork": "ankelkoss/ply_utils",
+      "fork_url": "https://github.com/ankelkoss/ply_utils",
+      "category": "Уникальные зависимости",
+      "description_ru": "PLY-утилиты автора GS‑SDF/M2Mapping, закреплённые как submodule.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "43ec748285c0237144c83337d4e0a396d03cf11b",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "43ec748285c0237144c83337d4e0a396d03cf11b"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "Point-LIO",
+      "source": "hku-mars/Point-LIO",
+      "source_url": "https://github.com/hku-mars/Point-LIO",
+      "fork": "ankelkoss/Point-LIO",
+      "fork_url": "https://github.com/ankelkoss/Point-LIO",
+      "category": "SLAM и одометрия",
+      "description_ru": "Высокочастотная LiDAR-inertial odometry для агрессивного движения.",
+      "license": "NOASSERTION",
+      "archived_upstream": false,
+      "default_branch": "point-lio-with-grid-map",
+      "default_commit": "4b86a469eb5572e70ed575af25b5f15dd06e8e3c",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "1510c3bbf1743f254d83d0b22fbabb5b2d729f6b"
+          }
+        },
+        {
+          "name": "point-lio-with-grid-map",
+          "target": {
+            "oid": "4b86a469eb5572e70ed575af25b5f15dd06e8e3c"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "PULSAR",
+      "source": "hku-mars/PULSAR",
+      "source_url": "https://github.com/hku-mars/PULSAR",
+      "fork": "ankelkoss/PULSAR",
+      "fork_url": "https://github.com/ankelkoss/PULSAR",
+      "category": "Аппаратные платформы",
+      "description_ru": "CAD, электроника и прошивка самовращающегося LiDAR-дрона с расширенным обзором.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "acac813679f470aa5bf2913d70dc666577d43298",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "acac813679f470aa5bf2913d70dc666577d43298"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": "[submodule \"3-PX4_Firmware/PULSAR_PX4\"]\n\tpath = 3-PX4_Firmware/PULSAR_PX4\n\turl = https://github.com/lawrence-cn/PULSAR_PX4\n",
+      "lfs_rules": null
+    },
+    {
+      "name": "PULSAR_PX4",
+      "source": "lawrence-cn/PULSAR_PX4",
+      "source_url": "https://github.com/lawrence-cn/PULSAR_PX4",
+      "fork": "ankelkoss/PULSAR_PX4",
+      "fork_url": "https://github.com/ankelkoss/PULSAR_PX4",
+      "category": "Драйверы",
+      "description_ru": "Уникальная PX4-прошивка аппаратной платформы PULSAR.",
+      "license": "BSD-3-Clause",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "c33728c1924663429f0c1fa217964d3ff338fdee",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "c33728c1924663429f0c1fa217964d3ff338fdee"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "v1.11.2",
+          "target": {
+            "oid": "3b265c7713b1f1934afc3407a4e0fcb3c115b5d5"
+          }
+        }
+      ],
+      "releases": [],
+      "submodules": "[submodule \"mavlink/include/mavlink/v2.0\"]\n\tpath = mavlink/include/mavlink/v2.0\n\turl = https://github.com/mavlink/c_library_v2.git\n\tbranch = master\n[submodule \"src/drivers/uavcan/libuavcan\"]\n\tpath = src/drivers/uavcan/libuavcan\n\turl = https://github.com/PX4/uavcan.git\n\tbranch = px4\n[submodule \"Tools/jMAVSim\"]\n\tpath = Tools/jMAVSim\n\turl = https://github.com/PX4/jMAVSim.git\n\tbranch = master\n[submodule \"Tools/sitl_gazebo\"]\n\tpath = Tools/sitl_gazebo\n\turl = https://github.com/PX4/sitl_gazebo.git\n\tbranch = master\n[submodule \"src/lib/matrix\"]\n\tpath = src/lib/matrix\n\turl = https://github.com/PX4/Matrix.git\n\tbranch = master\n[submodule \"src/lib/ecl\"]\n\tpath = src/lib/ecl\n\turl = https://github.com/PX4/ecl.git\n\tbranch = master\n[submodule \"boards/atlflight/cmake_hexagon\"]\n\tpath = boards/atlflight/cmake_hexagon\n\turl = https://github.com/PX4/cmake_hexagon.git\n\tbranch = px4\n[submodule \"src/drivers/gps/devices\"]\n\tpath = src/drivers/gps/devices\n\turl = https://github.com/PX4/GpsDrivers.git\n\tbranch = master\n[submodule \"src/modules/micrortps_bridge/micro-CDR\"]\n\tpath = src/modules/micrortps_bridge/micro-CDR\n\turl = https://github.com/PX4/micro-CDR.git\n\tbranch = px4\n[submodule \"platforms/nuttx/NuttX/nuttx\"]\n\tpath = platforms/nuttx/NuttX/nuttx\n\turl = https://github.com/PX4/NuttX.git\n\tbranch = px4_firmware_nuttx-8.2\n[submodule \"platforms/nuttx/NuttX/apps\"]\n\tpath = platforms/nuttx/NuttX/apps\n\turl = https://github.com/PX4/NuttX-apps.git\n\tbranch = px4_firmware_nuttx-8.2\n[submodule \"platforms/qurt/dspal\"]\n\tpath = platforms/qurt/dspal\n\turl = https://github.com/ATLFlight/dspal.git\n[submodule \"Tools/flightgear_bridge\"]\n\tpath = Tools/flightgear_bridge\n\turl = https://github.com/PX4/PX4-FlightGear-Bridge.git\n",
+      "lfs_rules": null
+    },
+    {
+      "name": "r2live",
+      "source": "hku-mars/r2live",
+      "source_url": "https://github.com/hku-mars/r2live",
+      "fork": "ankelkoss/r2live",
+      "fork_url": "https://github.com/ankelkoss/r2live",
+      "category": "SLAM и одометрия",
+      "description_ru": "Предшественник R3LIVE: тесно связанная LiDAR–IMU–visual оценка состояния и карта.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "e719ca266ab53ca8915ca4e1416152993f2a55d7",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "e719ca266ab53ca8915ca4e1416152993f2a55d7"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "r3live",
+      "source": "hku-mars/r3live",
+      "source_url": "https://github.com/hku-mars/r3live",
+      "fork": "ankelkoss/r3live",
+      "fork_url": "https://github.com/ankelkoss/r3live",
+      "category": "SLAM и одометрия",
+      "description_ru": "Цветное LiDAR–IMU–visual картографирование, point cloud и mesh реконструкция.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "6143a38537f28cb36eb24e9bbe2e39c8f7967157",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "6143a38537f28cb36eb24e9bbe2e39c8f7967157"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "R3LIVE_V1.0",
+          "target": {
+            "oid": "cee0e510ff80444d8de4b57fbeb194253ba9d840"
+          }
+        }
+      ],
+      "releases": [
+        {
+          "tag": "R3LIVE_V1.0",
+          "name": "",
+          "url": "https://github.com/hku-mars/r3live/releases/tag/R3LIVE_V1.0",
+          "assets": []
+        }
+      ],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "r3live_dataset",
+      "source": "ziv-lin/r3live_dataset",
+      "source_url": "https://github.com/ziv-lin/r3live_dataset",
+      "fork": "ankelkoss/r3live_dataset",
+      "fork_url": "https://github.com/ankelkoss/r3live_dataset",
+      "category": "Датасеты",
+      "description_ru": "Описание и лицензия 14 ROS Bag последовательностей R3LIVE в сложных и вырожденных сценах.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "196dd80f8e39967be0a3bfc3553bd7a5b03e00a4",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "196dd80f8e39967be0a3bfc3553bd7a5b03e00a4"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "r3live_preview",
+      "source": "ziv-lin/r3live_preview",
+      "source_url": "https://github.com/ziv-lin/r3live_preview",
+      "fork": "ankelkoss/r3live_preview",
+      "fork_url": "https://github.com/ankelkoss/r3live_preview",
+      "category": "Демонстрационные материалы",
+      "description_ru": "Ссылки и описание уникальных цветных point-cloud карт и mesh результатов R3LIVE.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "e8c709eb518517f5a68fb2fdec48f37041af533a",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "e8c709eb518517f5a68fb2fdec48f37041af533a"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "ROG-Map",
+      "source": "hku-mars/ROG-Map",
+      "source_url": "https://github.com/hku-mars/ROG-Map",
+      "fork": "ankelkoss/ROG-Map",
+      "fork_url": "https://github.com/ankelkoss/ROG-Map",
+      "category": "Картографирование",
+      "description_ru": "Robocentric occupancy grid для больших сцен и высокодетального LiDAR.",
+      "license": "GPL-3.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "df59c21304579a13fb3875100f8ce9523ba379a0",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "df59c21304579a13fb3875100f8ce9523ba379a0"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "rxlive_handheld",
+      "source": "ziv-lin/rxlive_handheld",
+      "source_url": "https://github.com/ziv-lin/rxlive_handheld",
+      "fork": "ankelkoss/rxlive_handheld",
+      "fork_url": "https://github.com/ankelkoss/rxlive_handheld",
+      "category": "Аппаратные платформы",
+      "description_ru": "CAD/STL портативного устройства для R2LIVE, R3LIVE и сбора датасета.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "3cc3e56d39f60419e52a954e4f4da2f27053b455",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "3cc3e56d39f60419e52a954e4f4da2f27053b455"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "simple-knn",
+      "source": "jianhengLiu/simple-knn",
+      "source_url": "https://github.com/jianhengLiu/simple-knn",
+      "fork": "ankelkoss/simple-knn",
+      "fork_url": "https://github.com/ankelkoss/simple-knn",
+      "category": "Уникальные зависимости",
+      "description_ru": "Специализированная KNN-реализация, закреплённая GS‑SDF.",
+      "license": "NOASSERTION",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "83e907c6fdc33752be0bdd0e906e7fc5968d4109",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "83e907c6fdc33752be0bdd0e906e7fc5968d4109"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "SLAM-HKU-MaRS-LAB",
+      "source": "hku-mars/SLAM-HKU-MaRS-LAB",
+      "source_url": "https://github.com/hku-mars/SLAM-HKU-MaRS-LAB",
+      "fork": "ankelkoss/SLAM-HKU-MaRS-LAB",
+      "fork_url": "https://github.com/ankelkoss/SLAM-HKU-MaRS-LAB",
+      "category": "Документация",
+      "description_ru": "Навигационный каталог SLAM-разработок лаборатории HKU‑MARS.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "b0a0a8769e3ed460f6ad4b4b80ec34ddf7ad72b9",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "b0a0a8769e3ed460f6ad4b4b80ec34ddf7ad72b9"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "slope_inspection",
+      "source": "hku-mars/slope_inspection",
+      "source_url": "https://github.com/hku-mars/slope_inspection",
+      "fork": "ankelkoss/slope_inspection",
+      "fork_url": "https://github.com/ankelkoss/slope_inspection",
+      "category": "Прикладные системы",
+      "description_ru": "LiDAR-инспекция склонов под плотной растительностью с БПЛА.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "7da66969ec25a094b9187a2753933c05685aecc4",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "7da66969ec25a094b9187a2753933c05685aecc4"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "SpaRV",
+      "source": "hku-mars/SpaRV",
+      "source_url": "https://github.com/hku-mars/SpaRV",
+      "fork": "ankelkoss/SpaRV",
+      "fork_url": "https://github.com/ankelkoss/SpaRV",
+      "category": "3D-реконструкция",
+      "description_ru": "Sparse Radiance Voxels для масштабируемого LiDAR‑visual mapping и rendering.",
+      "license": "GPL-3.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "97d7b12e9eafd39321965d284f29571c3b953193",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "97d7b12e9eafd39321965d284f29571c3b953193"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "STD",
+      "source": "hku-mars/STD",
+      "source_url": "https://github.com/hku-mars/STD",
+      "fork": "ankelkoss/STD",
+      "fork_url": "https://github.com/ankelkoss/STD",
+      "category": "Loop closure",
+      "description_ru": "3D-дескриптор для place recognition и loop closure по облакам точек.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "6e5903cfa2aaed5ca3c9e7d21424eebcca7655bb",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "6e5903cfa2aaed5ca3c9e7d21424eebcca7655bb"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "SUPER-Hardware",
+      "source": "hku-mars/SUPER-Hardware",
+      "source_url": "https://github.com/hku-mars/SUPER-Hardware",
+      "fork": "ankelkoss/SUPER-Hardware",
+      "fork_url": "https://github.com/ankelkoss/SUPER-Hardware",
+      "category": "Аппаратные платформы",
+      "description_ru": "STEP, электроника и конструкция высокоскоростной автономной платформы.",
+      "license": "MIT",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "6dd5419735dc0d6fd975bfc66fe7c76c4ecda66a",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "6dd5419735dc0d6fd975bfc66fe7c76c4ecda66a"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "Swarm-LIO2",
+      "source": "hku-mars/Swarm-LIO2",
+      "source_url": "https://github.com/hku-mars/Swarm-LIO2",
+      "fork": "ankelkoss/Swarm-LIO2",
+      "fork_url": "https://github.com/ankelkoss/Swarm-LIO2",
+      "category": "SLAM и одометрия",
+      "description_ru": "Децентрализованная LIO для групп LiDAR-БПЛА.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "a5f751a797bb92baa3104cdd384a312d3c8e7744",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "a5f751a797bb92baa3104cdd384a312d3c8e7744"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "tcnn_binding",
+      "source": "jianhengLiu/tcnn_binding",
+      "source_url": "https://github.com/jianhengLiu/tcnn_binding",
+      "fork": "ankelkoss/tcnn_binding",
+      "fork_url": "https://github.com/ankelkoss/tcnn_binding",
+      "category": "Уникальные зависимости",
+      "description_ru": "C++ binding к tiny-cuda-nn, используемый нейронной реконструкцией.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "64cf5c5766f5496643b4d4c6dff32372071e4e64",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "64cf5c5766f5496643b4d4c6dff32372071e4e64"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": "[submodule \"submodules/tiny-cuda-nn\"]\n\tpath = submodules/tiny-cuda-nn\n\turl = https://github.com/NVlabs/tiny-cuda-nn\n",
+      "lfs_rules": null
+    },
+    {
+      "name": "UMI-3D",
+      "source": "hku-mars/UMI-3D",
+      "source_url": "https://github.com/hku-mars/UMI-3D",
+      "fork": "ankelkoss/UMI-3D",
+      "fork_url": "https://github.com/ankelkoss/UMI-3D",
+      "category": "SLAM и одометрия",
+      "description_ru": "Полный SLAM и data-processing pipeline портативной UMI‑3D системы.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "0c54c1e1ac71249d04db64a60b8a8858d9146691",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "0c54c1e1ac71249d04db64a60b8a8858d9146691"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "v0.1.0",
+          "target": {
+            "oid": "ffd2b526f8db6e2e9690e90d0bdd2bb3e50c37cf"
+          }
+        }
+      ],
+      "releases": [
+        {
+          "tag": "v0.1.0",
+          "name": "v0.1.0: Initial Research Preview",
+          "url": "https://github.com/hku-mars/UMI-3D/releases/tag/v0.1.0",
+          "assets": []
+        }
+      ],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "UMI-3D-Dataset",
+      "source": "Physical-Intelligence-Laboratory/UMI-3D-Dataset",
+      "source_url": "https://github.com/Physical-Intelligence-Laboratory/UMI-3D-Dataset",
+      "fork": "ankelkoss/UMI-3D-Dataset",
+      "fork_url": "https://github.com/ankelkoss/UMI-3D-Dataset",
+      "category": "Датасеты",
+      "description_ru": "Каталог датасетов и моделей UMI‑3D для обучения и воспроизводимости.",
+      "license": "MIT",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "47b4ffd0672875094dd2252ff7db8b7e1ef977fc",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "47b4ffd0672875094dd2252ff7db8b7e1ef977fc"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "UMI-3D-Hardware",
+      "source": "Physical-Intelligence-Laboratory/UMI-3D-Hardware",
+      "source_url": "https://github.com/Physical-Intelligence-Laboratory/UMI-3D-Hardware",
+      "fork": "ankelkoss/UMI-3D-Hardware",
+      "fork_url": "https://github.com/ankelkoss/UMI-3D-Hardware",
+      "category": "Аппаратные платформы",
+      "description_ru": "BOM, CAD/STL, wiring и ROS-драйверы портативного UMI‑3D сенсора.",
+      "license": "Apache-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "fb4c5ef00b53e7268bb893e7006d236b9b14da6a",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "fb4c5ef00b53e7268bb893e7006d236b9b14da6a"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "v0.1.0",
+          "target": {
+            "oid": "fb4c5ef00b53e7268bb893e7006d236b9b14da6a"
+          }
+        }
+      ],
+      "releases": [
+        {
+          "tag": "v0.1.0",
+          "name": "v0.1.0: Initial Hardware Research Preview",
+          "url": "https://github.com/Physical-Intelligence-Laboratory/UMI-3D-Hardware/releases/tag/v0.1.0",
+          "assets": []
+        }
+      ],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "Voxel-SLAM",
+      "source": "hku-mars/Voxel-SLAM",
+      "source_url": "https://github.com/hku-mars/Voxel-SLAM",
+      "fork": "ankelkoss/Voxel-SLAM",
+      "fork_url": "https://github.com/ankelkoss/Voxel-SLAM",
+      "category": "SLAM и одометрия",
+      "description_ru": "Voxel-based SLAM с loop closure и online relocalization.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "70fc8a28d63823d5989ff184daeea0787b672398",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "70fc8a28d63823d5989ff184daeea0787b672398"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "VoxelMap",
+      "source": "hku-mars/VoxelMap",
+      "source_url": "https://github.com/hku-mars/VoxelMap",
+      "fork": "ankelkoss/VoxelMap",
+      "fork_url": "https://github.com/ankelkoss/VoxelMap",
+      "category": "Картографирование",
+      "description_ru": "Вероятностная адаптивная voxel-карта для LiDAR odometry.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "d787ee8ccfb0e509a36adb2c52bd5da97b29c39a",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "d787ee8ccfb0e509a36adb2c52bd5da97b29c39a"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    }
+  ]
+}
+
