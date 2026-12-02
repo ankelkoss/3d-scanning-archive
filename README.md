@@ -1,0 +1,248 @@
+# Архив проектов 3D-сканирования
+
+Этот репозиторий — обзорный каталог форков и сохранённых материалов для разработки портативного 3D‑сканера зданий, промышленных объектов, тоннелей, бункеров и других сложных локаций.
+
+Период первичной архивации: 2–3 декабря 2026 года. Владелец архива: [ankelkoss](https://github.com/ankelkoss).
+
+## Принципы
+
+- Исходные ветки авторов не изменяются.
+- Отсутствующие ветки и теги добавляются только без перезаписи пользовательских refs.
+- Уникальные крупные материалы сохраняются в Releases соответствующих форков.
+- Общедоступные сторонние датасеты, библиотеки и публикации не дублируются.
+- Материалы без явного разрешения на перераспространение фиксируются ссылками и метаданными.
+- Контроль целостности выполняется сравнением refs, размеров и SHA‑256.
+
+## Как пользоваться архивом
+
+- Начните с таблицы ниже: в каждой строке указаны назначение проекта, оригинал, архивный форк и состав refs.
+- Для воспроизводимой загрузки используйте `git clone --recurse-submodules`; соответствие уникальных submodules и форков приведено в разделе «Уникальные зависимости».
+- Крупные материалы лежат не в Git-истории, а в Releases соответствующего форка. Для разделённых файлов рядом публикуются `SHA256SUMS`, `PARTS-SHA256SUMS` и `RESTORE.md`.
+- Машиночитаемый снимок исходных веток, тегов, commit SHA, релизов и submodules находится в [archive-index.json](archive-index.json).
+- Фактические результаты проверки форков, refs, Releases, размеров и SHA‑256 находятся в [integrity-report.json](integrity-report.json).
+- Решения по найденным внешним датасетам, моделям и документации перечислены в [external-materials.md](external-materials.md).
+- Общий репозиторий хранит только каталог и инструкции. Исходный код остаётся в форках, а бинарные материалы — в Releases связанных проектов.
+
+## Что где хранится
+
+| Содержимое | Место | Зачем |
+|---|---|---|
+| Исходный код и история | Форк одноимённого проекта | Сохраняется связь GitHub Fork и авторская история |
+| Дополнительные ветки/теги | Тот же форк, без перезаписи пользовательских refs | Воспроизводимость конкретных вариантов проекта |
+| Уникальные бинарные материалы | Releases соответствующего форка | Не раздувать Git-историю и сохранить большие файлы |
+| Контрольные суммы и восстановление | Assets того же Release | Проверка целостности и сборка разделённых файлов |
+| Каталог, связи и ограничения | Этот репозиторий | Быстро понять, что куда относится и как восстановить |
+
+## Сводка
+
+- Проанализировано: 106 публичных репозиториев HKU‑MARS и автора R3LIVE, плюс непосредственно связанные зависимости и аппаратные проекты.
+- Отобрано и сохранено: 67 репозиториев (1 существовавший форк и 66 новых).
+- Проверено: 160 upstream-веток и 76 тегов; пропусков и расхождений нет.
+- Проверено 9 целевых Releases.
+- Дополнительно сохранено 35 уникальных исходных файлов общим объёмом 65 002 765 236 байт; с checksum/metadata assets загружено 65 002 779 350 байт.
+- Итоговая проверка целостности: пройдена.
+
+## Каталог
+
+### 3D-реконструкция
+
+| Проект | Назначение и ценность | Оригинал | Форк | Лицензия | Ветки / теги | Releases |
+|---|---|---|---|---|---:|---:|
+| GS-SDF | LiDAR-augmented Gaussian Splatting и neural SDF для геометрически согласованной реконструкции. | [original](https://github.com/hku-mars/GS-SDF) | [archive](https://github.com/ankelkoss/GS-SDF) | GPL-2.0 | 2 / 1 | 0 |
+| ImMesh | Немедленная локализация и построение полигональной сетки по LiDAR. | [original](https://github.com/hku-mars/ImMesh) | [archive](https://github.com/ankelkoss/ImMesh) | не указана | 1 / 0 | 0 |
+| M2Mapping | Нейронная реконструкция поверхности и рендеринг для LiDAR‑visual систем. | [original](https://github.com/hku-mars/M2Mapping) | [archive](https://github.com/ankelkoss/M2Mapping) | GPL-2.0 | 1 / 0 | 0 |
+| Mesh-Learner | Обучаемое текстурирование mesh сферическими гармониками. | [original](https://github.com/hku-mars/Mesh-Learner) | [archive](https://github.com/ankelkoss/Mesh-Learner) | GPL-2.0 | 1 / 0 | 0 |
+| SpaRV | Sparse Radiance Voxels для масштабируемого LiDAR‑visual mapping и rendering. | [original](https://github.com/hku-mars/SpaRV) | [archive](https://github.com/ankelkoss/SpaRV) | GPL-3.0 | 1 / 0 | 0 |
+
+### Аппаратные платформы
+
+| Проект | Назначение и ценность | Оригинал | Форк | Лицензия | Ветки / теги | Releases |
+|---|---|---|---|---|---:|---:|
+| lidar_car_platfrom | CAD и печатаемые детали много-LiDAR платформы на UGV. | [original](https://github.com/hku-mars/lidar_car_platfrom) | [archive](https://github.com/ankelkoss/lidar_car_platfrom) | не указана | 1 / 0 | 0 |
+| LIV_handhold | Синхронизированная handheld/UAV LiDAR‑camera платформа FAST‑LIVO с CAD, STM32 и драйверами. | [original](https://github.com/xuankuzcr/LIV_handhold) | [archive](https://github.com/ankelkoss/LIV_handhold) | GPL-3.0 | 1 / 0 | 0 |
+| LIV_handhold_2 | LIV‑Eye: недорогой портативный LiDAR–IMU–камера 3D‑сенсор. | [original](https://github.com/hku-mars/LIV_handhold_2) | [archive](https://github.com/ankelkoss/LIV_handhold_2) | GPL-2.0 | 1 / 0 | 0 |
+| Livox_handheld | CAD, STEP, SolidWorks и STL портативного сканера на Livox MID‑40. | [original](https://github.com/hku-mars/Livox_handheld) | [archive](https://github.com/ankelkoss/Livox_handheld) | GPL-2.0 | 1 / 0 | 0 |
+| My_solidworks | Исходные SolidWorks-модели автора R3LIVE, включая дополнительные детали сверх Livox_handheld. | [original](https://github.com/ziv-lin/My_solidworks) | [archive](https://github.com/ankelkoss/My_solidworks) | не указана | 1 / 0 | 0 |
+| PULSAR | CAD, электроника и прошивка самовращающегося LiDAR-дрона с расширенным обзором. | [original](https://github.com/hku-mars/PULSAR) | [archive](https://github.com/ankelkoss/PULSAR) | GPL-2.0 | 1 / 0 | 0 |
+| rxlive_handheld | CAD/STL портативного устройства для R2LIVE, R3LIVE и сбора датасета. | [original](https://github.com/ziv-lin/rxlive_handheld) | [archive](https://github.com/ankelkoss/rxlive_handheld) | не указана | 1 / 0 | 0 |
+| SUPER-Hardware | STEP, электроника и конструкция высокоскоростной автономной платформы. | [original](https://github.com/hku-mars/SUPER-Hardware) | [archive](https://github.com/ankelkoss/SUPER-Hardware) | MIT | 1 / 0 | 0 |
+| UMI-3D-Hardware | BOM, CAD/STL, wiring и ROS-драйверы портативного UMI‑3D сенсора. | [original](https://github.com/Physical-Intelligence-Laboratory/UMI-3D-Hardware) | [archive](https://github.com/ankelkoss/UMI-3D-Hardware) | Apache-2.0 | 1 / 1 | 1 |
+
+### Библиотеки
+
+| Проект | Назначение и ценность | Оригинал | Форк | Лицензия | Ветки / теги | Releases |
+|---|---|---|---|---|---:|---:|
+| ikd-Tree | Инкрементальное k-d дерево для быстрых операций с облаками точек. | [original](https://github.com/hku-mars/ikd-Tree) | [archive](https://github.com/ankelkoss/ikd-Tree) | GPL-2.0 | 2 / 3 | 0 |
+| IKFoM | Инструментарий iterated Kalman filter, используемый в системах LIO. | [original](https://github.com/hku-mars/IKFoM) | [archive](https://github.com/ankelkoss/IKFoM) | GPL-2.0 | 2 / 0 | 0 |
+
+### Датасеты
+
+| Проект | Назначение и ценность | Оригинал | Форк | Лицензия | Ветки / теги | Releases |
+|---|---|---|---|---|---:|---:|
+| r3live_dataset | Описание и лицензия 14 ROS Bag последовательностей R3LIVE в сложных и вырожденных сценах. | [original](https://github.com/ziv-lin/r3live_dataset) | [archive](https://github.com/ankelkoss/r3live_dataset) | не указана | 1 / 0 | 0 |
+| UMI-3D-Dataset | Каталог датасетов и моделей UMI‑3D для обучения и воспроизводимости. | [original](https://github.com/Physical-Intelligence-Laboratory/UMI-3D-Dataset) | [archive](https://github.com/ankelkoss/UMI-3D-Dataset) | MIT | 1 / 0 | 0 |
+
+### Демонстрационные материалы
+
+| Проект | Назначение и ценность | Оригинал | Форк | Лицензия | Ветки / теги | Releases |
+|---|---|---|---|---|---:|---:|
+| r3live_preview | Ссылки и описание уникальных цветных point-cloud карт и mesh результатов R3LIVE. | [original](https://github.com/ziv-lin/r3live_preview) | [archive](https://github.com/ankelkoss/r3live_preview) | не указана | 1 / 0 | 0 |
+
+### Документация
+
+| Проект | Назначение и ценность | Оригинал | Форк | Лицензия | Ветки / теги | Releases |
+|---|---|---|---|---|---:|---:|
+| SLAM-HKU-MaRS-LAB | Навигационный каталог SLAM-разработок лаборатории HKU‑MARS. | [original](https://github.com/hku-mars/SLAM-HKU-MaRS-LAB) | [archive](https://github.com/ankelkoss/SLAM-HKU-MaRS-LAB) | не указана | 1 / 0 | 0 |
+
+### Драйверы
+
+| Проект | Назначение и ценность | Оригинал | Форк | Лицензия | Ветки / теги | Releases |
+|---|---|---|---|---|---:|---:|
+| livox_ros_driver_for_R2LIVE | Уникально модифицированный Livox ROS driver с временной синхронизацией для R2LIVE. | [original](https://github.com/ziv-lin/livox_ros_driver_for_R2LIVE) | [archive](https://github.com/ankelkoss/livox_ros_driver_for_R2LIVE) | NOASSERTION | 1 / 0 | 0 |
+| PULSAR_PX4 | Уникальная PX4-прошивка аппаратной платформы PULSAR. | [original](https://github.com/lawrence-cn/PULSAR_PX4) | [archive](https://github.com/ankelkoss/PULSAR_PX4) | BSD-3-Clause | 1 / 1 | 0 |
+
+### Инструменты
+
+| Проект | Назначение и ценность | Оригинал | Форк | Лицензия | Ветки / теги | Releases |
+|---|---|---|---|---|---:|---:|
+| mapping_eval | Утилиты оценки качества LiDAR-карт. | [original](https://github.com/hku-mars/mapping_eval) | [archive](https://github.com/ankelkoss/mapping_eval) | не указана | 1 / 0 | 0 |
+
+### Калибровка
+
+| Проект | Назначение и ценность | Оригинал | Форк | Лицензия | Ветки / теги | Releases |
+|---|---|---|---|---|---:|---:|
+| FAST-Calib | Практическая внешняя калибровка LiDAR–камера. | [original](https://github.com/hku-mars/FAST-Calib) | [archive](https://github.com/ankelkoss/FAST-Calib) | GPL-2.0 | 2 / 0 | 0 |
+| LiDAR_IMU_Init | Надёжная начальная оценка и калибровка связки LiDAR–IMU. | [original](https://github.com/hku-mars/LiDAR_IMU_Init) | [archive](https://github.com/ankelkoss/LiDAR_IMU_Init) | GPL-2.0 | 1 / 1 | 1 |
+| livox_camera_calib | Автоматическая targetless-калибровка Livox LiDAR и камеры. | [original](https://github.com/hku-mars/livox_camera_calib) | [archive](https://github.com/ankelkoss/livox_camera_calib) | GPL-2.0 | 1 / 0 | 0 |
+| mlcc | Быстрая внешняя калибровка нескольких LiDAR и камер. | [original](https://github.com/hku-mars/mlcc) | [archive](https://github.com/ankelkoss/mlcc) | GPL-2.0 | 1 / 0 | 0 |
+| multi_lidar_calib | Специализированные средства калибровки нескольких LiDAR. | [original](https://github.com/hku-mars/multi_lidar_calib) | [archive](https://github.com/ankelkoss/multi_lidar_calib) | не указана | 1 / 0 | 0 |
+
+### Картографирование
+
+| Проект | Назначение и ценность | Оригинал | Форк | Лицензия | Ветки / теги | Releases |
+|---|---|---|---|---|---:|---:|
+| BDM | Компактная boundary-карта занятости для крупномасштабных сцен. | [original](https://github.com/hku-mars/BDM) | [archive](https://github.com/ankelkoss/BDM) | GPL-3.0 | 1 / 0 | 0 |
+| D-Map | Высокодетальная карта занятости для современных LiDAR. | [original](https://github.com/hku-mars/D-Map) | [archive](https://github.com/ankelkoss/D-Map) | GPL-2.0 | 1 / 0 | 0 |
+| MultiMap | Адаптивное многомасштабное картографирование для DALIO. | [original](https://github.com/hku-mars/MultiMap) | [archive](https://github.com/ankelkoss/MultiMap) | GPL-3.0 | 1 / 0 | 0 |
+| ROG-Map | Robocentric occupancy grid для больших сцен и высокодетального LiDAR. | [original](https://github.com/hku-mars/ROG-Map) | [archive](https://github.com/ankelkoss/ROG-Map) | GPL-3.0 | 1 / 0 | 0 |
+| VoxelMap | Вероятностная адаптивная voxel-карта для LiDAR odometry. | [original](https://github.com/hku-mars/VoxelMap) | [archive](https://github.com/ankelkoss/VoxelMap) | не указана | 1 / 0 | 0 |
+
+### Обработка облаков
+
+| Проект | Назначение и ценность | Оригинал | Форк | Лицензия | Ветки / теги | Releases |
+|---|---|---|---|---|---:|---:|
+| M-detector | Микросекундное обнаружение движущихся точек в потоке LiDAR. | [original](https://github.com/hku-mars/M-detector) | [archive](https://github.com/ankelkoss/M-detector) | GPL-2.0 | 1 / 1 | 1 |
+
+### Оптимизация карт
+
+| Проект | Назначение и ценность | Оригинал | Форк | Лицензия | Ветки / теги | Releases |
+|---|---|---|---|---|---:|---:|
+| BALM | Эффективная bundle adjustment для согласования LiDAR-карт. | [original](https://github.com/hku-mars/BALM) | [archive](https://github.com/ankelkoss/BALM) | GPL-2.0 | 2 / 0 | 0 |
+| Global-LVBA | Глобальная LiDAR‑visual bundle adjustment после FAST‑LIVO2. | [original](https://github.com/xuankuzcr/Global-LVBA) | [archive](https://github.com/ankelkoss/Global-LVBA) | MIT | 1 / 0 | 0 |
+| HBA | Глобальная иерархическая оптимизация больших LiDAR-карт. | [original](https://github.com/hku-mars/HBA) | [archive](https://github.com/ankelkoss/HBA) | GPL-2.0 | 1 / 0 | 0 |
+| LAMM | Слияние крупномасштабных многосессионных point-cloud карт и удаление динамики. | [original](https://github.com/hku-mars/LAMM) | [archive](https://github.com/ankelkoss/LAMM) | не указана | 1 / 0 | 0 |
+
+### Прикладные системы
+
+| Проект | Назначение и ценность | Оригинал | Форк | Лицензия | Ветки / теги | Releases |
+|---|---|---|---|---|---:|---:|
+| slope_inspection | LiDAR-инспекция склонов под плотной растительностью с БПЛА. | [original](https://github.com/hku-mars/slope_inspection) | [archive](https://github.com/ankelkoss/slope_inspection) | GPL-2.0 | 1 / 0 | 0 |
+
+### Симуляция
+
+| Проект | Назначение и ценность | Оригинал | Форк | Лицензия | Ветки / теги | Releases |
+|---|---|---|---|---|---:|---:|
+| MARSIM | Point-realistic LiDAR-симулятор с уникальными картами помещений, лесов и парковок. | [original](https://github.com/hku-mars/MARSIM) | [archive](https://github.com/ankelkoss/MARSIM) | GPL-2.0 | 4 / 2 | 2 |
+
+### Уникальные зависимости
+
+| Проект | Назначение и ценность | Оригинал | Форк | Лицензия | Ветки / теги | Releases |
+|---|---|---|---|---|---:|---:|
+| gsplat_cpp | C++-компоненты Gaussian Splatting для GS‑SDF. | [original](https://github.com/jianhengLiu/gsplat_cpp) | [archive](https://github.com/ankelkoss/gsplat_cpp) | не указана | 2 / 0 | 0 |
+| kaolin_wisp_cpp | C++-адаптация компонентов Kaolin Wisp для GS‑SDF/M2Mapping. | [original](https://github.com/jianhengLiu/kaolin_wisp_cpp) | [archive](https://github.com/ankelkoss/kaolin_wisp_cpp) | не указана | 1 / 0 | 0 |
+| llog | Лёгкая logging-библиотека автора нейронных mapping-проектов. | [original](https://github.com/jianhengLiu/llog) | [archive](https://github.com/ankelkoss/llog) | не указана | 1 / 0 | 0 |
+| nerfacc_cpp | C++-компоненты NeRF acceleration для M2Mapping. | [original](https://github.com/jianhengLiu/nerfacc_cpp) | [archive](https://github.com/ankelkoss/nerfacc_cpp) | не указана | 1 / 0 | 0 |
+| ply_utils | PLY-утилиты автора GS‑SDF/M2Mapping, закреплённые как submodule. | [original](https://github.com/jianhengLiu/ply_utils) | [archive](https://github.com/ankelkoss/ply_utils) | не указана | 1 / 0 | 0 |
+| simple-knn | Специализированная KNN-реализация, закреплённая GS‑SDF. | [original](https://github.com/jianhengLiu/simple-knn) | [archive](https://github.com/ankelkoss/simple-knn) | NOASSERTION | 1 / 0 | 0 |
+| tcnn_binding | C++ binding к tiny-cuda-nn, используемый нейронной реконструкцией. | [original](https://github.com/jianhengLiu/tcnn_binding) | [archive](https://github.com/ankelkoss/tcnn_binding) | не указана | 1 / 0 | 0 |
+
+### Авторские модификации зависимостей
+
+| Проект | Назначение и ценность | Оригинал | Форк | Лицензия | Ветки / теги | Releases |
+|---|---|---|---|---|---:|---:|
+| kaolin | Авторская версия NVIDIA Kaolin, зафиксированная как подмодуль для 3D deep learning и нейронной реконструкции. | [original](https://github.com/jianhengLiu/kaolin) | [archive](https://github.com/ankelkoss/kaolin) | Apache-2.0 | 9 / 13 | 0 |
+| gsplat | Авторская версия CUDA-растеризатора Gaussian Splatting, необходимая для точного воспроизведения зависимых проектов. | [original](https://github.com/jianhengLiu/gsplat) | [archive](https://github.com/ankelkoss/gsplat) | Apache-2.0 | 68 / 21 | 0 |
+| nerfacc | Авторская версия ускорителя NeRF, используемая вложенной C++-обвязкой и экспериментальными пайплайнами. | [original](https://github.com/jianhengLiu/nerfacc) | [archive](https://github.com/ankelkoss/nerfacc) | не указана | 7 / 29 | 0 |
+
+### Loop closure
+
+| Проект | Назначение и ценность | Оригинал | Форк | Лицензия | Ветки / теги | Releases |
+|---|---|---|---|---|---:|---:|
+| btc_descriptor | Дескриптор BTC для распознавания мест по 3D-облакам точек. | [original](https://github.com/hku-mars/btc_descriptor) | [archive](https://github.com/ankelkoss/btc_descriptor) | не указана | 1 / 0 | 0 |
+| iBTC | LiDAR-camera place recognition для сложных и вырожденных сцен, включая длинные коридоры. | [original](https://github.com/hku-mars/iBTC) | [archive](https://github.com/ankelkoss/iBTC) | GPL-2.0 | 1 / 0 | 0 |
+| STD | 3D-дескриптор для place recognition и loop closure по облакам точек. | [original](https://github.com/hku-mars/STD) | [archive](https://github.com/ankelkoss/STD) | GPL-2.0 | 1 / 0 | 0 |
+
+### SLAM и одометрия
+
+| Проект | Назначение и ценность | Оригинал | Форк | Лицензия | Ветки / теги | Releases |
+|---|---|---|---|---|---:|---:|
+| DALIO | LIO с распознаванием геометрического вырождения; особенно полезен в тоннелях и коридорах. | [original](https://github.com/hku-mars/DALIO) | [archive](https://github.com/ankelkoss/DALIO) | не указана | 1 / 0 | 0 |
+| decentralized_loam | Децентрализованные калибровка, локализация и картографирование несколькими LiDAR. | [original](https://github.com/hku-mars/decentralized_loam) | [archive](https://github.com/ankelkoss/decentralized_loam) | GPL-2.0 | 2 / 0 | 0 |
+| FAST_LIO | Быстрая и устойчивая LiDAR-inertial odometry, базовая технология семейства HKU‑MARS. | [original](https://github.com/hku-mars/FAST_LIO) | [archive](https://github.com/ankelkoss/FAST_LIO) | GPL-2.0 | 2 / 0 | 0 |
+| FAST-LIVO | Тесно связанная LiDAR–IMU–visual odometry с прямым использованием изображения. | [original](https://github.com/hku-mars/FAST-LIVO) | [archive](https://github.com/ankelkoss/FAST-LIVO) | GPL-2.0 | 1 / 0 | 0 |
+| FAST-LIVO-RS | LIVO с учётом rolling-shutter искажений камеры. | [original](https://github.com/hku-mars/FAST-LIVO-RS) | [archive](https://github.com/ankelkoss/FAST-LIVO-RS) | не указана | 1 / 0 | 0 |
+| FAST-LIVO2 | Быстрая LIVO для цветных облаков точек, mesh и нейронной реконструкции. | [original](https://github.com/hku-mars/FAST-LIVO2) | [archive](https://github.com/ankelkoss/FAST-LIVO2) | GPL-2.0 | 1 / 0 | 0 |
+| loam_livox | LOAM, адаптированный для неравномерной развёртки Livox. | [original](https://github.com/hku-mars/loam_livox) | [archive](https://github.com/ankelkoss/loam_livox) | GPL-2.0 | 1 / 1 | 1 |
+| LTAOM | Долговременная ассоциация, loop closure и многосессионное LIO-картографирование. | [original](https://github.com/hku-mars/LTAOM) | [archive](https://github.com/ankelkoss/LTAOM) | Apache-2.0 | 1 / 0 | 0 |
+| Point-LIO | Высокочастотная LiDAR-inertial odometry для агрессивного движения. | [original](https://github.com/hku-mars/Point-LIO) | [archive](https://github.com/ankelkoss/Point-LIO) | NOASSERTION | 2 / 0 | 0 |
+| r2live | Предшественник R3LIVE: тесно связанная LiDAR–IMU–visual оценка состояния и карта. | [original](https://github.com/hku-mars/r2live) | [archive](https://github.com/ankelkoss/r2live) | GPL-2.0 | 1 / 0 | 0 |
+| r3live | Цветное LiDAR–IMU–visual картографирование, point cloud и mesh реконструкция. | [original](https://github.com/hku-mars/r3live) | [archive](https://github.com/ankelkoss/r3live) | GPL-2.0 | 1 / 1 | 1 |
+| Swarm-LIO2 | Децентрализованная LIO для групп LiDAR-БПЛА. | [original](https://github.com/hku-mars/Swarm-LIO2) | [archive](https://github.com/ankelkoss/Swarm-LIO2) | GPL-2.0 | 1 / 0 | 0 |
+| UMI-3D | Полный SLAM и data-processing pipeline портативной UMI‑3D системы. | [original](https://github.com/hku-mars/UMI-3D) | [archive](https://github.com/ankelkoss/UMI-3D) | GPL-2.0 | 1 / 1 | 1 |
+| Voxel-SLAM | Voxel-based SLAM с loop closure и online relocalization. | [original](https://github.com/hku-mars/Voxel-SLAM) | [archive](https://github.com/ankelkoss/Voxel-SLAM) | GPL-2.0 | 1 / 0 | 0 |
+
+## Уникальные зависимости
+
+- В `FAST_LIO` submodule `ikd-Tree` архивируется отдельным форком, включая ветку `fast_lio`.
+- Для `GS-SDF` и `M2Mapping` отдельно сохраняются авторские `ply_utils`, `llog`, `kaolin_wisp_cpp`, `tcnn_binding`, `gsplat_cpp`, `simple-knn` и `nerfacc_cpp`.
+- Вложенные авторские версии `kaolin`, `gsplat` и `nerfacc` также сохраняются отдельными форками; их общедоступные submodules (`CUB`, `GLM`, `pycolmap` и benchmark-зависимости) не дублируются.
+- В форке `ROG-Map` дополнительно сохраняется ветка `neural_mapping` из форка автора `jianhengLiu/ROG-Map`.
+- Для `PULSAR` отдельно сохраняется `lawrence-cn/PULSAR_PX4`.
+
+## Дополнительные материалы
+
+### Сохраняются
+
+- `MARSIM`: [high_res_maps](https://github.com/ankelkoss/MARSIM/releases/tag/high_res_maps) и [low_res_maps](https://github.com/ankelkoss/MARSIM/releases/tag/low_res_maps) — 20 point-cloud карт, 9 143 916 443 байта; размеры и 20 SHA‑256 проверены.
+- `M-detector`: [FAST_LIO.zip](https://github.com/ankelkoss/M-detector/releases/tag/FAST_LIO) — 238 366 байт, SHA‑256 проверен.
+- `R3LIVE-dataset`: [архивный Release](https://github.com/ankelkoss/r3live_dataset/releases/tag/r3live-dataset-archive-2026-12-02) — 14 ROS Bag, 55 858 610 427 байт, лицензия CC BY-NC-SA 4.0; крупные файлы разделены, все части, размеры, digests и инструкции восстановления проверены.
+- Метаданные оригинальных Releases для `loam_livox`, `r3live`, `UMI-3D` и `UMI-3D-Hardware`.
+
+### Не дублируются
+
+- `LiDAR_IMU_Init` release asset `ceres-solver-2.0.0.zip`: сторонняя общедоступная зависимость.
+- KITTI, NCLT, Hilti, Replica и другие независимо доступные публичные датасеты.
+- Научные статьи, arXiv, ROS, CUDA, PCL, OpenCV, Eigen, Ceres, GTSAM и стандартные драйверы.
+
+### Только ссылки
+
+Внешние ROS Bag, point-cloud, calibration и demo-файлы без явной лицензии на повторное распространение перечисляются в исходных README и не копируются. Особенно это относится к материалам в Google Drive, OneDrive, Baidu NetDisk, Notion и Figshare, если авторы не указали лицензию.
+
+## Проверка целостности
+
+Для каждого форка проверяются:
+
+1. Связь `parent/source` с оригиналом.
+2. Полный набор веток и тегов и их commit SHA.
+3. Наличие submodule refs и закреплённых коммитов.
+4. Releases, имена assets, размеры и SHA‑256.
+5. Отсутствие Git LFS pointers без доступных объектов.
+6. Отсутствие изменений в оригинальных ветках пользователя.
+
+## Ограничения
+
+- Fork GitHub не переносит Issues, Pull Requests и Releases автоматически; значимые ссылки и отдельно разрешённые assets фиксируются здесь.
+- Пустые GitHub Wiki не копируются.
+- Материалы без лицензии не переопубликовываются.
+- Архив не гарантирует работоспособность проектов на современном окружении: проекты намеренно не устанавливались и не компилировались.
+
