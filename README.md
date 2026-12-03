@@ -9,7 +9,7 @@
 - Исходные ветки авторов не изменяются.
 - Отсутствующие ветки и теги добавляются только без перезаписи пользовательских refs.
 - Уникальные крупные материалы сохраняются в Releases соответствующих форков.
-- Общедоступные сторонние датасеты, библиотеки и публикации не дублируются.
+- Неизменённые общедоступные сторонние датасеты, библиотеки и публикации не дублируются; авторские модификации и перепакованные варианты сохраняются.
 - Материалы без явного разрешения на перераспространение фиксируются ссылками и метаданными.
 - Контроль целостности выполняется сравнением refs, размеров и SHA‑256.
 
@@ -39,7 +39,7 @@
 - Отобрано и сохранено: 67 репозиториев (1 существовавший форк и 66 новых).
 - Проверено: 160 upstream-веток и 76 тегов; пропусков и расхождений нет.
 - Проверено 9 целевых Releases.
-- Дополнительно сохранено 35 уникальных исходных файлов общим объёмом 65 002 765 236 байт; с checksum/metadata assets загружено 65 002 779 350 байт.
+- Дополнительно сохранено 36 уникальных исходных файлов общим объёмом 65 014 834 879 байт; с checksum/metadata assets загружено 65 014 848 993 байта.
 - Итоговая проверка целостности: пройдена.
 
 ## Каталог
@@ -214,13 +214,13 @@
 ### Сохраняются
 
 - `MARSIM`: [high_res_maps](https://github.com/ankelkoss/MARSIM/releases/tag/high_res_maps) и [low_res_maps](https://github.com/ankelkoss/MARSIM/releases/tag/low_res_maps) — 20 point-cloud карт, 9 143 916 443 байта; размеры и 20 SHA‑256 проверены.
-- `M-detector`: [FAST_LIO.zip](https://github.com/ankelkoss/M-detector/releases/tag/FAST_LIO) — 238 366 байт, SHA‑256 проверен.
+- `M-detector`: [FAST_LIO.zip](https://github.com/ankelkoss/M-detector/releases/tag/FAST_LIO) — 238 366 байт, SHA‑256 проверен.`n- `LiDAR_IMU_Init`: [ceres-solver-2.0.0.zip](https://github.com/ankelkoss/LiDAR_IMU_Init/releases/download/v1.0/ceres-solver-2.0.0.zip) — авторский repack Ceres 2.0.0, 12 069 643 байта; 678 официальных файлов совпадают, добавлены 116 generated docs/VERSION, SHA‑256 проверен.
 - `R3LIVE-dataset`: [архивный Release](https://github.com/ankelkoss/r3live_dataset/releases/tag/r3live-dataset-archive-2026-12-02) — 14 ROS Bag, 55 858 610 427 байт, лицензия CC BY-NC-SA 4.0; крупные файлы разделены, все части, размеры, digests и инструкции восстановления проверены.
 - Метаданные оригинальных Releases для `loam_livox`, `r3live`, `UMI-3D` и `UMI-3D-Hardware`.
 
 ### Не дублируются
 
-- `LiDAR_IMU_Init` release asset `ceres-solver-2.0.0.zip`: сторонняя общедоступная зависимость.
+- Неизменённые upstream-библиотеки и стандартные пакеты не дублируются; их авторские модификации и project-specific repack архивируются.
 - KITTI, NCLT, Hilti, Replica и другие независимо доступные публичные датасеты.
 - Научные статьи, arXiv, ROS, CUDA, PCL, OpenCV, Eigen, Ceres, GTSAM и стандартные драйверы.
 
