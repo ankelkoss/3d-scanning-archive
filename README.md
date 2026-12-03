@@ -38,8 +38,8 @@
 - Проанализировано: 106 публичных репозиториев HKU‑MARS и автора R3LIVE, плюс непосредственно связанные зависимости и аппаратные проекты.
 - Отобрано и сохранено: 67 репозиториев (1 существовавший форк и 66 новых).
 - Проверено: 160 upstream-веток и 76 тегов; пропусков и расхождений нет.
-- Проверено 9 целевых Releases.
-- Дополнительно сохранено 36 уникальных исходных файлов общим объёмом 65 014 834 879 байт; с checksum/metadata assets загружено 65 014 848 993 байта.
+- Проверено 11 целевых Releases.
+- Дополнительно сохранено 40 уникальных исходных файлов общим объёмом 77 102 475 026 байт; с checksum/metadata assets загружено 77 102 494 353 байта.
 - Итоговая проверка целостности: пройдена.
 
 ## Каталог
@@ -51,7 +51,7 @@
 | GS-SDF | LiDAR-augmented Gaussian Splatting и neural SDF для геометрически согласованной реконструкции. | [original](https://github.com/hku-mars/GS-SDF) | [archive](https://github.com/ankelkoss/GS-SDF) | GPL-2.0 | 2 / 1 | 0 |
 | ImMesh | Немедленная локализация и построение полигональной сетки по LiDAR. | [original](https://github.com/hku-mars/ImMesh) | [archive](https://github.com/ankelkoss/ImMesh) | не указана | 1 / 0 | 0 |
 | M2Mapping | Нейронная реконструкция поверхности и рендеринг для LiDAR‑visual систем. | [original](https://github.com/hku-mars/M2Mapping) | [archive](https://github.com/ankelkoss/M2Mapping) | GPL-2.0 | 1 / 0 | 0 |
-| Mesh-Learner | Обучаемое текстурирование mesh сферическими гармониками. | [original](https://github.com/hku-mars/Mesh-Learner) | [archive](https://github.com/ankelkoss/Mesh-Learner) | GPL-2.0 | 1 / 0 | 0 |
+| Mesh-Learner | Обучаемое текстурирование mesh сферическими гармониками. | [original](https://github.com/hku-mars/Mesh-Learner) | [archive](https://github.com/ankelkoss/Mesh-Learner) | GPL-2.0 | 1 / 0 | 1 |
 | SpaRV | Sparse Radiance Voxels для масштабируемого LiDAR‑visual mapping и rendering. | [original](https://github.com/hku-mars/SpaRV) | [archive](https://github.com/ankelkoss/SpaRV) | GPL-3.0 | 1 / 0 | 0 |
 
 ### Аппаратные платформы
@@ -198,7 +198,7 @@
 | r2live | Предшественник R3LIVE: тесно связанная LiDAR–IMU–visual оценка состояния и карта. | [original](https://github.com/hku-mars/r2live) | [archive](https://github.com/ankelkoss/r2live) | GPL-2.0 | 1 / 0 | 0 |
 | r3live | Цветное LiDAR–IMU–visual картографирование, point cloud и mesh реконструкция. | [original](https://github.com/hku-mars/r3live) | [archive](https://github.com/ankelkoss/r3live) | GPL-2.0 | 1 / 1 | 1 |
 | Swarm-LIO2 | Децентрализованная LIO для групп LiDAR-БПЛА. | [original](https://github.com/hku-mars/Swarm-LIO2) | [archive](https://github.com/ankelkoss/Swarm-LIO2) | GPL-2.0 | 1 / 0 | 0 |
-| UMI-3D | Полный SLAM и data-processing pipeline портативной UMI‑3D системы. | [original](https://github.com/hku-mars/UMI-3D) | [archive](https://github.com/ankelkoss/UMI-3D) | GPL-2.0 | 1 / 1 | 1 |
+| UMI-3D | Полный SLAM и data-processing pipeline портативной UMI‑3D системы. | [original](https://github.com/hku-mars/UMI-3D) | [archive](https://github.com/ankelkoss/UMI-3D) | GPL-2.0 | 1 / 1 | 2 |
 | Voxel-SLAM | Voxel-based SLAM с loop closure и online relocalization. | [original](https://github.com/hku-mars/Voxel-SLAM) | [archive](https://github.com/ankelkoss/Voxel-SLAM) | GPL-2.0 | 1 / 0 | 0 |
 
 ## Уникальные зависимости
@@ -217,6 +217,8 @@
 - `M-detector`: [FAST_LIO.zip](https://github.com/ankelkoss/M-detector/releases/tag/FAST_LIO) — 238 366 байт, SHA‑256 проверен.
 - `LiDAR_IMU_Init`: [ceres-solver-2.0.0.zip](https://github.com/ankelkoss/LiDAR_IMU_Init/releases/download/v1.0/ceres-solver-2.0.0.zip) — авторский repack Ceres 2.0.0, 12 069 643 байта; 678 официальных файлов совпадают, добавлены 116 generated docs/VERSION, SHA‑256 проверен.
 - `R3LIVE-dataset`: [архивный Release](https://github.com/ankelkoss/r3live_dataset/releases/tag/r3live-dataset-archive-2026-12-02) — 14 ROS Bag, 55 858 610 427 байт, лицензия CC BY-NC-SA 4.0; крупные файлы разделены, все части, размеры, digests и инструкции восстановления проверены.
+- `Mesh-Learner`: [архивный Release](https://github.com/ankelkoss/Mesh-Learner/releases/tag/licensed-dataset-2026-12-03) — авторский датасет 3 766 701 013 байт под CC BY-NC 4.0; исходный ZIP разделён на 2 части, SHA‑256 исходника и частей проверены.
+- `UMI-3D`: [архивный Release](https://github.com/ankelkoss/UMI-3D/releases/tag/licensed-datasets-2026-12-03) — три project-specific датасета Cup, Curtain и Door + Cup общим объёмом 8 320 939 134 байта под MIT; опубликованы 6 частей, лицензии и манифесты с SHA‑256.
 - Метаданные оригинальных Releases для `loam_livox`, `r3live`, `UMI-3D` и `UMI-3D-Hardware`.
 
 ### Не дублируются

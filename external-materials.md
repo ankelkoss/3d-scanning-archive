@@ -7,6 +7,8 @@
 - MARSIM: 20 авторских point-cloud карт из двух upstream Releases.
 - M-detector: авторский Release Asset `FAST_LIO.zip`.
 - R3LIVE dataset: 14 ROS Bag последовательностей под CC BY-NC-SA 4.0, с разбиением больших файлов и SHA-256.
+- Mesh-Learner dataset: авторский ZIP под CC BY-NC 4.0, с разбиением и SHA-256.
+- UMI-3D datasets: три project-specific Zarr-архива под MIT, с разбиением и SHA-256.
 
 | Проект | Ссылка | Решение | Причина |
 |---|---|---|---|
@@ -77,7 +79,7 @@
 | hku-mars/M2Mapping | [источник](https://furtive-lamprey-00b.notion.site/M2Mapping-Results-bf02b1b1ebbd443099e2f076019d1c51) | Ссылка сохранена; автоматическое копирование не выполнялось | Требуется учитывать лицензию и независимую доступность |
 | hku-mars/M2Mapping | [источник](https://jianhengliu.github.io/Projects/M2Mapping/) | Ссылка сохранена; автоматическое копирование не выполнялось | Требуется учитывать лицензию и независимую доступность |
 | hku-mars/M2Mapping | [источник](https://www.youtube.com/watch?v=XFzzAGVbzek) | Ссылка сохранена; автоматическое копирование не выполнялось | Требуется учитывать лицензию и независимую доступность |
-| hku-mars/Mesh-Learner | [источник](https://figshare.com/s/3a1898c06b8c99b88cc8) | Ссылка сохранена; автоматическое копирование не выполнялось | Требуется учитывать лицензию и независимую доступность |
+| hku-mars/Mesh-Learner | [источник](https://figshare.com/s/3a1898c06b8c99b88cc8) | [Сохранено в Release](https://github.com/ankelkoss/Mesh-Learner/releases/tag/licensed-dataset-2026-12-03) | Авторский датасет, CC BY-NC 4.0; размер и SHA‑256 проверены |
 | hku-mars/Mesh-Learner | [источник](https://github.com/facebookresearch/Replica-Dataset) | Не дублируется | Сторонний общедоступный GitHub‑проект или ссылка на код |
 | hku-mars/mlcc | [источник](https://drive.google.com/drive/folders/1fpk-eDX5nCi7UkkYKialHD-fgGdUGelk?usp=sharing) | Ссылка сохранена; автоматическое копирование не выполнялось | Требуется учитывать лицензию и независимую доступность |
 | hku-mars/mlcc | [источник](https://drive.google.com/file/d/1cwjf2Uei2vX2Uqcz5DJtDTPlRcl592sn/view?usp=sharing) | Ссылка сохранена; автоматическое копирование не выполнялось | Требуется учитывать лицензию и независимую доступность |
@@ -117,6 +119,9 @@
 | hku-mars/STD | [источник](https://www.cvlibs.net/datasets/kitti/eval_odometry.php) | Не дублируется | Общедоступный сторонний датасет |
 | hku-mars/Swarm-LIO2 | [источник](https://drive.google.com/drive/folders/17e-Fe5h3LApskJFN_Z0GEGu4ZoavBZsr?usp=sharing) | Ссылка сохранена; автоматическое копирование не выполнялось | Требуется учитывать лицензию и независимую доступность |
 | hku-mars/UMI-3D | [источник](https://github.com/Physical-Intelligence-Laboratory/UMI-3D-Dataset) | Сохранено форком | Репозиторий входит в каталог архива |
+| hku-mars/UMI-3D | [Cup dataset](https://huggingface.co/datasets/ZIMBOT/umi-3d-dataset-cup) | [Сохранено в Release](https://github.com/ankelkoss/UMI-3D/releases/tag/licensed-datasets-2026-12-03) | Project-specific датасет, MIT; размер и SHA‑256 проверены |
+| hku-mars/UMI-3D | [Curtain dataset](https://huggingface.co/datasets/ZIMBOT/umi-3d-dataset-curtain) | [Сохранено в Release](https://github.com/ankelkoss/UMI-3D/releases/tag/licensed-datasets-2026-12-03) | Project-specific датасет, MIT; размер и SHA‑256 проверены |
+| hku-mars/UMI-3D | [Door + Cup dataset](https://huggingface.co/datasets/ZIMBOT/umi-3d-dataset-door-cup) | [Сохранено в Release](https://github.com/ankelkoss/UMI-3D/releases/tag/licensed-datasets-2026-12-03) | Project-specific датасет, MIT; размер и SHA‑256 проверены |
 | hku-mars/Voxel-SLAM | [источник](https://1drv.ms/f/c/8b1ef18ae4181c8d/EpjsGW6coYlMvBWo8TlgJXoBttAuoocLi24V6kw-r_3A8w?e=vVB6RY) | Ссылка сохранена; автоматическое копирование не выполнялось | Требуется учитывать лицензию и независимую доступность |
 | hku-mars/Voxel-SLAM | [источник](https://1drv.ms/f/c/8b1ef18ae4181c8d/Epp5AQ2Oq1VNhC6MIuCAtN4BJC9jx9VvuVx7VT_cdlvD0A?e=8mXYdc) | Ссылка сохранена; автоматическое копирование не выполнялось | Требуется учитывать лицензию и независимую доступность |
 | hku-mars/Voxel-SLAM | [источник](https://1drv.ms/f/c/8b1ef18ae4181c8d/ErEznhkJzTxJiLuJ8AQDGS0BvCy6KsuaWF2D6cnx061GEQ?e=dMRSlf) | Ссылка сохранена; автоматическое копирование не выполнялось | Требуется учитывать лицензию и независимую доступность |
