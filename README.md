@@ -211,6 +211,8 @@
 
 ## Дополнительные материалы
 
+Материалы из внешних ссылок без подтверждённых условий публичного перераспространения собираются в отдельном [приватном репозитории `3d-scanning-external-materials-private`](https://github.com/ankelkoss/3d-scanning-external-materials-private). Доступ к нему имеет только владелец и явно добавленные участники; публичный каталог хранит ссылки, статусы и общие итоги.
+
 ### Сохраняются
 
 - `MARSIM`: [high_res_maps](https://github.com/ankelkoss/MARSIM/releases/tag/high_res_maps) и [low_res_maps](https://github.com/ankelkoss/MARSIM/releases/tag/low_res_maps) — 20 point-cloud карт, 9 143 916 443 байта; размеры и 20 SHA‑256 проверены.
