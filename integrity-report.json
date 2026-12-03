@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:41:10.220Z",
+  "generated_at": "2026-12-03T11:35:32.4874492Z",
   "account": "ankelkoss",
   "status": "complete",
   "repository_analysis": {
@@ -1056,9 +1056,9 @@
     ]
   },
   "archived_materials": {
-    "unique_source_files": 35,
-    "original_payload_bytes": 65002765236,
-    "uploaded_release_asset_bytes_including_manifests": 65002779350,
+    "unique_source_files": 36,
+    "original_payload_bytes": 65014834879,
+    "uploaded_release_asset_bytes_including_manifests": 65014848993,
     "marsim": {
       "files": 20,
       "original_bytes": 9143916443,
@@ -1324,21 +1324,32 @@
           "data_assets": 11
         }
       ]
+    },
+    "ceres_solver_repack": {
+      "files": 1,
+      "original_bytes": 12069643,
+      "name": "ceres-solver-2.0.0.zip",
+      "sha256": "c4c1ef21a6b4f34174f28b6a27787f57353c1fa9c77d6e849d3ed20bff041ee5",
+      "verified": true,
+      "url": "https://github.com/ankelkoss/LiDAR_IMU_Init/releases/download/v1.0/ceres-solver-2.0.0.zip",
+      "comparison": {
+        "official_tag": "2.0.0",
+        "official_entries": 678,
+        "repack_entries": 794,
+        "identical_common_entries": 678,
+        "added_generated_docs_and_version": 116,
+        "modified_common_entries": 0
+      }
     }
   },
   "excluded": {
-    "lidar_imu_init_ceres_asset": {
-      "name": "ceres-solver-2.0.0.zip",
-      "size_bytes": 12069643,
-      "reason": "Common independently available third-party dependency"
-    },
-    "public_datasets_and_libraries": "Not duplicated when independently available",
+    "public_datasets_and_libraries": "Only unmodified dependencies and independently available public datasets are not duplicated; modified or project-specific repacks are archived.",
     "materials_without_redistribution_permission": "Links and metadata only"
   },
   "known_events": [
     "GitHub fork endpoint secondary rate limit was handled with exponential cooldown and 370-second pacing.",
     "A legacy owner alias for LIV_handhold returned 401; the fork was created from canonical xuankuzcr/LIV_handhold.",
-    "GitHub Actions had a service incident during the task; final MARSIM and R3LIVE runs completed successfully."
+    "GitHub Actions had a service incident during the task; final MARSIM and R3LIVE runs completed successfully.",
+    "Policy updated: modified or project-specific repacks of otherwise public dependencies are archived."
   ]
 }
-
