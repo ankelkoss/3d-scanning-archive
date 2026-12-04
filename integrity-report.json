@@ -1540,7 +1540,7 @@
         "original_path": "loop_hku_zym.bag",
         "expected_size_bytes": 4319065082,
         "actual_size_bytes": 2040,
-        "reason": "download returned unexpected content"
+        "reason": "download returned unexpected content (Google Drive 'Quota exceeded' HTML page, 2040 bytes; temporary quota, re-probed 2026-12-04)"
       },
       {
         "project": "hku-mars/HBA",
@@ -1552,7 +1552,7 @@
         "original_path": "kitti07.zip",
         "expected_size_bytes": 1605571917,
         "actual_size_bytes": 2040,
-        "reason": "download returned unexpected content"
+        "reason": "download returned unexpected content (Google Drive 'Quota exceeded' HTML page, 2040 bytes; temporary quota, re-probed 2026-12-04)"
       }
     ],
     "verification": "Every transferred file has a source URL, expected-size check, original SHA-256, per-asset SHA-256, and remote GitHub asset size/digest verification."
