@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-03T11:35:32.4874492Z",
+  "generated_at": "2026-12-04T16:11:57.423083+00:00",
   "account": "ankelkoss",
   "status": "complete",
   "repository_analysis": {
     "public_repositories_reviewed": 106,
-    "selected_repositories": 67,
+    "selected_repositories": 69,
     "previously_existing_forks": 1,
-    "new_forks_created": 66,
+    "new_forks_created": 68,
     "unavailable_selected_repositories": 0
   },
   "git_integrity": {
-    "forks_verified": 67,
-    "upstream_branches_verified": 160,
-    "upstream_tags_verified": 76,
+    "forks_verified": 69,
+    "upstream_branches_verified": 163,
+    "upstream_tags_verified": 109,
     "missing_refs": 0,
     "divergent_refs_left_untouched": 0,
     "special_author_branch": {
@@ -25,1014 +25,1105 @@
         "source": "hku-mars/BALM",
         "target": "ankelkoss/BALM",
         "status": "audited",
+        "fork_relation_ok": true,
         "branches": {
           "upstream_count": 2,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         },
         "tags": {
           "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         }
       },
       {
         "source": "hku-mars/BDM",
         "target": "ankelkoss/BDM",
         "status": "audited",
+        "fork_relation_ok": true,
         "branches": {
           "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         },
         "tags": {
           "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         }
       },
       {
         "source": "hku-mars/btc_descriptor",
         "target": "ankelkoss/btc_descriptor",
         "status": "audited",
+        "fork_relation_ok": true,
         "branches": {
           "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         },
         "tags": {
           "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "ziv-lin/ceres-solver",
+        "target": "ankelkoss/ceres-solver",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 2,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 33,
+          "missing": [],
+          "divergent": []
         }
       },
       {
         "source": "hku-mars/D-Map",
         "target": "ankelkoss/D-Map",
         "status": "audited",
+        "fork_relation_ok": true,
         "branches": {
           "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         },
         "tags": {
           "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         }
       },
       {
         "source": "hku-mars/DALIO",
         "target": "ankelkoss/DALIO",
         "status": "audited",
+        "fork_relation_ok": true,
         "branches": {
           "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         },
         "tags": {
           "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         }
       },
       {
         "source": "hku-mars/decentralized_loam",
         "target": "ankelkoss/decentralized_loam",
         "status": "audited",
+        "fork_relation_ok": true,
         "branches": {
           "upstream_count": 2,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         },
         "tags": {
           "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/FAST_LIO",
-        "target": "ankelkoss/FAST_LIO",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 2,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         }
       },
       {
         "source": "hku-mars/FAST-Calib",
         "target": "ankelkoss/FAST-Calib",
         "status": "audited",
+        "fork_relation_ok": true,
         "branches": {
           "upstream_count": 2,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         },
         "tags": {
           "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         }
       },
       {
         "source": "hku-mars/FAST-LIVO",
         "target": "ankelkoss/FAST-LIVO",
         "status": "audited",
+        "fork_relation_ok": true,
         "branches": {
           "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         },
         "tags": {
           "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         }
       },
       {
         "source": "hku-mars/FAST-LIVO-RS",
         "target": "ankelkoss/FAST-LIVO-RS",
         "status": "audited",
+        "fork_relation_ok": true,
         "branches": {
           "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         },
         "tags": {
           "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         }
       },
       {
         "source": "hku-mars/FAST-LIVO2",
         "target": "ankelkoss/FAST-LIVO2",
         "status": "audited",
+        "fork_relation_ok": true,
         "branches": {
           "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         },
         "tags": {
           "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         }
       },
       {
-        "source": "hku-mars/GS-SDF",
-        "target": "ankelkoss/GS-SDF",
+        "source": "hku-mars/FAST_LIO",
+        "target": "ankelkoss/FAST_LIO",
         "status": "audited",
+        "fork_relation_ok": true,
         "branches": {
           "upstream_count": 2,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/HBA",
-        "target": "ankelkoss/HBA",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         },
         "tags": {
           "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/iBTC",
-        "target": "ankelkoss/iBTC",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/ikd-Tree",
-        "target": "ankelkoss/ikd-Tree",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 2,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 3,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/IKFoM",
-        "target": "ankelkoss/IKFoM",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 2,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/ImMesh",
-        "target": "ankelkoss/ImMesh",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/LAMM",
-        "target": "ankelkoss/LAMM",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/lidar_car_platfrom",
-        "target": "ankelkoss/lidar_car_platfrom",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/LiDAR_IMU_Init",
-        "target": "ankelkoss/LiDAR_IMU_Init",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/LIV_handhold_2",
-        "target": "ankelkoss/LIV_handhold_2",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/livox_camera_calib",
-        "target": "ankelkoss/livox_camera_calib",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/Livox_handheld",
-        "target": "ankelkoss/Livox_handheld",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/loam_livox",
-        "target": "ankelkoss/loam_livox",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/LTAOM",
-        "target": "ankelkoss/LTAOM",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/M-detector",
-        "target": "ankelkoss/M-detector",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/M2Mapping",
-        "target": "ankelkoss/M2Mapping",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/mapping_eval",
-        "target": "ankelkoss/mapping_eval",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/MARSIM",
-        "target": "ankelkoss/MARSIM",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 4,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 2,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/Mesh-Learner",
-        "target": "ankelkoss/Mesh-Learner",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/mlcc",
-        "target": "ankelkoss/mlcc",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/multi_lidar_calib",
-        "target": "ankelkoss/multi_lidar_calib",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/MultiMap",
-        "target": "ankelkoss/MultiMap",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/Point-LIO",
-        "target": "ankelkoss/Point-LIO",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 2,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/PULSAR",
-        "target": "ankelkoss/PULSAR",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/r2live",
-        "target": "ankelkoss/r2live",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/r3live",
-        "target": "ankelkoss/r3live",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/ROG-Map",
-        "target": "ankelkoss/ROG-Map",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/SLAM-HKU-MaRS-LAB",
-        "target": "ankelkoss/SLAM-HKU-MaRS-LAB",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/slope_inspection",
-        "target": "ankelkoss/slope_inspection",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/SpaRV",
-        "target": "ankelkoss/SpaRV",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/STD",
-        "target": "ankelkoss/STD",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/SUPER-Hardware",
-        "target": "ankelkoss/SUPER-Hardware",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/Swarm-LIO2",
-        "target": "ankelkoss/Swarm-LIO2",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/UMI-3D",
-        "target": "ankelkoss/UMI-3D",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/Voxel-SLAM",
-        "target": "ankelkoss/Voxel-SLAM",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "hku-mars/VoxelMap",
-        "target": "ankelkoss/VoxelMap",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "jianhengLiu/gsplat",
-        "target": "ankelkoss/gsplat",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 68,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 21,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "jianhengLiu/gsplat_cpp",
-        "target": "ankelkoss/gsplat_cpp",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 2,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "jianhengLiu/kaolin",
-        "target": "ankelkoss/kaolin",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 9,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 13,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "jianhengLiu/kaolin_wisp_cpp",
-        "target": "ankelkoss/kaolin_wisp_cpp",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "jianhengLiu/llog",
-        "target": "ankelkoss/llog",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "jianhengLiu/nerfacc",
-        "target": "ankelkoss/nerfacc",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 7,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 29,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "jianhengLiu/nerfacc_cpp",
-        "target": "ankelkoss/nerfacc_cpp",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "jianhengLiu/ply_utils",
-        "target": "ankelkoss/ply_utils",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "jianhengLiu/simple-knn",
-        "target": "ankelkoss/simple-knn",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "jianhengLiu/tcnn_binding",
-        "target": "ankelkoss/tcnn_binding",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "lawrence-cn/PULSAR_PX4",
-        "target": "ankelkoss/PULSAR_PX4",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "Physical-Intelligence-Laboratory/UMI-3D-Dataset",
-        "target": "ankelkoss/UMI-3D-Dataset",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "Physical-Intelligence-Laboratory/UMI-3D-Hardware",
-        "target": "ankelkoss/UMI-3D-Hardware",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        }
-      },
-      {
-        "source": "xuankuzcr/LIV_handhold",
-        "target": "ankelkoss/LIV_handhold",
-        "status": "audited",
-        "branches": {
-          "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
-        },
-        "tags": {
-          "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         }
       },
       {
         "source": "xuankuzcr/Global-LVBA",
         "target": "ankelkoss/Global-LVBA",
         "status": "audited",
+        "fork_relation_ok": true,
         "branches": {
           "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         },
         "tags": {
           "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/GS-SDF",
+        "target": "ankelkoss/GS-SDF",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 2,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "jianhengLiu/gsplat",
+        "target": "ankelkoss/gsplat",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 68,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 21,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "jianhengLiu/gsplat_cpp",
+        "target": "ankelkoss/gsplat_cpp",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 2,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/HBA",
+        "target": "ankelkoss/HBA",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/iBTC",
+        "target": "ankelkoss/iBTC",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/ikd-Tree",
+        "target": "ankelkoss/ikd-Tree",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 2,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 3,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/IKFoM",
+        "target": "ankelkoss/IKFoM",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 2,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/ImMesh",
+        "target": "ankelkoss/ImMesh",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "ziv-lin/ImMesh_release",
+        "target": "ankelkoss/ImMesh_release",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "jianhengLiu/kaolin",
+        "target": "ankelkoss/kaolin",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 9,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 13,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "jianhengLiu/kaolin_wisp_cpp",
+        "target": "ankelkoss/kaolin_wisp_cpp",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/LAMM",
+        "target": "ankelkoss/LAMM",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/lidar_car_platfrom",
+        "target": "ankelkoss/lidar_car_platfrom",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/LiDAR_IMU_Init",
+        "target": "ankelkoss/LiDAR_IMU_Init",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "xuankuzcr/LIV_handhold",
+        "target": "ankelkoss/LIV_handhold",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/LIV_handhold_2",
+        "target": "ankelkoss/LIV_handhold_2",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/livox_camera_calib",
+        "target": "ankelkoss/livox_camera_calib",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/Livox_handheld",
+        "target": "ankelkoss/Livox_handheld",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
         }
       },
       {
         "source": "ziv-lin/livox_ros_driver_for_R2LIVE",
         "target": "ankelkoss/livox_ros_driver_for_R2LIVE",
         "status": "audited",
+        "fork_relation_ok": true,
         "branches": {
           "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         },
         "tags": {
           "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "jianhengLiu/llog",
+        "target": "ankelkoss/llog",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/loam_livox",
+        "target": "ankelkoss/loam_livox",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/LTAOM",
+        "target": "ankelkoss/LTAOM",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/M-detector",
+        "target": "ankelkoss/M-detector",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/M2Mapping",
+        "target": "ankelkoss/M2Mapping",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/mapping_eval",
+        "target": "ankelkoss/mapping_eval",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/MARSIM",
+        "target": "ankelkoss/MARSIM",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 4,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 2,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/Mesh-Learner",
+        "target": "ankelkoss/Mesh-Learner",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/mlcc",
+        "target": "ankelkoss/mlcc",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/multi_lidar_calib",
+        "target": "ankelkoss/multi_lidar_calib",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/MultiMap",
+        "target": "ankelkoss/MultiMap",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
         }
       },
       {
         "source": "ziv-lin/My_solidworks",
         "target": "ankelkoss/My_solidworks",
         "status": "audited",
+        "fork_relation_ok": true,
         "branches": {
           "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         },
         "tags": {
           "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "jianhengLiu/nerfacc",
+        "target": "ankelkoss/nerfacc",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 7,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 29,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "jianhengLiu/nerfacc_cpp",
+        "target": "ankelkoss/nerfacc_cpp",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "jianhengLiu/ply_utils",
+        "target": "ankelkoss/ply_utils",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/Point-LIO",
+        "target": "ankelkoss/Point-LIO",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 2,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/PULSAR",
+        "target": "ankelkoss/PULSAR",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "lawrence-cn/PULSAR_PX4",
+        "target": "ankelkoss/PULSAR_PX4",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/r2live",
+        "target": "ankelkoss/r2live",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/r3live",
+        "target": "ankelkoss/r3live",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
         }
       },
       {
         "source": "ziv-lin/r3live_dataset",
         "target": "ankelkoss/r3live_dataset",
         "status": "audited",
+        "fork_relation_ok": true,
         "branches": {
           "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         },
         "tags": {
           "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         }
       },
       {
         "source": "ziv-lin/r3live_preview",
         "target": "ankelkoss/r3live_preview",
         "status": "audited",
+        "fork_relation_ok": true,
         "branches": {
           "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         },
         "tags": {
           "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/ROG-Map",
+        "target": "ankelkoss/ROG-Map",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
         }
       },
       {
         "source": "ziv-lin/rxlive_handheld",
         "target": "ankelkoss/rxlive_handheld",
         "status": "audited",
+        "fork_relation_ok": true,
         "branches": {
           "upstream_count": 1,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         },
         "tags": {
           "upstream_count": 0,
-          "created": [],
-          "divergent_untouched": []
+          "missing": [],
+          "divergent": []
         }
       },
       {
-        "source": "jianhengLiu/ROG-Map",
-        "target": "ankelkoss/ROG-Map",
-        "status": "author-branch-present",
-        "ref": "refs/heads/neural_mapping",
-        "source_sha": "ebe0e9b44847a6c14570618a6aabda0883c7d661",
-        "target_sha": "ebe0e9b44847a6c14570618a6aabda0883c7d661"
+        "source": "jianhengLiu/simple-knn",
+        "target": "ankelkoss/simple-knn",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/SLAM-HKU-MaRS-LAB",
+        "target": "ankelkoss/SLAM-HKU-MaRS-LAB",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/slope_inspection",
+        "target": "ankelkoss/slope_inspection",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/SpaRV",
+        "target": "ankelkoss/SpaRV",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/STD",
+        "target": "ankelkoss/STD",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/SUPER-Hardware",
+        "target": "ankelkoss/SUPER-Hardware",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/Swarm-LIO2",
+        "target": "ankelkoss/Swarm-LIO2",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "jianhengLiu/tcnn_binding",
+        "target": "ankelkoss/tcnn_binding",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/UMI-3D",
+        "target": "ankelkoss/UMI-3D",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "Physical-Intelligence-Laboratory/UMI-3D-Dataset",
+        "target": "ankelkoss/UMI-3D-Dataset",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "Physical-Intelligence-Laboratory/UMI-3D-Hardware",
+        "target": "ankelkoss/UMI-3D-Hardware",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/Voxel-SLAM",
+        "target": "ankelkoss/Voxel-SLAM",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
+      },
+      {
+        "source": "hku-mars/VoxelMap",
+        "target": "ankelkoss/VoxelMap",
+        "status": "audited",
+        "fork_relation_ok": true,
+        "branches": {
+          "upstream_count": 1,
+          "missing": [],
+          "divergent": []
+        },
+        "tags": {
+          "upstream_count": 0,
+          "missing": [],
+          "divergent": []
+        }
       }
     ]
   },
@@ -1400,13 +1491,70 @@
   },
   "excluded": {
     "public_datasets_and_libraries": "Only unmodified dependencies and independently available public datasets are not duplicated; modified or project-specific repacks are archived.",
-    "materials_without_redistribution_permission": "Links and metadata only"
+    "materials_without_redistribution_permission": "Files are preserved only in the separate private archive when publicly retrievable; otherwise links and diagnostic metadata are retained."
   },
   "known_events": [
     "GitHub fork endpoint secondary rate limit was handled with exponential cooldown and 370-second pacing.",
     "A legacy owner alias for LIV_handhold returned 401; the fork was created from canonical xuankuzcr/LIV_handhold.",
     "GitHub Actions had a service incident during the task; final MARSIM and R3LIVE runs completed successfully.",
     "Policy updated: modified or project-specific repacks of otherwise public dependencies are archived.",
-    "Explicitly licensed project-specific Mesh-Learner and UMI-3D datasets were archived on 3 December 2026 with per-part manifests and SHA-256 verification."
-  ]
+    "Explicitly licensed project-specific Mesh-Learner and UMI-3D datasets were archived on 3 December 2026 with per-part manifests and SHA-256 verification.",
+    "Follow-up audit added ziv-lin/ceres-solver and ziv-lin/ImMesh_release and rechecked every fork, upstream branch, tag, and release.",
+    "The follow-up audit detected a new upstream BDM commit; ankelkoss/BDM was fast-forwarded and its main SHA was verified as c884ecc63c32ae8bfdac6b665d59c91684b15998."
+  ],
+  "external_private_archive": {
+    "repository": "https://github.com/ankelkoss/3d-scanning-external-materials-private",
+    "visibility": "private",
+    "source_links": 79,
+    "projects": 33,
+    "status_counts": {
+      "authentication-required": 9,
+      "downloaded": 18,
+      "duplicate": 4,
+      "metadata-only": 17,
+      "unavailable": 31
+    },
+    "verified_files": 45,
+    "verified_data_assets": 57,
+    "verified_original_bytes": 40390617853,
+    "release_urls": [
+      "https://github.com/ankelkoss/3d-scanning-external-materials-private/releases/tag/external-hku-mars-d-map",
+      "https://github.com/ankelkoss/3d-scanning-external-materials-private/releases/tag/external-hku-mars-fast-lio",
+      "https://github.com/ankelkoss/3d-scanning-external-materials-private/releases/tag/external-hku-mars-hba",
+      "https://github.com/ankelkoss/3d-scanning-external-materials-private/releases/tag/external-hku-mars-lamm",
+      "https://github.com/ankelkoss/3d-scanning-external-materials-private/releases/tag/external-hku-mars-lidar-imu-init",
+      "https://github.com/ankelkoss/3d-scanning-external-materials-private/releases/tag/external-hku-mars-loam-livox",
+      "https://github.com/ankelkoss/3d-scanning-external-materials-private/releases/tag/external-hku-mars-m-detector",
+      "https://github.com/ankelkoss/3d-scanning-external-materials-private/releases/tag/external-hku-mars-mlcc",
+      "https://github.com/ankelkoss/3d-scanning-external-materials-private/releases/tag/external-hku-mars-std",
+      "https://github.com/ankelkoss/3d-scanning-external-materials-private/releases/tag/external-hku-mars-swarm-lio2"
+    ],
+    "failed_discovered_files": [
+      {
+        "project": "hku-mars/loam_livox",
+        "source_item_ids": [
+          "e8204eb80f789f37"
+        ],
+        "source_url": "https://drive.google.com/open?id=1J3sVQEwnkjaimf9abH1qjId1S4VEZuMu",
+        "drive_id": "1J3sVQEwnkjaimf9abH1qjId1S4VEZuMu",
+        "original_path": "loop_hku_zym.bag",
+        "expected_size_bytes": 4319065082,
+        "actual_size_bytes": 2040,
+        "reason": "download returned unexpected content"
+      },
+      {
+        "project": "hku-mars/HBA",
+        "source_item_ids": [
+          "6c1cc58b6b889f60"
+        ],
+        "source_url": "https://drive.google.com/file/d/16Cck3c6ie_GT5HXHTy5VlxJc5vPC1O4r/view?usp=sharing",
+        "drive_id": "16Cck3c6ie_GT5HXHTy5VlxJc5vPC1O4r",
+        "original_path": "kitti07.zip",
+        "expected_size_bytes": 1605571917,
+        "actual_size_bytes": 2040,
+        "reason": "download returned unexpected content"
+      }
+    ],
+    "verification": "Every transferred file has a source URL, expected-size check, original SHA-256, per-asset SHA-256, and remote GitHub asset size/digest verification."
+  }
 }

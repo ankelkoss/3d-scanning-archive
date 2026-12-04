@@ -2,7 +2,7 @@
 
 Этот репозиторий — обзорный каталог форков и сохранённых материалов для разработки портативного 3D‑сканера зданий, промышленных объектов, тоннелей, бункеров и других сложных локаций.
 
-Период первичной архивации: 2–3 декабря 2026 года. Владелец архива: [ankelkoss](https://github.com/ankelkoss).
+Период архивации и повторной проверки: 2–4 декабря 2026 года. Владелец архива: [ankelkoss](https://github.com/ankelkoss).
 
 ## Принципы
 
@@ -10,7 +10,7 @@
 - Отсутствующие ветки и теги добавляются только без перезаписи пользовательских refs.
 - Уникальные крупные материалы сохраняются в Releases соответствующих форков.
 - Неизменённые общедоступные сторонние датасеты, библиотеки и публикации не дублируются; авторские модификации и перепакованные варианты сохраняются.
-- Материалы без явного разрешения на перераспространение фиксируются ссылками и метаданными.
+- Материалы без явного разрешения на публичное перераспространение сохраняются только в отдельном приватном архиве; в публичном каталоге остаются ссылки, статусы и метаданные.
 - Контроль целостности выполняется сравнением refs, размеров и SHA‑256.
 
 ## Как пользоваться архивом
@@ -36,10 +36,12 @@
 ## Сводка
 
 - Проанализировано: 106 публичных репозиториев HKU‑MARS и автора R3LIVE, плюс непосредственно связанные зависимости и аппаратные проекты.
-- Отобрано и сохранено: 67 репозиториев (1 существовавший форк и 66 новых).
-- Проверено: 160 upstream-веток и 76 тегов; пропусков и расхождений нет.
+- Отобрано и сохранено: 69 репозиториев (1 существовавший форк и 68 новых).
+- Проверено: 163 upstream-ветки и 109 тегов; пропусков и расхождений нет.
 - Проверено 11 целевых Releases.
 - Дополнительно сохранено 40 уникальных исходных файлов общим объёмом 77 102 475 026 байт; с checksum/metadata assets загружено 77 102 494 353 байта.
+- В отдельном приватном архиве сохранено ещё 45 исходных файлов общим объёмом 40 390 617 853 байта в 10 Releases; повторно проверены 57 data assets, ошибок размера или SHA‑256 нет.
+- Для 79 внешних ссылок в 33 проектах зафиксированы итоговые статусы: 18 `downloaded`, 4 `duplicate`, 17 `metadata-only`, 9 `authentication-required`, 31 `unavailable`.
 - Итоговая проверка целостности: пройдена.
 
 ## Каталог
@@ -50,6 +52,7 @@
 |---|---|---|---|---|---:|---:|
 | GS-SDF | LiDAR-augmented Gaussian Splatting и neural SDF для геометрически согласованной реконструкции. | [original](https://github.com/hku-mars/GS-SDF) | [archive](https://github.com/ankelkoss/GS-SDF) | GPL-2.0 | 2 / 1 | 0 |
 | ImMesh | Немедленная локализация и построение полигональной сетки по LiDAR. | [original](https://github.com/hku-mars/ImMesh) | [archive](https://github.com/ankelkoss/ImMesh) | не указана | 1 / 0 | 0 |
+| ImMesh_release | Авторский репозиторий демонстрационных результатов ImMesh: изображения, GIF и материалы публикации. | [original](https://github.com/ziv-lin/ImMesh_release) | [archive](https://github.com/ankelkoss/ImMesh_release) | не указана | 1 / 0 | 0 |
 | M2Mapping | Нейронная реконструкция поверхности и рендеринг для LiDAR‑visual систем. | [original](https://github.com/hku-mars/M2Mapping) | [archive](https://github.com/ankelkoss/M2Mapping) | GPL-2.0 | 1 / 0 | 0 |
 | Mesh-Learner | Обучаемое текстурирование mesh сферическими гармониками. | [original](https://github.com/hku-mars/Mesh-Learner) | [archive](https://github.com/ankelkoss/Mesh-Learner) | GPL-2.0 | 1 / 0 | 1 |
 | SpaRV | Sparse Radiance Voxels для масштабируемого LiDAR‑visual mapping и rendering. | [original](https://github.com/hku-mars/SpaRV) | [archive](https://github.com/ankelkoss/SpaRV) | GPL-3.0 | 1 / 0 | 0 |
@@ -79,7 +82,7 @@
 
 | Проект | Назначение и ценность | Оригинал | Форк | Лицензия | Ветки / теги | Releases |
 |---|---|---|---|---|---:|---:|
-| r3live_dataset | Описание и лицензия 14 ROS Bag последовательностей R3LIVE в сложных и вырожденных сценах. | [original](https://github.com/ziv-lin/r3live_dataset) | [archive](https://github.com/ankelkoss/r3live_dataset) | не указана | 1 / 0 | 0 |
+| r3live_dataset | Описание и лицензия 14 ROS Bag последовательностей R3LIVE в сложных и вырожденных сценах. | [original](https://github.com/ziv-lin/r3live_dataset) | [archive](https://github.com/ankelkoss/r3live_dataset) | не указана | 1 / 1 | 1 |
 | UMI-3D-Dataset | Каталог датасетов и моделей UMI‑3D для обучения и воспроизводимости. | [original](https://github.com/Physical-Intelligence-Laboratory/UMI-3D-Dataset) | [archive](https://github.com/ankelkoss/UMI-3D-Dataset) | MIT | 1 / 0 | 0 |
 
 ### Демонстрационные материалы
@@ -170,6 +173,7 @@
 
 | Проект | Назначение и ценность | Оригинал | Форк | Лицензия | Ветки / теги | Releases |
 |---|---|---|---|---|---:|---:|
+| ceres-solver | Авторская Windows/Visual Studio 2017 версия Ceres с изменениями сборки и miniglog; сохраняется независимо от публичного upstream. | [original](https://github.com/ziv-lin/ceres-solver) | [archive](https://github.com/ankelkoss/ceres-solver) | NOASSERTION | 2 / 33 | 0 |
 | kaolin | Авторская версия NVIDIA Kaolin, зафиксированная как подмодуль для 3D deep learning и нейронной реконструкции. | [original](https://github.com/jianhengLiu/kaolin) | [archive](https://github.com/ankelkoss/kaolin) | Apache-2.0 | 9 / 13 | 0 |
 | gsplat | Авторская версия CUDA-растеризатора Gaussian Splatting, необходимая для точного воспроизведения зависимых проектов. | [original](https://github.com/jianhengLiu/gsplat) | [archive](https://github.com/ankelkoss/gsplat) | Apache-2.0 | 68 / 21 | 0 |
 | nerfacc | Авторская версия ускорителя NeRF, используемая вложенной C++-обвязкой и экспериментальными пайплайнами. | [original](https://github.com/jianhengLiu/nerfacc) | [archive](https://github.com/ankelkoss/nerfacc) | не указана | 7 / 29 | 0 |
@@ -229,9 +233,9 @@
 - KITTI, NCLT, Hilti, Replica и другие независимо доступные публичные датасеты.
 - Научные статьи, arXiv, ROS, CUDA, PCL, OpenCV, Eigen, Ceres, GTSAM и стандартные драйверы.
 
-### Только ссылки
+### Приватный архив внешних ссылок
 
-Внешние ROS Bag, point-cloud, calibration и demo-файлы без явной лицензии на повторное распространение перечисляются в исходных README и не копируются. Особенно это относится к материалам в Google Drive, OneDrive, Baidu NetDisk, Notion и Figshare, если авторы не указали лицензию.
+Внешние ROS Bag, point-cloud, calibration и demo-файлы без явной лицензии на публичное повторное распространение переносятся в приватный репозиторий [`3d-scanning-external-materials-private`](https://github.com/ankelkoss/3d-scanning-external-materials-private). Для полученных файлов публикуются размеры, SHA‑256 и манифесты; недоступные, удалённые или требующие авторизации ресурсы сохраняются как URL и диагностические метаданные с явным статусом.
 
 ## Проверка целостности
 

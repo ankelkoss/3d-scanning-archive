@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:00:00+02:00",
+  "generated_at": "2026-12-04T08:19:20.897700+00:00",
   "account": "ankelkoss",
   "repositories": [
     {
@@ -44,12 +44,12 @@
       "license": "GPL-3.0",
       "archived_upstream": false,
       "default_branch": "main",
-      "default_commit": "00bf1707847a0703496872fb9b77d7d1c9876f4b",
+      "default_commit": "c884ecc63c32ae8bfdac6b665d59c91684b15998",
       "upstream_branches": [
         {
           "name": "main",
           "target": {
-            "oid": "00bf1707847a0703496872fb9b77d7d1c9876f4b"
+            "oid": "c884ecc63c32ae8bfdac6b665d59c91684b15998"
           }
         }
       ],
@@ -79,6 +79,236 @@
         }
       ],
       "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "ceres-solver",
+      "source": "ziv-lin/ceres-solver",
+      "source_url": "https://github.com/ziv-lin/ceres-solver",
+      "fork": "ankelkoss/ceres-solver",
+      "fork_url": "https://github.com/ankelkoss/ceres-solver",
+      "category": "Авторские модификации зависимостей",
+      "description_ru": "Авторская Windows/Visual Studio 2017 версия Ceres с изменениями сборки и miniglog.",
+      "license": "NOASSERTION",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "f8b3e64d7f4b0816874c9337068b11329bb53be4",
+      "upstream_branches": [
+        {
+          "name": "1.14.x",
+          "target": {
+            "oid": "facb199f3eda902360f9e1d5271372b7e54febe1"
+          }
+        },
+        {
+          "name": "master",
+          "target": {
+            "oid": "f8b3e64d7f4b0816874c9337068b11329bb53be4"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "1.14.0",
+          "target": {
+            "oid": "facb199f3eda902360f9e1d5271372b7e54febe1"
+          }
+        },
+        {
+          "name": "1.14.0rc2",
+          "target": {
+            "oid": "b5d6ee4a88694efb9dadd25c8cf4ae1b14407d7e"
+          }
+        },
+        {
+          "name": "1.14.0rc1",
+          "target": {
+            "oid": "76fc4045796e3f908b71893f0f452365aeda3db9"
+          }
+        },
+        {
+          "name": "1.13.0",
+          "target": {
+            "oid": "19333b0f55c8462381038e70d42af43b52941128"
+          }
+        },
+        {
+          "name": "1.13.0rc1",
+          "target": {
+            "oid": "87f823617e83e066654082dd5d1a7ed07b078b72"
+          }
+        },
+        {
+          "name": "1.12.0",
+          "target": {
+            "oid": "029799d757b4ed2be5af64899178928f18cb6e28"
+          }
+        },
+        {
+          "name": "1.12.0rc4",
+          "target": {
+            "oid": "7cb5d9cca36fc0ad706b9c6b95ddeb8a01823cc8"
+          }
+        },
+        {
+          "name": "1.12.0rc3",
+          "target": {
+            "oid": "0f80f018ffa4f9885e487f5d2e492ff94905a6e0"
+          }
+        },
+        {
+          "name": "1.12.0rc2",
+          "target": {
+            "oid": "717417512b4d979f761d33e273447392b09d1443"
+          }
+        },
+        {
+          "name": "1.12.0rc1",
+          "target": {
+            "oid": "5690b447de5beed6bdda99b7f30f372283c2fb1a"
+          }
+        },
+        {
+          "name": "1.11.0",
+          "target": {
+            "oid": "41455566ac633e55f222bce7c4d2cb4cc33d5c72"
+          }
+        },
+        {
+          "name": "1.11.0rc4",
+          "target": {
+            "oid": "41455566ac633e55f222bce7c4d2cb4cc33d5c72"
+          }
+        },
+        {
+          "name": "1.11.0rc3",
+          "target": {
+            "oid": "89c40005bfceadb4163bd16b7464b3c2ce740daf"
+          }
+        },
+        {
+          "name": "1.11.0rc2",
+          "target": {
+            "oid": "1936d47e213142b8bf29d3f548905116092b093d"
+          }
+        },
+        {
+          "name": "1.11.0rc1",
+          "target": {
+            "oid": "22b67a59ade92c66e8902bf61e1a171a1a65b12a"
+          }
+        },
+        {
+          "name": "1.10.0",
+          "target": {
+            "oid": "ba28d3a3db6221a3f87585ca750f46ca5cff3d4f"
+          }
+        },
+        {
+          "name": "1.10.0rc2",
+          "target": {
+            "oid": "2bdc0208c092d3b65108f8ce4011f9dfffcee274"
+          }
+        },
+        {
+          "name": "1.10.0rc1",
+          "target": {
+            "oid": "6768b3586a027bb850c0a50e2a27380f5d80142a"
+          }
+        },
+        {
+          "name": "1.9.0",
+          "target": {
+            "oid": "451e71c6b7c127ebfd29f0eb658543d512629a4e"
+          }
+        },
+        {
+          "name": "1.9.0rc1",
+          "target": {
+            "oid": "8c62487e437b91d3d354cd1ae8957e43fe540732"
+          }
+        },
+        {
+          "name": "1.8.0",
+          "target": {
+            "oid": "1a041c35b780e60c3b497eb096b72ad20f47960e"
+          }
+        },
+        {
+          "name": "1.8.0rc2",
+          "target": {
+            "oid": "af04d7f18740faf452e9171af530aa1bdead44bb"
+          }
+        },
+        {
+          "name": "1.8.0rc1",
+          "target": {
+            "oid": "c71085ed326239dc2d318d848ded9a99e4e3c107"
+          }
+        },
+        {
+          "name": "1.7.0",
+          "target": {
+            "oid": "682cd3c27864ba6d67ca81890760a5f697f21d63"
+          }
+        },
+        {
+          "name": "1.6.0",
+          "target": {
+            "oid": "ac62696293063d71e097d7386efce211ce7fa19d"
+          }
+        },
+        {
+          "name": "1.5.0",
+          "target": {
+            "oid": "6bcb8d9c304a3b218f8788018dfdfe368bb7d60c"
+          }
+        },
+        {
+          "name": "1.4.0",
+          "target": {
+            "oid": "8af9ebf38c48429ad02ff03d87f6a1e85e9b00a5"
+          }
+        },
+        {
+          "name": "1.3.0",
+          "target": {
+            "oid": "552f9f85bba89f00ca307bc18fbda1dff23bd0e4"
+          }
+        },
+        {
+          "name": "1.2.3",
+          "target": {
+            "oid": "57a3458e56aaf249939006390f08d8fef7e7990f"
+          }
+        },
+        {
+          "name": "1.1.1",
+          "target": {
+            "oid": "03f8c2353b4a04678e11b2d39b839fcc6169fc95"
+          }
+        },
+        {
+          "name": "1.1.0",
+          "target": {
+            "oid": "921e8abbcd122efad5bbbd15605cc6b086805c53"
+          }
+        },
+        {
+          "name": "1.0.1",
+          "target": {
+            "oid": "017c9530df557863f78212fb5ccd02814baa9fa8"
+          }
+        },
+        {
+          "name": "1.0.0",
+          "target": {
+            "oid": "17fbc8ebb894c1d22bb3b0b02ea1394b580120f8"
+          }
+        }
+      ],
       "releases": [],
       "submodules": null,
       "lfs_rules": null
@@ -119,12 +349,12 @@
       "license": null,
       "archived_upstream": false,
       "default_branch": "main",
-      "default_commit": "7956787c48513d1057b6321b6cc343e6283427b3",
+      "default_commit": "9d27f2f97ad00b98d657af3bdb4cf98611553bf2",
       "upstream_branches": [
         {
           "name": "main",
           "target": {
-            "oid": "7956787c48513d1057b6321b6cc343e6283427b3"
+            "oid": "9d27f2f97ad00b98d657af3bdb4cf98611553bf2"
           }
         }
       ],
@@ -162,37 +392,6 @@
       "upstream_tags": [],
       "releases": [],
       "submodules": null,
-      "lfs_rules": null
-    },
-    {
-      "name": "FAST_LIO",
-      "source": "hku-mars/FAST_LIO",
-      "source_url": "https://github.com/hku-mars/FAST_LIO",
-      "fork": "ankelkoss/FAST_LIO",
-      "fork_url": "https://github.com/ankelkoss/FAST_LIO",
-      "category": "SLAM и одометрия",
-      "description_ru": "Быстрая и устойчивая LiDAR-inertial odometry, базовая технология семейства HKU‑MARS.",
-      "license": "GPL-2.0",
-      "archived_upstream": false,
-      "default_branch": "main",
-      "default_commit": "7cc4175de6f8ba2edf34bab02a42195b141027e9",
-      "upstream_branches": [
-        {
-          "name": "ROS2",
-          "target": {
-            "oid": "cc3c9e8b1469b33b8072764d6db2348ed6dc597f"
-          }
-        },
-        {
-          "name": "main",
-          "target": {
-            "oid": "7cc4175de6f8ba2edf34bab02a42195b141027e9"
-          }
-        }
-      ],
-      "upstream_tags": [],
-      "releases": [],
-      "submodules": "[submodule \"include/ikd-Tree\"]\n\tpath = include/ikd-Tree\n\turl = https://github.com/hku-mars/ikd-Tree.git\n\tbranch = fast_lio\n",
       "lfs_rules": null
     },
     {
@@ -262,12 +461,12 @@
       "license": null,
       "archived_upstream": false,
       "default_branch": "main",
-      "default_commit": "f9408ebf7181895c963ade92c9ce0ee1c41a3566",
+      "default_commit": "337ab31af8d5c8fd8d4c29109dcfa198067a09b0",
       "upstream_branches": [
         {
           "name": "main",
           "target": {
-            "oid": "f9408ebf7181895c963ade92c9ce0ee1c41a3566"
+            "oid": "337ab31af8d5c8fd8d4c29109dcfa198067a09b0"
           }
         }
       ],
@@ -299,6 +498,37 @@
       "upstream_tags": [],
       "releases": [],
       "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "FAST_LIO",
+      "source": "hku-mars/FAST_LIO",
+      "source_url": "https://github.com/hku-mars/FAST_LIO",
+      "fork": "ankelkoss/FAST_LIO",
+      "fork_url": "https://github.com/ankelkoss/FAST_LIO",
+      "category": "SLAM и одометрия",
+      "description_ru": "Быстрая и устойчивая LiDAR-inertial odometry, базовая технология семейства HKU‑MARS.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "7cc4175de6f8ba2edf34bab02a42195b141027e9",
+      "upstream_branches": [
+        {
+          "name": "ROS2",
+          "target": {
+            "oid": "cc3c9e8b1469b33b8072764d6db2348ed6dc597f"
+          }
+        },
+        {
+          "name": "main",
+          "target": {
+            "oid": "7cc4175de6f8ba2edf34bab02a42195b141027e9"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": "[submodule \"include/ikd-Tree\"]\n\tpath = include/ikd-Tree\n\turl = https://github.com/hku-mars/ikd-Tree.git\n\tbranch = fast_lio\n",
       "lfs_rules": null
     },
     {
@@ -1027,9 +1257,9 @@
       ],
       "upstream_tags": [
         {
-          "name": "v0.0",
+          "name": "v2.0-stable",
           "target": {
-            "oid": "8ff9e5f8de565cd8a8c7cb95e10dfdcc249ff070"
+            "oid": "a674bf8fce646f0d6edc171758db3dd5865197b9"
           }
         },
         {
@@ -1039,9 +1269,9 @@
           }
         },
         {
-          "name": "v2.0-stable",
+          "name": "v0.0",
           "target": {
-            "oid": "c6fd9e657dfee612c88b403dd337720a21c45c3a"
+            "oid": "c22798b148bd829a174c02f84b582caeedd543e0"
           }
         }
       ],
@@ -1097,6 +1327,31 @@
           "name": "main",
           "target": {
             "oid": "3bbc89e4cd2acfa4797834e79b06e8e86b3fa891"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": [],
+      "submodules": null,
+      "lfs_rules": null
+    },
+    {
+      "name": "ImMesh_release",
+      "source": "ziv-lin/ImMesh_release",
+      "source_url": "https://github.com/ziv-lin/ImMesh_release",
+      "fork": "ankelkoss/ImMesh_release",
+      "fork_url": "https://github.com/ankelkoss/ImMesh_release",
+      "category": "3D-реконструкция",
+      "description_ru": "Авторский репозиторий демонстрационных результатов ImMesh: изображения, GIF и материалы публикации.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "bb5600b9d32276ba525edd9d633e8d2f93ae10d5",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "bb5600b9d32276ba525edd9d633e8d2f93ae10d5"
           }
         }
       ],
@@ -1364,12 +1619,13 @@
         {
           "tag": "v1.0",
           "name": "ceres-solver-2.0.0",
-          "url": "https://github.com/hku-mars/LiDAR_IMU_Init/releases/tag/v1.0",
+          "url": "https://github.com/ankelkoss/LiDAR_IMU_Init/releases/tag/v1.0",
           "assets": [
             {
               "name": "ceres-solver-2.0.0.zip",
               "size": 12069643,
-              "url": "https://github.com/hku-mars/LiDAR_IMU_Init/releases/download/v1.0/ceres-solver-2.0.0.zip"
+              "url": "https://github.com/ankelkoss/LiDAR_IMU_Init/releases/download/v1.0/ceres-solver-2.0.0.zip",
+              "digest": "sha256:c4c1ef21a6b4f34174f28b6a27787f57353c1fa9c77d6e849d3ed20bff041ee5"
             }
           ]
         }
@@ -1559,7 +1815,7 @@
         {
           "tag": "V1.0.0",
           "name": "Rlease",
-          "url": "https://github.com/hku-mars/loam_livox/releases/tag/V1.0.0",
+          "url": "https://github.com/ankelkoss/loam_livox/releases/tag/V1.0.0",
           "assets": []
         }
       ],
@@ -1623,12 +1879,13 @@
         {
           "tag": "FAST_LIO",
           "name": "Singel FAST LIO ",
-          "url": "https://github.com/hku-mars/M-detector/releases/tag/FAST_LIO",
+          "url": "https://github.com/ankelkoss/M-detector/releases/tag/FAST_LIO",
           "assets": [
             {
               "name": "FAST_LIO.zip",
               "size": 238366,
-              "url": "https://github.com/hku-mars/M-detector/releases/download/FAST_LIO/FAST_LIO.zip"
+              "url": "https://github.com/ankelkoss/M-detector/releases/download/FAST_LIO/FAST_LIO.zip",
+              "digest": "sha256:b8a81e567b0949447ff0ea73ae519fe5fd494340fd83c0f00e49dcb6f9f30954"
             }
           ]
         }
@@ -1726,13 +1983,13 @@
       ],
       "upstream_tags": [
         {
-          "name": "high_res_maps",
+          "name": "low_res_maps",
           "target": {
             "oid": "373857f5b57ff3ffb0adbd657f4c567c57006c28"
           }
         },
         {
-          "name": "low_res_maps",
+          "name": "high_res_maps",
           "target": {
             "oid": "373857f5b57ff3ffb0adbd657f4c567c57006c28"
           }
@@ -1740,116 +1997,256 @@
       ],
       "releases": [
         {
-          "tag": "high_res_maps",
-          "name": "Ten high-resolution realistic point cloud maps",
-          "url": "https://github.com/hku-mars/MARSIM/releases/tag/high_res_maps",
-          "assets": [
-            {
-              "name": "small_forest_002.pcd",
-              "size": 36519176,
-              "url": "https://github.com/hku-mars/MARSIM/releases/download/high_res_maps/small_forest_002.pcd"
-            },
-            {
-              "name": "indoor1_001.pcd",
-              "size": 636894140,
-              "url": "https://github.com/hku-mars/MARSIM/releases/download/high_res_maps/indoor1_001.pcd"
-            },
-            {
-              "name": "indoor2_001.pcd",
-              "size": 728142164,
-              "url": "https://github.com/hku-mars/MARSIM/releases/download/high_res_maps/indoor2_001.pcd"
-            },
-            {
-              "name": "large_office_001.pcd",
-              "size": 1225583198,
-              "url": "https://github.com/hku-mars/MARSIM/releases/download/high_res_maps/large_office_001.pcd"
-            },
-            {
-              "name": "historical_building_001.pcd",
-              "size": 2090207978,
-              "url": "https://github.com/hku-mars/MARSIM/releases/download/high_res_maps/historical_building_001.pcd"
-            },
-            {
-              "name": "indoor3_001.pcd",
-              "size": 736934170,
-              "url": "https://github.com/hku-mars/MARSIM/releases/download/high_res_maps/indoor3_001.pcd"
-            },
-            {
-              "name": "simple_parking_garage_001.pcd",
-              "size": 585044022,
-              "url": "https://github.com/hku-mars/MARSIM/releases/download/high_res_maps/simple_parking_garage_001.pcd"
-            },
-            {
-              "name": "common_forest_005.pcd",
-              "size": 1021879508,
-              "url": "https://github.com/hku-mars/MARSIM/releases/download/high_res_maps/common_forest_005.pcd"
-            },
-            {
-              "name": "complex_forest_005.pcd",
-              "size": 449380203,
-              "url": "https://github.com/hku-mars/MARSIM/releases/download/high_res_maps/complex_forest_005.pcd"
-            },
-            {
-              "name": "complex_parking_garage_001.pcd",
-              "size": 1464910916,
-              "url": "https://github.com/hku-mars/MARSIM/releases/download/high_res_maps/complex_parking_garage_001.pcd"
-            }
-          ]
-        },
-        {
           "tag": "low_res_maps",
-          "name": "Ten low-resolution (0.1 m) realistic point cloud maps",
-          "url": "https://github.com/hku-mars/MARSIM/releases/tag/low_res_maps",
+          "name": "Ten low-resolution realistic point cloud maps",
+          "url": "https://github.com/ankelkoss/MARSIM/releases/tag/low_res_maps",
           "assets": [
             {
-              "name": "historical_building_01.pcd",
-              "size": 13117212,
-              "url": "https://github.com/hku-mars/MARSIM/releases/download/low_res_maps/historical_building_01.pcd"
+              "name": "common_forest_01.pcd",
+              "size": 46398991,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/common_forest_01.pcd",
+              "digest": "sha256:61408bbd8b7d4a41789dfe7cdbcddf80ae4d408a927d69a535a5bc4975901800"
             },
             {
-              "name": "large_office_01.pcd",
-              "size": 7032034,
-              "url": "https://github.com/hku-mars/MARSIM/releases/download/low_res_maps/large_office_01.pcd"
-            },
-            {
-              "name": "complex_parking_garage_01.pcd",
-              "size": 16743928,
-              "url": "https://github.com/hku-mars/MARSIM/releases/download/low_res_maps/complex_parking_garage_01.pcd"
+              "name": "common_forest_01.pcd.sha256",
+              "size": 87,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/common_forest_01.pcd.sha256",
+              "digest": "sha256:e1e629eb497a982c573f2bfb541eb4b2545ee213c2abf73d8c6ae74dc738b958"
             },
             {
               "name": "complex_forest_01.pcd",
               "size": 61138945,
-              "url": "https://github.com/hku-mars/MARSIM/releases/download/low_res_maps/complex_forest_01.pcd"
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/complex_forest_01.pcd",
+              "digest": "sha256:12c2d62888719be20c36cceb0d12899d721732503bcd23322783677b7d5e5c64"
             },
             {
-              "name": "common_forest_01.pcd",
-              "size": 46398991,
-              "url": "https://github.com/hku-mars/MARSIM/releases/download/low_res_maps/common_forest_01.pcd"
+              "name": "complex_forest_01.pcd.sha256",
+              "size": 88,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/complex_forest_01.pcd.sha256",
+              "digest": "sha256:f4b3a51dcddfacef7939c3cb72dc040b91968c967495390b502cc3ed9d52ae8e"
             },
             {
-              "name": "small_forest_01.pcd",
-              "size": 5091510,
-              "url": "https://github.com/hku-mars/MARSIM/releases/download/low_res_maps/small_forest_01.pcd"
+              "name": "complex_parking_garage_01.pcd",
+              "size": 16743928,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/complex_parking_garage_01.pcd",
+              "digest": "sha256:6dad717534771e98efb6264730c53b4e3d55d843df7131a7f5f81054c176e951"
             },
             {
-              "name": "simple_parking_garage_01.pcd",
-              "size": 3712360,
-              "url": "https://github.com/hku-mars/MARSIM/releases/download/low_res_maps/simple_parking_garage_01.pcd"
+              "name": "complex_parking_garage_01.pcd.sha256",
+              "size": 96,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/complex_parking_garage_01.pcd.sha256",
+              "digest": "sha256:7c9ea6487de02f5eea4d077ebb8cffce3cc2d1df4aa629c0bd3924942a295192"
+            },
+            {
+              "name": "historical_building_01.pcd",
+              "size": 13117212,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/historical_building_01.pcd",
+              "digest": "sha256:b712e6c678fd3257a776267f0be1ee1cac8fb11f93ae03d9706c6bded8b8e1d7"
+            },
+            {
+              "name": "historical_building_01.pcd.sha256",
+              "size": 93,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/historical_building_01.pcd.sha256",
+              "digest": "sha256:7fafc9beb63783382741beafa7079ab09a6dcb42b68e8730da181b62bc77e721"
             },
             {
               "name": "indoor1_01.pcd",
               "size": 4312936,
-              "url": "https://github.com/hku-mars/MARSIM/releases/download/low_res_maps/indoor1_01.pcd"
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/indoor1_01.pcd",
+              "digest": "sha256:50c5865e81a2a106e6825536dbefed37ebdbfd896221f357cdbc68a670aa0c3b"
+            },
+            {
+              "name": "indoor1_01.pcd.sha256",
+              "size": 81,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/indoor1_01.pcd.sha256",
+              "digest": "sha256:3d0e998f307a38b9fa26c5906391612923b138ebe1408af1245517f482ef8050"
             },
             {
               "name": "indoor2_01.pcd",
               "size": 5232880,
-              "url": "https://github.com/hku-mars/MARSIM/releases/download/low_res_maps/indoor2_01.pcd"
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/indoor2_01.pcd",
+              "digest": "sha256:813583c87cfaacd4a70b2eb544784be0c8d6a6f02bd9018e2b76cbf989812abc"
+            },
+            {
+              "name": "indoor2_01.pcd.sha256",
+              "size": 81,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/indoor2_01.pcd.sha256",
+              "digest": "sha256:a03e251e45336b122c6cf5c83a3c416264005fd151e8ff3ba5c280453da9c3aa"
             },
             {
               "name": "indoor3_01.pcd",
               "size": 5640172,
-              "url": "https://github.com/hku-mars/MARSIM/releases/download/low_res_maps/indoor3_01.pcd"
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/indoor3_01.pcd",
+              "digest": "sha256:e839b07233db3198d62e578361142dc5c8a40945ecab3552097527956ff6d7c3"
+            },
+            {
+              "name": "indoor3_01.pcd.sha256",
+              "size": 81,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/indoor3_01.pcd.sha256",
+              "digest": "sha256:e2aaa863ba07ab2f666e7175c54bcf3c7cff96cb9f8d56002596decfa21956e0"
+            },
+            {
+              "name": "large_office_01.pcd",
+              "size": 7032034,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/large_office_01.pcd",
+              "digest": "sha256:65ecc28cebed1142ac36bec4f5ade6f330b278c43e7f7b106d6dda0f2139c94e"
+            },
+            {
+              "name": "large_office_01.pcd.sha256",
+              "size": 86,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/large_office_01.pcd.sha256",
+              "digest": "sha256:964a1773ff47fbb5810af3571d33d169c200a2b9e1f4a208b939a343ddd49346"
+            },
+            {
+              "name": "simple_parking_garage_01.pcd",
+              "size": 3712360,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/simple_parking_garage_01.pcd",
+              "digest": "sha256:c46c80544a716d2a88f7d48b5a408ba73d5e9840c929b8a1e85e26df8628c4cf"
+            },
+            {
+              "name": "simple_parking_garage_01.pcd.sha256",
+              "size": 95,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/simple_parking_garage_01.pcd.sha256",
+              "digest": "sha256:55a74213dfbbb37fdab67cb4cf90e160e37311bcecf2bd4f3045b250cb0befca"
+            },
+            {
+              "name": "small_forest_01.pcd",
+              "size": 5091510,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/small_forest_01.pcd",
+              "digest": "sha256:4efc2ce35c6a21f83769c873a00c3a45b810573a9824e770b8a784dea56b14f1"
+            },
+            {
+              "name": "small_forest_01.pcd.sha256",
+              "size": 86,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/low_res_maps/small_forest_01.pcd.sha256",
+              "digest": "sha256:2bcd09220497cc04084ceb5ecefb2b5fd82ad3fbf84f3304cd4680a895b33d0e"
+            }
+          ]
+        },
+        {
+          "tag": "high_res_maps",
+          "name": "Ten high-resolution realistic point cloud maps",
+          "url": "https://github.com/ankelkoss/MARSIM/releases/tag/high_res_maps",
+          "assets": [
+            {
+              "name": "common_forest_005.pcd",
+              "size": 1021879508,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/common_forest_005.pcd",
+              "digest": "sha256:027e7da18f5e3cc384658715869f04883de62926e985f3bd028f7d9d54f59bc2"
+            },
+            {
+              "name": "common_forest_005.pcd.sha256",
+              "size": 88,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/common_forest_005.pcd.sha256",
+              "digest": "sha256:78da0dd0c25f03894735a2acb29ee31904d61704dbfad314ff17d11c6d71f7d4"
+            },
+            {
+              "name": "complex_forest_005.pcd",
+              "size": 449380203,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/complex_forest_005.pcd",
+              "digest": "sha256:dfbd04b584a6cffb6b579f36be1538f62f0764666e2288272ec41e6f2acd6e3f"
+            },
+            {
+              "name": "complex_forest_005.pcd.sha256",
+              "size": 89,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/complex_forest_005.pcd.sha256",
+              "digest": "sha256:bc275b3e8aa42089647a9f6c5e8393dc036acc437c47dea4c83e30c8fff5678d"
+            },
+            {
+              "name": "complex_parking_garage_001.pcd",
+              "size": 1464910916,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/complex_parking_garage_001.pcd",
+              "digest": "sha256:fabf3333a1634730177abe2f891f68d1f31ed7708d75730de26debdf338651e8"
+            },
+            {
+              "name": "complex_parking_garage_001.pcd.sha256",
+              "size": 97,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/complex_parking_garage_001.pcd.sha256",
+              "digest": "sha256:8ffa777f28abf2617b3ab017eda654254e991506506715a7cd510cf23fc3d482"
+            },
+            {
+              "name": "historical_building_001.pcd",
+              "size": 2090207978,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/historical_building_001.pcd",
+              "digest": "sha256:1ef8556e307599fd3b4581dcd1c99ed39b1803d8bcf5ad44823feb09f2a8aa1d"
+            },
+            {
+              "name": "historical_building_001.pcd.sha256",
+              "size": 94,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/historical_building_001.pcd.sha256",
+              "digest": "sha256:79cec8c4527e4f7886ba38d18cf5151f6533667f921bcdd67adf25cf628972de"
+            },
+            {
+              "name": "indoor1_001.pcd",
+              "size": 636894140,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/indoor1_001.pcd",
+              "digest": "sha256:46569d0b961ad2b01f13a89971e802fc8b504fe517be5d925604e498035130a2"
+            },
+            {
+              "name": "indoor1_001.pcd.sha256",
+              "size": 82,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/indoor1_001.pcd.sha256",
+              "digest": "sha256:780055cb07d05708280e1859cd51199744ead495046713f7db97d53f89159924"
+            },
+            {
+              "name": "indoor2_001.pcd",
+              "size": 728142164,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/indoor2_001.pcd",
+              "digest": "sha256:c2711cf19bf866bf796e5958fc531c1a4899a74647b1bddff99d31cea7046b2d"
+            },
+            {
+              "name": "indoor2_001.pcd.sha256",
+              "size": 82,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/indoor2_001.pcd.sha256",
+              "digest": "sha256:067dabf1fad73c843ce14f3dc3a876d62baab4422e361a3f171522b482be3276"
+            },
+            {
+              "name": "indoor3_001.pcd",
+              "size": 736934170,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/indoor3_001.pcd",
+              "digest": "sha256:268616284b6490c8b3356927d646d7c952a4c36cf813fb2555cd8037afb68b4c"
+            },
+            {
+              "name": "indoor3_001.pcd.sha256",
+              "size": 82,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/indoor3_001.pcd.sha256",
+              "digest": "sha256:37bb335158abc5874e47f47fbe8926cbe80ed1b5696b2e0497853d2922ccf7a3"
+            },
+            {
+              "name": "large_office_001.pcd",
+              "size": 1225583198,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/large_office_001.pcd",
+              "digest": "sha256:ba0c601533ea1f48cd46bd004d303bda7703e09cb578e700f2abe08bb7e675f8"
+            },
+            {
+              "name": "large_office_001.pcd.sha256",
+              "size": 87,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/large_office_001.pcd.sha256",
+              "digest": "sha256:1d5bf8271d59a8a3999e1354646a234f4ce64eea4b1c9a9df9d7d5069a27fd07"
+            },
+            {
+              "name": "simple_parking_garage_001.pcd",
+              "size": 585044022,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/simple_parking_garage_001.pcd",
+              "digest": "sha256:8381a83ad6fc3adb55fc8fa524a3eb453d48e1f2e571e9a5cb535d969ef31f10"
+            },
+            {
+              "name": "simple_parking_garage_001.pcd.sha256",
+              "size": 96,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/simple_parking_garage_001.pcd.sha256",
+              "digest": "sha256:9b15c602eb33f08d15da4a7a491e329b6ac260ad6140e345df3498aaa340a112"
+            },
+            {
+              "name": "small_forest_002.pcd",
+              "size": 36519176,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/small_forest_002.pcd",
+              "digest": "sha256:8245c509b0957c1a4ab7a228609da8ec481f9d4d5dd62b067cec2d559fa0811b"
+            },
+            {
+              "name": "small_forest_002.pcd.sha256",
+              "size": 87,
+              "url": "https://github.com/ankelkoss/MARSIM/releases/download/high_res_maps/small_forest_002.pcd.sha256",
+              "digest": "sha256:54daa6d56e23b227f9da584f15433b5d9a2437e6b9e16e8e145a7fa51b4e327e"
             }
           ]
         }
@@ -1878,7 +2275,39 @@
         }
       ],
       "upstream_tags": [],
-      "releases": [],
+      "releases": [
+        {
+          "tag": "licensed-dataset-2026-12-03",
+          "name": "Mesh-Learner dataset archive (CC BY-NC 4.0)",
+          "url": "https://github.com/ankelkoss/Mesh-Learner/releases/tag/licensed-dataset-2026-12-03",
+          "assets": [
+            {
+              "name": "mesh_learner_dataset.zip.00.part",
+              "size": 1887436800,
+              "url": "https://github.com/ankelkoss/Mesh-Learner/releases/download/licensed-dataset-2026-12-03/mesh_learner_dataset.zip.00.part",
+              "digest": "sha256:27f687b43c64c53352305b1636544eeed191b50087fb58fc4e7eaf1b986bcd21"
+            },
+            {
+              "name": "mesh_learner_dataset.zip.01.part",
+              "size": 1879264213,
+              "url": "https://github.com/ankelkoss/Mesh-Learner/releases/download/licensed-dataset-2026-12-03/mesh_learner_dataset.zip.01.part",
+              "digest": "sha256:14b16b420b835fe07f7e7ce8fef1e339e82ccbd40dec8f25e7e1a2bf812b01a5"
+            },
+            {
+              "name": "mesh_learner_dataset.zip.LICENSE.txt",
+              "size": 169,
+              "url": "https://github.com/ankelkoss/Mesh-Learner/releases/download/licensed-dataset-2026-12-03/mesh_learner_dataset.zip.LICENSE.txt",
+              "digest": "sha256:896258f99d8372c238305345e292b98827a30acc3bf59362832810e26907c4bf"
+            },
+            {
+              "name": "mesh_learner_dataset.zip.manifest.json",
+              "size": 1094,
+              "url": "https://github.com/ankelkoss/Mesh-Learner/releases/download/licensed-dataset-2026-12-03/mesh_learner_dataset.zip.manifest.json",
+              "digest": "sha256:94fef64ef9d78dffe88fb256ed31e790d732c6c0416568df4a7f8b62084f25bd"
+            }
+          ]
+        }
+      ],
       "submodules": null,
       "lfs_rules": null
     },
@@ -2412,8 +2841,8 @@
       "releases": [
         {
           "tag": "R3LIVE_V1.0",
-          "name": "",
-          "url": "https://github.com/hku-mars/r3live/releases/tag/R3LIVE_V1.0",
+          "name": "R3LIVE_V1.0",
+          "url": "https://github.com/ankelkoss/r3live/releases/tag/R3LIVE_V1.0",
           "assets": []
         }
       ],
@@ -2441,7 +2870,591 @@
         }
       ],
       "upstream_tags": [],
-      "releases": [],
+      "releases": [
+        {
+          "tag": "r3live-dataset-archive-2026-12-02",
+          "name": "R3LIVE Dataset archive (CC BY-NC-SA 4.0)",
+          "url": "https://github.com/ankelkoss/r3live_dataset/releases/tag/r3live-dataset-archive-2026-12-02",
+          "assets": [
+            {
+              "name": "degenerate_seq_00.bag.metadata.txt",
+              "size": 249,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/degenerate_seq_00.bag.metadata.txt",
+              "digest": "sha256:cb377bf9500891620e1ed7003b2edd29a3979ac218cebe4418a6ad7214c07c53"
+            },
+            {
+              "name": "degenerate_seq_00.bag.part-001",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/degenerate_seq_00.bag.part-001",
+              "digest": "sha256:6b5f54decf4910df3ec70498d4220e004e6983a1002811cbece9e2dd0c7cd72b"
+            },
+            {
+              "name": "degenerate_seq_00.bag.part-002",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/degenerate_seq_00.bag.part-002",
+              "digest": "sha256:d4cea561075d1f38c592f97daeb8cae35cb1fca637febf4fead5b28da4efb941"
+            },
+            {
+              "name": "degenerate_seq_00.bag.part-003",
+              "size": 10310208,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/degenerate_seq_00.bag.part-003",
+              "digest": "sha256:d22928fe5dcc563eb62b6b98c14c462dd8f4c88fc9df79ee88e33457ff34a38e"
+            },
+            {
+              "name": "degenerate_seq_00.bag.parts.sha256",
+              "size": 291,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/degenerate_seq_00.bag.parts.sha256",
+              "digest": "sha256:4ee314e662146d959c5890e45cd115f30c16f880cda7336d72023d05ae4074bc"
+            },
+            {
+              "name": "degenerate_seq_00.bag.RESTORE.md",
+              "size": 299,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/degenerate_seq_00.bag.RESTORE.md",
+              "digest": "sha256:ed1e06cd59316564a2688448554c12df890f7ce98a1797c527085d2a17e5ae64"
+            },
+            {
+              "name": "degenerate_seq_01.bag.metadata.txt",
+              "size": 249,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/degenerate_seq_01.bag.metadata.txt",
+              "digest": "sha256:2d818beb66d76423acf5538802d96af1cb6702873d8690f5e9fa93c6ea71d2a6"
+            },
+            {
+              "name": "degenerate_seq_01.bag.part-001",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/degenerate_seq_01.bag.part-001",
+              "digest": "sha256:ea614dbd1b9dea39cb82970036e65438c903e5f0c91badc4a98cbf4ed372ea3f"
+            },
+            {
+              "name": "degenerate_seq_01.bag.part-002",
+              "size": 1033598561,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/degenerate_seq_01.bag.part-002",
+              "digest": "sha256:778cd4cfffe638afea0cb3ec9ea9c471bc1ab6184b1cdea97eaf40ca920e70fd"
+            },
+            {
+              "name": "degenerate_seq_01.bag.parts.sha256",
+              "size": 194,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/degenerate_seq_01.bag.parts.sha256",
+              "digest": "sha256:d09cd7163c53a136c082dca63fc567c415e5652ac2c44f1d7b3ee2c04253c616"
+            },
+            {
+              "name": "degenerate_seq_01.bag.RESTORE.md",
+              "size": 299,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/degenerate_seq_01.bag.RESTORE.md",
+              "digest": "sha256:ffca73551f39d0851e59ccf219fe3776ace49b0505cad485e7d807b2ff9ad1bb"
+            },
+            {
+              "name": "degenerate_seq_02.bag",
+              "size": 864816525,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/degenerate_seq_02.bag",
+              "digest": "sha256:bd9706b84d1673d9271e9673399a32ebc57787a608437a742af5b8f061f8dfcb"
+            },
+            {
+              "name": "degenerate_seq_02.bag.metadata.txt",
+              "size": 248,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/degenerate_seq_02.bag.metadata.txt",
+              "digest": "sha256:8d7fd06fda41371d14a058cadc56bf190fe09c7b5ea607eb2177bfb54f0cf2e7"
+            },
+            {
+              "name": "degenerate_seq_02.bag.RESTORE.md",
+              "size": 200,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/degenerate_seq_02.bag.RESTORE.md",
+              "digest": "sha256:162f7727f30df49d286f4cc04480ce7e69bc99f09e9faef6244632e783b86a46"
+            },
+            {
+              "name": "hkust_campus_00.bag.metadata.txt",
+              "size": 247,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_00.bag.metadata.txt",
+              "digest": "sha256:2399f7f5039509e8ce8bb85dca21049ed131aa070e56676e5a9d3e018098ca79"
+            },
+            {
+              "name": "hkust_campus_00.bag.part-001",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_00.bag.part-001",
+              "digest": "sha256:c7bad380cf2fbdc1c106bfcbd154d542a87fdbaa04902faadb53ac5b2af857b0"
+            },
+            {
+              "name": "hkust_campus_00.bag.part-002",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_00.bag.part-002",
+              "digest": "sha256:f806bba43aa58fe77143914d7a8dc3140f866314bc02518db931c1bae3cfda3e"
+            },
+            {
+              "name": "hkust_campus_00.bag.part-003",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_00.bag.part-003",
+              "digest": "sha256:53cd28c9b51f97a961419b02e20730b8e0d107bad4a900af6905751926ab0985"
+            },
+            {
+              "name": "hkust_campus_00.bag.part-004",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_00.bag.part-004",
+              "digest": "sha256:94cd08394aa3037f2f1597457a8ddc6713bd190e9753f39a6bc7b244726a4dad"
+            },
+            {
+              "name": "hkust_campus_00.bag.part-005",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_00.bag.part-005",
+              "digest": "sha256:9ad268eec9899749137872799507c97695cc444c31f2587c252025ff254be575"
+            },
+            {
+              "name": "hkust_campus_00.bag.part-006",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_00.bag.part-006",
+              "digest": "sha256:e190991de5aaaa9586f6cf07d50dabb9faf62b04c634179d1041fb36eb66bbdc"
+            },
+            {
+              "name": "hkust_campus_00.bag.part-007",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_00.bag.part-007",
+              "digest": "sha256:fc5bf31f01c0c34aee09789085a9def90692cee8d8086f019fe318c7773c5784"
+            },
+            {
+              "name": "hkust_campus_00.bag.part-008",
+              "size": 156994324,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_00.bag.part-008",
+              "digest": "sha256:333638e0981edec763a52c60de7864e7e09d6a61752212136cdf73f2d80d5da7"
+            },
+            {
+              "name": "hkust_campus_00.bag.parts.sha256",
+              "size": 760,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_00.bag.parts.sha256",
+              "digest": "sha256:78615211eb0d90bceaaa5ed52b0cdcb8274f1915b82aff7bd3a13bda83339532"
+            },
+            {
+              "name": "hkust_campus_00.bag.RESTORE.md",
+              "size": 291,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_00.bag.RESTORE.md",
+              "digest": "sha256:efacdd861b8eaae766c74150e24a9347f33e85656574b4680ffff0a489cbf242"
+            },
+            {
+              "name": "hkust_campus_01.bag.metadata.txt",
+              "size": 247,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_01.bag.metadata.txt",
+              "digest": "sha256:e3bb6fb6024ecb61c42a8cfacebcaeec0e89e7345a770608b0d9032fe41c4cd8"
+            },
+            {
+              "name": "hkust_campus_01.bag.part-001",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_01.bag.part-001",
+              "digest": "sha256:75e6d5b19e0e7cad8aa1166fae7e9b5549a8b142dcdfdbe0c8ff1b8dbe7a7a42"
+            },
+            {
+              "name": "hkust_campus_01.bag.part-002",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_01.bag.part-002",
+              "digest": "sha256:2717882e86cd7651701ae4cceb0e3c0a00cdfee79f9f3e1fd2d4a618b18a57bf"
+            },
+            {
+              "name": "hkust_campus_01.bag.part-003",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_01.bag.part-003",
+              "digest": "sha256:96beadec4648743726d5c84abc509ed24d63ca0497e6de6cfeff5d630b66d58a"
+            },
+            {
+              "name": "hkust_campus_01.bag.part-004",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_01.bag.part-004",
+              "digest": "sha256:71b32f052b24001b791e4a8aca970d0994ae43dc1ad00c2996422817c2bf920e"
+            },
+            {
+              "name": "hkust_campus_01.bag.part-005",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_01.bag.part-005",
+              "digest": "sha256:b628b98bc7469b0c48f0a875ae149bc09d651ce3243bd2e7b1e0301c4c7472ea"
+            },
+            {
+              "name": "hkust_campus_01.bag.part-006",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_01.bag.part-006",
+              "digest": "sha256:dbccc3fed7e4b72a995d2c9a1d8112d1f0b6a80b8853b70ec067e0f62a0fb33d"
+            },
+            {
+              "name": "hkust_campus_01.bag.part-007",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_01.bag.part-007",
+              "digest": "sha256:e8135a9d356202bc993347eb9c88daf02c1e7b65582289a8e7b010b075c8b5d9"
+            },
+            {
+              "name": "hkust_campus_01.bag.part-008",
+              "size": 825563367,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_01.bag.part-008",
+              "digest": "sha256:e8955fc0f5cdeaea5ad80fa196d06af3e9f7cd3f5d88355f123a6575903e56de"
+            },
+            {
+              "name": "hkust_campus_01.bag.parts.sha256",
+              "size": 760,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_01.bag.parts.sha256",
+              "digest": "sha256:1a9c48e7768ae458b343396a489582c1f64509247a329e2902b46440845e7f15"
+            },
+            {
+              "name": "hkust_campus_01.bag.RESTORE.md",
+              "size": 291,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_01.bag.RESTORE.md",
+              "digest": "sha256:b636b6b43b38d401a387cfba9bf8a75f3c5022fdb6db4ce7280c961afeb98f91"
+            },
+            {
+              "name": "hkust_campus_02.bag.metadata.txt",
+              "size": 247,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_02.bag.metadata.txt",
+              "digest": "sha256:af97c7d3649f5aa85871b1ad04dc57d1355e7e85cf55c22e256e7d8125a631bf"
+            },
+            {
+              "name": "hkust_campus_02.bag.part-001",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_02.bag.part-001",
+              "digest": "sha256:4fb16ef0acb9461d4499cc1bbeeb587f976b028e64a593a53d54278bb116ff72"
+            },
+            {
+              "name": "hkust_campus_02.bag.part-002",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_02.bag.part-002",
+              "digest": "sha256:1594b388e35b21fe8a04f99497e99cf4c77357b1924226aebbd293181e0d29dc"
+            },
+            {
+              "name": "hkust_campus_02.bag.part-003",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_02.bag.part-003",
+              "digest": "sha256:a1413ff8fadfd3b681d89a1856ae96368ecd99f7bff3a28babdc3e0316ca89c1"
+            },
+            {
+              "name": "hkust_campus_02.bag.part-004",
+              "size": 358588841,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_02.bag.part-004",
+              "digest": "sha256:9b9ea77a479ebf993423a6eab0bd4817f8ccbe0574c6f12d6e22a3966e4775b5"
+            },
+            {
+              "name": "hkust_campus_02.bag.parts.sha256",
+              "size": 380,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_02.bag.parts.sha256",
+              "digest": "sha256:ef5ba6a184424faf9481a32db798494ec0eaf343655819455f6def260b6c7e59"
+            },
+            {
+              "name": "hkust_campus_02.bag.RESTORE.md",
+              "size": 291,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_02.bag.RESTORE.md",
+              "digest": "sha256:dc3e1691881b2e90bb39d4093c6c27f9b413ac835bf5b827e2a8a0a284ded10b"
+            },
+            {
+              "name": "hkust_campus_03.bag.metadata.txt",
+              "size": 248,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_03.bag.metadata.txt",
+              "digest": "sha256:463a54fc35993cc64d0b700ba8fafc0dc511a13e4c7d4f209198bb58c001da42"
+            },
+            {
+              "name": "hkust_campus_03.bag.part-001",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_03.bag.part-001",
+              "digest": "sha256:7775f23b731abfd286e067ec70cea38539f1cd76467aa7f2267b8136928b4efa"
+            },
+            {
+              "name": "hkust_campus_03.bag.part-002",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_03.bag.part-002",
+              "digest": "sha256:2ecda834c1654efeb189162309f170e3df7c583e40f7dbf7a378351dfae781e7"
+            },
+            {
+              "name": "hkust_campus_03.bag.part-003",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_03.bag.part-003",
+              "digest": "sha256:397f250eb181fddc0a8757d0bddf40ae75345b8f3265c6d0f3221042c06f4768"
+            },
+            {
+              "name": "hkust_campus_03.bag.part-004",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_03.bag.part-004",
+              "digest": "sha256:eefc62256aa0213fb0028b7dc06d42f86a8bacd7f32a2dcd1b1367ce28dd67ce"
+            },
+            {
+              "name": "hkust_campus_03.bag.part-005",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_03.bag.part-005",
+              "digest": "sha256:3773eaffbf6a7d0924da8aeb68526d10ad6cdfd2a84be467c4ec9d07a75b296e"
+            },
+            {
+              "name": "hkust_campus_03.bag.part-006",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_03.bag.part-006",
+              "digest": "sha256:5a41562a46dd09680b2e51d60b9703adbcfc1a5aa9f830acb6886df940615795"
+            },
+            {
+              "name": "hkust_campus_03.bag.part-007",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_03.bag.part-007",
+              "digest": "sha256:3daadb219d589ba99bf86a2cf6fef6d90c4b76f94039b992ddffbf19a046d730"
+            },
+            {
+              "name": "hkust_campus_03.bag.part-008",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_03.bag.part-008",
+              "digest": "sha256:3a309ecf56d8f6a5a7ff28b240358d6377a2dac37ee1268a9a1b83e67a46cbe2"
+            },
+            {
+              "name": "hkust_campus_03.bag.part-009",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_03.bag.part-009",
+              "digest": "sha256:ffffa1918f101cc620c7ccb55b679388f4c0658e21b39229e4619540f3406120"
+            },
+            {
+              "name": "hkust_campus_03.bag.part-010",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_03.bag.part-010",
+              "digest": "sha256:370ddea12e3211d39d58c792db3aa2d0fb2897a1dc6d752ad97076a0b0bba83a"
+            },
+            {
+              "name": "hkust_campus_03.bag.part-011",
+              "size": 1010796111,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_03.bag.part-011",
+              "digest": "sha256:f416bba61e5d33e9f7de490e092ce3df3064c0ebd593b071341430bf331cd1e0"
+            },
+            {
+              "name": "hkust_campus_03.bag.parts.sha256",
+              "size": 1045,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_03.bag.parts.sha256",
+              "digest": "sha256:1277b4e3b71c7bdb12764db3758a1302ec2fd25ada1017f3aa3362d4a2ca9fc6"
+            },
+            {
+              "name": "hkust_campus_03.bag.RESTORE.md",
+              "size": 292,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hkust_campus_03.bag.RESTORE.md",
+              "digest": "sha256:c75cfdf7cb11000f538aa2e253272486e24730b8ab137dfe25ca0c2da62ae96c"
+            },
+            {
+              "name": "hku_campus_seq_00.bag",
+              "size": 1435329021,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_campus_seq_00.bag",
+              "digest": "sha256:f425d1197808aca1e4a79c6773cd7934ba5c56d1c4a2e7b181a95397c0b937be"
+            },
+            {
+              "name": "hku_campus_seq_00.bag.metadata.txt",
+              "size": 249,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_campus_seq_00.bag.metadata.txt",
+              "digest": "sha256:4ca3f9c1dbf7f1d65be3e3b2355405e1af75fdfab28e8c9f5599bac2a67ca297"
+            },
+            {
+              "name": "hku_campus_seq_00.bag.RESTORE.md",
+              "size": 201,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_campus_seq_00.bag.RESTORE.md",
+              "digest": "sha256:0660b0b7012f6bc7dd90c1cefe0aae0e28378095cf273c0b0fa2156b4739f83a"
+            },
+            {
+              "name": "hku_campus_seq_01.bag.metadata.txt",
+              "size": 249,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_campus_seq_01.bag.metadata.txt",
+              "digest": "sha256:8883b39341104ad13043522345f19fb827bab1b60a16f541037526e6e0a9f626"
+            },
+            {
+              "name": "hku_campus_seq_01.bag.part-001",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_campus_seq_01.bag.part-001",
+              "digest": "sha256:07a7d7df143c408c715d086edd4a49ce6e30c797e3fcbb6ebc11fe32d22730a5"
+            },
+            {
+              "name": "hku_campus_seq_01.bag.part-002",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_campus_seq_01.bag.part-002",
+              "digest": "sha256:2c29d7fc2382556a12ce0f830f2b362241697305d99b1a38ef27310b1fd8b775"
+            },
+            {
+              "name": "hku_campus_seq_01.bag.part-003",
+              "size": 74233042,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_campus_seq_01.bag.part-003",
+              "digest": "sha256:dff309f1ead3de6185b72c1a28d1bbc57df63c3ad3badbf78c7c707d90ab3659"
+            },
+            {
+              "name": "hku_campus_seq_01.bag.parts.sha256",
+              "size": 291,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_campus_seq_01.bag.parts.sha256",
+              "digest": "sha256:7aacc7d294c7716b925441660639e32fb7de956c83339c8c9d28c598b8d928dd"
+            },
+            {
+              "name": "hku_campus_seq_01.bag.RESTORE.md",
+              "size": 299,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_campus_seq_01.bag.RESTORE.md",
+              "digest": "sha256:564dde999ca21a6dd4d08410ce25238e58108b7c8ef4c770741519349183eb6c"
+            },
+            {
+              "name": "hku_campus_seq_02.bag.metadata.txt",
+              "size": 249,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_campus_seq_02.bag.metadata.txt",
+              "digest": "sha256:3f5dede2c24085219586fdb01565f5214ec4c3c13dc8f80a740ad8c9cc32ba6e"
+            },
+            {
+              "name": "hku_campus_seq_02.bag.part-001",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_campus_seq_02.bag.part-001",
+              "digest": "sha256:f3db96c5fc1fcd1661b73bf1c5cb4e8b3041a357835601dbade0cdc2541af258"
+            },
+            {
+              "name": "hku_campus_seq_02.bag.part-002",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_campus_seq_02.bag.part-002",
+              "digest": "sha256:078d344cf242abcdb52d1b2966b88c6062f938b376254a6d7950ef3cb118decd"
+            },
+            {
+              "name": "hku_campus_seq_02.bag.part-003",
+              "size": 203750065,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_campus_seq_02.bag.part-003",
+              "digest": "sha256:9166e3e744e04edabfb5fe2bbb69d0321314b04669e8c48bd817fb3c4dea9b0b"
+            },
+            {
+              "name": "hku_campus_seq_02.bag.parts.sha256",
+              "size": 291,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_campus_seq_02.bag.parts.sha256",
+              "digest": "sha256:f63ddcc0bb7022c00a62b65d9cc9227668c51a042d6812c8a802971889567190"
+            },
+            {
+              "name": "hku_campus_seq_02.bag.RESTORE.md",
+              "size": 299,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_campus_seq_02.bag.RESTORE.md",
+              "digest": "sha256:82b18b0dca5d24038c05e04e76c4422248a135d1e977a8787bc2d1dcf12bd0dc"
+            },
+            {
+              "name": "hku_campus_seq_03.bag",
+              "size": 1262219463,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_campus_seq_03.bag",
+              "digest": "sha256:f46c44f583525b52167da8b3b00d3c6973e24e4811d62b9bba5e0caebb4f0f0f"
+            },
+            {
+              "name": "hku_campus_seq_03.bag.metadata.txt",
+              "size": 249,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_campus_seq_03.bag.metadata.txt",
+              "digest": "sha256:ef2170c225e50688407122437f12a701632064e5b086a5c5fa8a1770dffd0b43"
+            },
+            {
+              "name": "hku_campus_seq_03.bag.RESTORE.md",
+              "size": 201,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_campus_seq_03.bag.RESTORE.md",
+              "digest": "sha256:de56c831e25bb009a9a131440885305d8806ff2318cfd84b13b25056953ae4d0"
+            },
+            {
+              "name": "hku_main_building.bag.metadata.txt",
+              "size": 249,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_main_building.bag.metadata.txt",
+              "digest": "sha256:fe862bdb673a9257a95d1d502ac159e845788e5b17801b05270487bd5c235bca"
+            },
+            {
+              "name": "hku_main_building.bag.part-001",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_main_building.bag.part-001",
+              "digest": "sha256:60bd83a86a800b6b6ddfe7bd87c718c51571c0e471baa1af10f658062d03f567"
+            },
+            {
+              "name": "hku_main_building.bag.part-002",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_main_building.bag.part-002",
+              "digest": "sha256:90a2bc5f30b1999c382d4661433f1bfcaf8e357b0617301f6863c6b01026fc7b"
+            },
+            {
+              "name": "hku_main_building.bag.part-003",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_main_building.bag.part-003",
+              "digest": "sha256:1a2a15d564eb543e900f090e2939665ff72888d4f30b03892541ef64c9ab7589"
+            },
+            {
+              "name": "hku_main_building.bag.part-004",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_main_building.bag.part-004",
+              "digest": "sha256:ad3ebf3f85d9f368f6bc903b6f199cacd69c3b8218d99f8d7221c18a22ff6d8b"
+            },
+            {
+              "name": "hku_main_building.bag.part-005",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_main_building.bag.part-005",
+              "digest": "sha256:ae2cc9326669a0c1c6e43828edb0d30c23e39385b460023ead2faf27e4e193d8"
+            },
+            {
+              "name": "hku_main_building.bag.part-006",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_main_building.bag.part-006",
+              "digest": "sha256:60f0259b99390136fd150e75bab0fbae256af729bbe12ac8bc9990f451c2ef01"
+            },
+            {
+              "name": "hku_main_building.bag.part-007",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_main_building.bag.part-007",
+              "digest": "sha256:647cddc04316d036e9280897acdabcfb2e6315f1ab94f9cb66292f72c30e8d4d"
+            },
+            {
+              "name": "hku_main_building.bag.part-008",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_main_building.bag.part-008",
+              "digest": "sha256:91a0b3c4c22428646c99251c2cfb69c1d221ab0930039c463345c903004b2ced"
+            },
+            {
+              "name": "hku_main_building.bag.part-009",
+              "size": 54317822,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_main_building.bag.part-009",
+              "digest": "sha256:513238437721cbe36cbae9ee03862c16cc929c792526ff952b7469939af1daf6"
+            },
+            {
+              "name": "hku_main_building.bag.parts.sha256",
+              "size": 873,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_main_building.bag.parts.sha256",
+              "digest": "sha256:cd72092d5d689e9965a8fcc0bd54e3ab56ba89c453f4c6b1059807def7f0f31d"
+            },
+            {
+              "name": "hku_main_building.bag.RESTORE.md",
+              "size": 299,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_main_building.bag.RESTORE.md",
+              "digest": "sha256:6d43737d624b06e60de4b5298367d80e394a1c0ed11d28ca7b36b8d49941170c"
+            },
+            {
+              "name": "hku_park_00.bag",
+              "size": 1786275226,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_park_00.bag",
+              "digest": "sha256:661c561bf341b0a0ac3ed4f37bc371ad886643458fe38e7d173e79ec8a7f95da"
+            },
+            {
+              "name": "hku_park_00.bag.metadata.txt",
+              "size": 243,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_park_00.bag.metadata.txt",
+              "digest": "sha256:13b7329a6b6f592db33ea0e77d5ee8e7002f9f73849a87c30ded0d98d2d50bc7"
+            },
+            {
+              "name": "hku_park_00.bag.RESTORE.md",
+              "size": 195,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_park_00.bag.RESTORE.md",
+              "digest": "sha256:4745a35f369da49e30f5eb27c33b2e84f6584517c9860d6234c4c902c847b7da"
+            },
+            {
+              "name": "hku_park_01.bag.metadata.txt",
+              "size": 243,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_park_01.bag.metadata.txt",
+              "digest": "sha256:ed75b2b52b16a8c92d9ae1477db717b29635877dfe2c539ee1d0deb86391699b"
+            },
+            {
+              "name": "hku_park_01.bag.part-001",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_park_01.bag.part-001",
+              "digest": "sha256:3b3fb9a004e2768649b401ae682bbfdc4c9118ef02c7a5e73454e6252b96e31d"
+            },
+            {
+              "name": "hku_park_01.bag.part-002",
+              "size": 1048576000,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_park_01.bag.part-002",
+              "digest": "sha256:db5c1aa38e9820bbab22767f1e7384e1e463aa177762e0373c67e33a74ba22b2"
+            },
+            {
+              "name": "hku_park_01.bag.part-003",
+              "size": 644473851,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_park_01.bag.part-003",
+              "digest": "sha256:8123858b188e0779b8ca8082e65c4eb9c228e6133307d23316d2fa4815e3a27b"
+            },
+            {
+              "name": "hku_park_01.bag.parts.sha256",
+              "size": 273,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_park_01.bag.parts.sha256",
+              "digest": "sha256:8eb245808616b32fdf933996ad29c009e99139f1dcc62ee60fcc56b88626ad14"
+            },
+            {
+              "name": "hku_park_01.bag.RESTORE.md",
+              "size": 275,
+              "url": "https://github.com/ankelkoss/r3live_dataset/releases/download/r3live-dataset-archive-2026-12-02/hku_park_01.bag.RESTORE.md",
+              "digest": "sha256:915d9e1589cac200cb6e3ffee0ac3f21c06ab79a2c50844d1b1a47f1479af3b5"
+            }
+          ]
+        }
+      ],
       "submodules": null,
       "lfs_rules": null
     },
@@ -2750,9 +3763,88 @@
       ],
       "releases": [
         {
+          "tag": "licensed-datasets-2026-12-03",
+          "name": "UMI-3D licensed datasets archive (MIT)",
+          "url": "https://github.com/ankelkoss/UMI-3D/releases/tag/licensed-datasets-2026-12-03",
+          "assets": [
+            {
+              "name": "dataset_cup_umi_3d.zarr.zip.00.part",
+              "size": 1887436800,
+              "url": "https://github.com/ankelkoss/UMI-3D/releases/download/licensed-datasets-2026-12-03/dataset_cup_umi_3d.zarr.zip.00.part",
+              "digest": "sha256:a101ea29a4d13e8994ca79ea43f11387b492ecccf24c1be9cb1804bb064ad7bb"
+            },
+            {
+              "name": "dataset_cup_umi_3d.zarr.zip.01.part",
+              "size": 1887436800,
+              "url": "https://github.com/ankelkoss/UMI-3D/releases/download/licensed-datasets-2026-12-03/dataset_cup_umi_3d.zarr.zip.01.part",
+              "digest": "sha256:84c94aafa77fd5ec483ae179e355dd7a7be1483e8dbe5c41857fff43c31adf6d"
+            },
+            {
+              "name": "dataset_cup_umi_3d.zarr.zip.02.part",
+              "size": 1887436800,
+              "url": "https://github.com/ankelkoss/UMI-3D/releases/download/licensed-datasets-2026-12-03/dataset_cup_umi_3d.zarr.zip.02.part",
+              "digest": "sha256:fca887e7f5ef3491b4054de9fc96dd7482ae566e4b774914ac07097a6758f1f2"
+            },
+            {
+              "name": "dataset_cup_umi_3d.zarr.zip.03.part",
+              "size": 258528224,
+              "url": "https://github.com/ankelkoss/UMI-3D/releases/download/licensed-datasets-2026-12-03/dataset_cup_umi_3d.zarr.zip.03.part",
+              "digest": "sha256:614e8ae12ff0090221436ff6d2bbdf1532c3af47a13f66712741cffd2f2ed2a3"
+            },
+            {
+              "name": "dataset_cup_umi_3d.zarr.zip.LICENSE.txt",
+              "size": 161,
+              "url": "https://github.com/ankelkoss/UMI-3D/releases/download/licensed-datasets-2026-12-03/dataset_cup_umi_3d.zarr.zip.LICENSE.txt",
+              "digest": "sha256:6491aa96a3e1af7f595528398c30235ed128ffdadf1b5ba5ff6369e2ca271d9a"
+            },
+            {
+              "name": "dataset_cup_umi_3d.zarr.zip.manifest.json",
+              "size": 1494,
+              "url": "https://github.com/ankelkoss/UMI-3D/releases/download/licensed-datasets-2026-12-03/dataset_cup_umi_3d.zarr.zip.manifest.json",
+              "digest": "sha256:46307d49e09c6aeec03c815ae510e4457c98705e35886bd5d6e4ed227347a374"
+            },
+            {
+              "name": "dataset_curtain_umi_3d.zarr.zip.00.part",
+              "size": 1060984880,
+              "url": "https://github.com/ankelkoss/UMI-3D/releases/download/licensed-datasets-2026-12-03/dataset_curtain_umi_3d.zarr.zip.00.part",
+              "digest": "sha256:d89f3365434ea43435de5c41fba376f01719abcaef3569e418ba37c60e824b65"
+            },
+            {
+              "name": "dataset_curtain_umi_3d.zarr.zip.LICENSE.txt",
+              "size": 169,
+              "url": "https://github.com/ankelkoss/UMI-3D/releases/download/licensed-datasets-2026-12-03/dataset_curtain_umi_3d.zarr.zip.LICENSE.txt",
+              "digest": "sha256:85401c7936d77872aed0fb51cc74d297d89e4246eccb1e4282639309f9cc97fc"
+            },
+            {
+              "name": "dataset_curtain_umi_3d.zarr.zip.manifest.json",
+              "size": 995,
+              "url": "https://github.com/ankelkoss/UMI-3D/releases/download/licensed-datasets-2026-12-03/dataset_curtain_umi_3d.zarr.zip.manifest.json",
+              "digest": "sha256:3b7f1db81ed8b76ea0899085f1c106a85ae5050935994bacfff8bc3d0896976d"
+            },
+            {
+              "name": "dataset_door_cup.zarr.zip.00.part",
+              "size": 1339115630,
+              "url": "https://github.com/ankelkoss/UMI-3D/releases/download/licensed-datasets-2026-12-03/dataset_door_cup.zarr.zip.00.part",
+              "digest": "sha256:c1059260ba5ea71020c86d60d081b12d3946a41f2b29554a40d200c02eb63b98"
+            },
+            {
+              "name": "dataset_door_cup.zarr.zip.LICENSE.txt",
+              "size": 173,
+              "url": "https://github.com/ankelkoss/UMI-3D/releases/download/licensed-datasets-2026-12-03/dataset_door_cup.zarr.zip.LICENSE.txt",
+              "digest": "sha256:b377e24373e47edf8d35097e93ed8b378e327a74906fe6adbc314e0ab4cbc591"
+            },
+            {
+              "name": "dataset_door_cup.zarr.zip.manifest.json",
+              "size": 958,
+              "url": "https://github.com/ankelkoss/UMI-3D/releases/download/licensed-datasets-2026-12-03/dataset_door_cup.zarr.zip.manifest.json",
+              "digest": "sha256:419d133cb26d7f94e4f67b8b85252c672743822ae0e7313e7dd4c43460d4d6ce"
+            }
+          ]
+        },
+        {
           "tag": "v0.1.0",
           "name": "v0.1.0: Initial Research Preview",
-          "url": "https://github.com/hku-mars/UMI-3D/releases/tag/v0.1.0",
+          "url": "https://github.com/ankelkoss/UMI-3D/releases/tag/v0.1.0",
           "assets": []
         }
       ],
@@ -2816,7 +3908,7 @@
         {
           "tag": "v0.1.0",
           "name": "v0.1.0: Initial Hardware Research Preview",
-          "url": "https://github.com/Physical-Intelligence-Laboratory/UMI-3D-Hardware/releases/tag/v0.1.0",
+          "url": "https://github.com/ankelkoss/UMI-3D-Hardware/releases/tag/v0.1.0",
           "assets": []
         }
       ],
@@ -2875,4 +3967,3 @@
     }
   ]
 }
-
