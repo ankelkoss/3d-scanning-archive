@@ -17,7 +17,7 @@
 
 - Начните с таблицы ниже: в каждой строке указаны назначение проекта, оригинал, архивный форк и состав refs.
 - Для воспроизводимой загрузки используйте `git clone --recurse-submodules`; соответствие уникальных submodules и форков приведено в разделе «Уникальные зависимости».
-- Крупные материалы лежат не в Git-истории, а в Releases соответствующего форка. Для разделённых файлов рядом публикуются `SHA256SUMS`, `PARTS-SHA256SUMS` и `RESTORE.md`.
+- Крупные материалы лежат не в Git-истории, а в Releases соответствующего форка. Рядом с файлами публикуются сопроводительные assets: `<файл>.sha256` или `<файл>.manifest.json` с контрольными суммами, `<файл>.parts.sha256` для разделённых файлов и `<файл>.RESTORE.md` с инструкцией по сборке.
 - Машиночитаемый снимок исходных веток, тегов, commit SHA, релизов и submodules находится в [archive-index.json](archive-index.json).
 - Фактические результаты проверки форков, refs, Releases, размеров и SHA‑256 находятся в [integrity-report.json](integrity-report.json).
 - Решения по найденным внешним датасетам, моделям и документации перечислены в [external-materials.md](external-materials.md).
@@ -82,7 +82,7 @@
 
 | Проект | Назначение и ценность | Оригинал | Форк | Лицензия | Ветки / теги | Releases |
 |---|---|---|---|---|---:|---:|
-| r3live_dataset | Описание и лицензия 14 ROS Bag последовательностей R3LIVE в сложных и вырожденных сценах. | [original](https://github.com/ziv-lin/r3live_dataset) | [archive](https://github.com/ankelkoss/r3live_dataset) | не указана | 1 / 1 | 1 |
+| r3live_dataset | Описание и лицензия 14 ROS Bag последовательностей R3LIVE в сложных и вырожденных сценах. | [original](https://github.com/ziv-lin/r3live_dataset) | [archive](https://github.com/ankelkoss/r3live_dataset) | не указана | 1 / 0 | 1 |
 | UMI-3D-Dataset | Каталог датасетов и моделей UMI‑3D для обучения и воспроизводимости. | [original](https://github.com/Physical-Intelligence-Laboratory/UMI-3D-Dataset) | [archive](https://github.com/ankelkoss/UMI-3D-Dataset) | MIT | 1 / 0 | 0 |
 
 ### Демонстрационные материалы
@@ -176,7 +176,7 @@
 | ceres-solver | Авторская Windows/Visual Studio 2017 версия Ceres с изменениями сборки и miniglog; сохраняется независимо от публичного upstream. | [original](https://github.com/ziv-lin/ceres-solver) | [archive](https://github.com/ankelkoss/ceres-solver) | NOASSERTION | 2 / 33 | 0 |
 | kaolin | Авторская версия NVIDIA Kaolin, зафиксированная как подмодуль для 3D deep learning и нейронной реконструкции. | [original](https://github.com/jianhengLiu/kaolin) | [archive](https://github.com/ankelkoss/kaolin) | Apache-2.0 | 9 / 13 | 0 |
 | gsplat | Авторская версия CUDA-растеризатора Gaussian Splatting, необходимая для точного воспроизведения зависимых проектов. | [original](https://github.com/jianhengLiu/gsplat) | [archive](https://github.com/ankelkoss/gsplat) | Apache-2.0 | 68 / 21 | 0 |
-| nerfacc | Авторская версия ускорителя NeRF, используемая вложенной C++-обвязкой и экспериментальными пайплайнами. | [original](https://github.com/jianhengLiu/nerfacc) | [archive](https://github.com/ankelkoss/nerfacc) | не указана | 7 / 29 | 0 |
+| nerfacc | Авторская версия ускорителя NeRF, используемая вложенной C++-обвязкой и экспериментальными пайплайнами. | [original](https://github.com/jianhengLiu/nerfacc) | [archive](https://github.com/ankelkoss/nerfacc) | NOASSERTION | 7 / 29 | 0 |
 
 ### Loop closure
 
