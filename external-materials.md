@@ -86,7 +86,7 @@
 | hku-mars/r2live | [источник](https://drive.google.com/file/d/1UwEna7S6Unm0RuGcSZhUkEstNsbJaMjX/view?usp=sharing) | Недоступно; метаданные проверки сохранены | No downloadable public file was discovered or the Drive response did not match the advertised file size. |
 | hku-mars/r3live | [источник](https://drive.google.com/drive/folders/15i-TRa0EA8BCbNdARVqPMDsU9JOlagVF?usp=sharing) | Недоступно; метаданные проверки сохранены | No downloadable public file was discovered or the Drive response did not match the advertised file size. |
 | hku-mars/r3live | [источник](https://drive.google.com/file/d/1mZoDWDOZOcZ0H6MBMEpGMRc1nueeqToc/view?usp=sharing) | Недоступно; метаданные проверки сохранены | No downloadable public file was discovered or the Drive response did not match the advertised file size. |
-| hku-mars/r3live | [источник](https://github.com/hku-mars/r3live/blob/master/papers/R3LIVE:%20A%20Robust%2C%20Real-time%2C%20RGB-colored%2C%20LiDAR-Inertial-Visual%20tightly-coupled%20stateEstimation%20and%20mapping%20package.pdf) | Сохранено форком | Репозиторий входит в каталог архива |
+| hku-mars/r3live | [источник](https://github.com/hku-mars/r3live/blob/master/papers/R3LIVE%20--%20A%20Robust%2C%20Real-time%2C%20RGB-colored%2C%20LiDAR-Inertial-Visual%20tightly-coupled%20stateEstimation%20and%20mapping%20package.pdf) | Сохранено форком | Репозиторий входит в каталог архива |
 | hku-mars/r3live | [источник](https://github.com/ziv-lin/r3live_dataset) | Сохранено форком | Репозиторий входит в каталог архива |
 | hku-mars/r3live | [источник](https://github.com/ziv-lin/r3live_dataset/blob/main/gifs/degenerate_00.gif) | Сохранено форком | Репозиторий входит в каталог архива |
 | hku-mars/r3live | [источник](https://github.com/ziv-lin/r3live_dataset/blob/main/gifs/degenerate_01.gif) | Сохранено форком | Репозиторий входит в каталог архива |
@@ -100,7 +100,7 @@
 | hku-mars/r3live | [источник](https://github.com/ziv-lin/r3live_dataset/blob/main/pics/degenerate_02_pic.png) | Сохранено форком | Репозиторий входит в каталог архива |
 | hku-mars/r3live | [источник](https://github.com/ziv-lin/r3live_dataset/blob/main/pics/exp_00.png) | Сохранено форком | Репозиторий входит в каталог архива |
 | hku-mars/r3live | [источник](https://github.com/ziv-lin/r3live_dataset/blob/main/pics/hku_campus_seq_01.png) | Сохранено форком | Репозиторий входит в каталог архива |
-| hku-mars/r3live | [источник](https://github.com/ziv-lin/r3live_dataset/blob/main/pics/hku_park_01.png) | Сохранено форком | Репозиторий входит в каталог архива |
+| hku-mars/r3live | [источник](https://github.com/ziv-lin/r3live_dataset/blob/main/pics/hku_park_01.jpg) | Сохранено форком | Репозиторий входит в каталог архива |
 | hku-mars/r3live | [источник](https://github.com/ziv-lin/r3live_dataset/blob/main/pics/mesh.png) | Сохранено форком | Репозиторий входит в каталог архива |
 | hku-mars/r3live | [источник](https://github.com/ziv-lin/r3live_dataset/blob/main/pics/R3LIVE_demos.jpg) | Сохранено форком | Репозиторий входит в каталог архива |
 | hku-mars/r3live | [источник](https://github.com/ziv-lin/r3live_dataset/blob/main/pics/R3LIVE_paper.jpg) | Сохранено форком | Репозиторий входит в каталог архива |
@@ -123,7 +123,7 @@
 | hku-mars/Voxel-SLAM | [источник](https://1drv.ms/f/c/8b1ef18ae4181c8d/ErEznhkJzTxJiLuJ8AQDGS0BvCy6KsuaWF2D6cnx061GEQ?e=dMRSlf) | Требуется авторизация; метаданные сохранены | Public page is reachable, but the OneDrive shares API returned HTTP 401; file enumeration/download requires authorization. |
 | hku-mars/Voxel-SLAM | [источник](https://1drv.ms/f/c/8b1ef18ae4181c8d/ErtuXCFhFrBErZxzS5vLASkBJEfgDB9R2CSCgKe8BwhneQ?e=zbr7NL) | Требуется авторизация; метаданные сохранены | Public page is reachable, but the OneDrive shares API returned HTTP 401; file enumeration/download requires authorization. |
 | hku-mars/Voxel-SLAM | [источник](https://drive.google.com/file/d/1LG46i0vreQrMZRap5tJkjKK4IX0t0zfC/view?usp=drive_link) | Недоступно; метаданные проверки сохранены | No downloadable public file was discovered or the Drive response did not match the advertised file size. |
-| hku-mars/Voxel-SLAM | [источник](https://hilti-challenge.com/index.html) | Не дублируется | Общедоступный сторонний датасет |
+| hku-mars/Voxel-SLAM | [источник](https://hilti-challenge.com/) | Не дублируется | Общедоступный сторонний датасет |
 | hku-mars/Voxel-SLAM | [источник](https://mars.hku.hk/dataset.html) | Не дублируется | Общедоступный сторонний датасет |
 | hku-mars/VoxelMap | [источник](https://connecthkuhk-my.sharepoint.com/:f:/g/personal/ycj1_connect_hku_hk/EgILu82us_ZHhYERmckDbIkBRwsWuVANMunOePjHtSOqTg?e=iW3izS) | Недоступно; метаданные проверки сохранены | SharePoint share returned HTTP 404 without an accessible public file listing. |
 | ziv-lin/r3live_dataset | [источник](https://1drv.ms/f/c/3e715b7aa136191a/EqpK7QnN4OpCqHmL2ykpZ50Bjz3pyJ0kwyvwpBBLtzR4bQ?e=TqPN8E) | [Уже сохранено](https://github.com/ankelkoss/r3live_dataset/releases/tag/r3live-dataset-archive-2026-12-02) | The linked R3LIVE dataset is preserved in the verified private-owner archive release. |
