@@ -1508,11 +1508,11 @@
     "source_links": 79,
     "projects": 33,
     "status_counts": {
-      "authentication-required": 9,
+      "authentication-required": 10,
       "downloaded": 18,
       "duplicate": 4,
       "metadata-only": 17,
-      "unavailable": 31
+      "unavailable": 30
     },
     "verified_files": 45,
     "verified_data_assets": 57,
