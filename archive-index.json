@@ -3965,5 +3965,830 @@
       "submodules": null,
       "lfs_rules": null
     }
-  ]
+  ],
+  "additional_repositories": [
+    {
+      "name": "livox_ros_driver",
+      "source": "Livox-SDK/livox_ros_driver",
+      "source_url": "https://github.com/Livox-SDK/livox_ros_driver",
+      "fork": "ankelkoss/livox_ros_driver",
+      "fork_url": "https://github.com/ankelkoss/livox_ros_driver",
+      "category": "Драйверы Livox",
+      "description_ru": "ROS-драйвер LiDAR Livox (v1): зависимость 19 проектов архива (FAST-LIO, FAST-LIVO, R3LIVE, loam_livox и др.).",
+      "license": "NOASSERTION",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "3d240d5666129e1a3052e78ee8487a04b08fdda3",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "3d240d5666129e1a3052e78ee8487a04b08fdda3"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "v2.0.1",
+          "target": {
+            "oid": "87ea65b394e1d75365f404a5bf2db8dce5e1e4b4"
+          }
+        },
+        {
+          "name": "v2.5.0",
+          "target": {
+            "oid": "8d887a85c79c2df13a33ba44932e248ed163e9c7"
+          }
+        },
+        {
+          "name": "v2.6.0",
+          "target": {
+            "oid": "fb5669b90af07915c1870d106cc1e4e1ef1f5a15"
+          }
+        }
+      ],
+      "releases": []
+    },
+    {
+      "name": "Livox-SDK",
+      "source": "Livox-SDK/Livox-SDK",
+      "source_url": "https://github.com/Livox-SDK/Livox-SDK",
+      "fork": "ankelkoss/Livox-SDK",
+      "fork_url": "https://github.com/ankelkoss/Livox-SDK",
+      "category": "Драйверы Livox",
+      "description_ru": "Livox SDK: C/C++ API для получения данных LiDAR Livox (MID/Horizon/Avia).",
+      "license": "NOASSERTION",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "9306596a2bf15c1343bc023b497465ed0a32909d",
+      "upstream_branches": [
+        {
+          "name": "cancle_heartbeat_timeout",
+          "target": {
+            "oid": "3f9bfc9c7b0f8fda6b0c637c5d9ca007ef451832"
+          }
+        },
+        {
+          "name": "fix_ros2_humble",
+          "target": {
+            "oid": "14c533dd7175bd90a6b568c0aa1733f35d36cb89"
+          }
+        },
+        {
+          "name": "master",
+          "target": {
+            "oid": "9306596a2bf15c1343bc023b497465ed0a32909d"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "v1.0.0",
+          "target": {
+            "oid": "98ab612ce68d1b5acc3d0be3bb70c7e32e5530e9"
+          }
+        },
+        {
+          "name": "v1.1.0",
+          "target": {
+            "oid": "2c5b72a5896198e64d1d0cb20639281d2cd6a5a8"
+          }
+        },
+        {
+          "name": "v1.2.0",
+          "target": {
+            "oid": "a490a93b20946b617c67a6f29d473fc28e26402b"
+          }
+        },
+        {
+          "name": "v1.2.1",
+          "target": {
+            "oid": "e91b6feb1361646ae83e098126baa97f10a52995"
+          }
+        },
+        {
+          "name": "v2.0.0",
+          "target": {
+            "oid": "f5eaa30bc848ae10e556ee2c128bd1819611861c"
+          }
+        },
+        {
+          "name": "v2.1.0",
+          "target": {
+            "oid": "daf849ef4512c9edf37a53bbba6ebc5b4c09c83c"
+          }
+        },
+        {
+          "name": "v2.1.1",
+          "target": {
+            "oid": "61e24a74bb1ae88a8592a2c9332e0f23a8d1838f"
+          }
+        },
+        {
+          "name": "v2.2.0",
+          "target": {
+            "oid": "eb19d42ce4bff55f290565e506c8fe3b1b53763d"
+          }
+        },
+        {
+          "name": "v2.3.0",
+          "target": {
+            "oid": "7cf759a760ac674b7032c48b46ef8aaadab90383"
+          }
+        },
+        {
+          "name": "v2.3.1",
+          "target": {
+            "oid": "14c533dd7175bd90a6b568c0aa1733f35d36cb89"
+          }
+        }
+      ],
+      "releases": []
+    },
+    {
+      "name": "livox_ros_driver2",
+      "source": "Livox-SDK/livox_ros_driver2",
+      "source_url": "https://github.com/Livox-SDK/livox_ros_driver2",
+      "fork": "ankelkoss/livox_ros_driver2",
+      "fork_url": "https://github.com/ankelkoss/livox_ros_driver2",
+      "category": "Драйверы Livox",
+      "description_ru": "ROS/ROS2-драйвер Livox для Mid-360, HAP и новых серий; нужен FAST-LIO2/FAST-LIVO2 на новых сенсорах.",
+      "license": "NOASSERTION",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "21445540f0d100dc86a7e6df312dd70bbdb4afdf",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "21445540f0d100dc86a7e6df312dd70bbdb4afdf"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "1.0.0",
+          "target": {
+            "oid": "dd6c8de14479197e314270af8133f8a4cbe16ff9"
+          }
+        },
+        {
+          "name": "1.1.1",
+          "target": {
+            "oid": "8ca0512992c067654ebfafa16bb055cd56446c1e"
+          }
+        },
+        {
+          "name": "1.1.2",
+          "target": {
+            "oid": "99a1c7a75f8d2007a5eb291550a51ce35aa4904c"
+          }
+        },
+        {
+          "name": "1.1.3",
+          "target": {
+            "oid": "4f40ab789d7305207a3b371f635b114068b68601"
+          }
+        },
+        {
+          "name": "1.2.0",
+          "target": {
+            "oid": "4629d1adf2dd0cf7b584831d4c1a3c17aaaa9ff1"
+          }
+        },
+        {
+          "name": "1.2.1",
+          "target": {
+            "oid": "bf4d062a2ac4030272be6fe1ee1505a4eb2ffdcb"
+          }
+        },
+        {
+          "name": "1.2.3",
+          "target": {
+            "oid": "852c1475b386f107298082d0a540e304f30c6d14"
+          }
+        },
+        {
+          "name": "1.2.4",
+          "target": {
+            "oid": "b6ff7d1c8b210a96b74e919823771e1e32249758"
+          }
+        },
+        {
+          "name": "1.2.6",
+          "target": {
+            "oid": "13eb05e4e6dd7a765b934d0c5fd6236676a57b49"
+          }
+        }
+      ],
+      "releases": []
+    },
+    {
+      "name": "Livox-SDK2",
+      "source": "Livox-SDK/Livox-SDK2",
+      "source_url": "https://github.com/Livox-SDK/Livox-SDK2",
+      "fork": "ankelkoss/Livox-SDK2",
+      "fork_url": "https://github.com/ankelkoss/Livox-SDK2",
+      "category": "Драйверы Livox",
+      "description_ru": "Livox SDK2: низкоуровневый SDK для Mid-360, HAP и новых LiDAR.",
+      "license": "NOASSERTION",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "c0796f04c143143899c87a773d9f6b7136453c0b",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "c0796f04c143143899c87a773d9f6b7136453c0b"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "v1.2.0",
+          "target": {
+            "oid": "30e53d5b93d80be0c0d699c9b16dc76996efc06c"
+          }
+        },
+        {
+          "name": "v1.2.1",
+          "target": {
+            "oid": "5c1f7660b6daae2420fc4b8132c1c3f3c12c0756"
+          }
+        },
+        {
+          "name": "v1.2.2",
+          "target": {
+            "oid": "f1445aaeb4632195f97ad6cb4cbe9efda96f0fb2"
+          }
+        },
+        {
+          "name": "v1.2.3",
+          "target": {
+            "oid": "817136e7cf9aa6a22de868c7a5b518ef170197a8"
+          }
+        },
+        {
+          "name": "v1.2.4",
+          "target": {
+            "oid": "dc361aa904ca8376ab7084c6e7c05046f7316bbf"
+          }
+        },
+        {
+          "name": "v1.2.5",
+          "target": {
+            "oid": "6a940156dd7151c3ab6a52442d86bc83613bd11b"
+          }
+        },
+        {
+          "name": "v1.3.1",
+          "target": {
+            "oid": "f5d9375f84efe2b15bc0a052d3e18482ed13adf4"
+          }
+        }
+      ],
+      "releases": []
+    },
+    {
+      "name": "livox_mapping",
+      "source": "Livox-SDK/livox_mapping",
+      "source_url": "https://github.com/Livox-SDK/livox_mapping",
+      "fork": "ankelkoss/livox_mapping",
+      "fork_url": "https://github.com/ankelkoss/livox_mapping",
+      "category": "Драйверы Livox",
+      "description_ru": "Livox Mapping: LOAM-подобная система картографирования на Livox от производителя.",
+      "license": "NOASSERTION",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "78b293893290f0611a727fc42e1dc1bed8e447a9",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "78b293893290f0611a727fc42e1dc1bed8e447a9"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": []
+    },
+    {
+      "name": "FAST-LIVO2-RTK",
+      "source": "xuankuzcr/FAST-LIVO2-RTK",
+      "source_url": "https://github.com/xuankuzcr/FAST-LIVO2-RTK",
+      "fork": "ankelkoss/FAST-LIVO2-RTK",
+      "fork_url": "https://github.com/ankelkoss/FAST-LIVO2-RTK",
+      "category": "Работы авторов FAST-LIVO2",
+      "description_ru": "FAST-LIVO2 с RTK: привязка LiDAR-inertial-visual одометрии к глобальной системе координат.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "e308b055f49ef279812ae69bd23f94d602738303",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "e308b055f49ef279812ae69bd23f94d602738303"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": []
+    },
+    {
+      "name": "FAST-Calib2",
+      "source": "xuankuzcr/FAST-Calib2",
+      "source_url": "https://github.com/xuankuzcr/FAST-Calib2",
+      "fork": "ankelkoss/FAST-Calib2",
+      "fork_url": "https://github.com/ankelkoss/FAST-Calib2",
+      "category": "Работы авторов FAST-LIVO2",
+      "description_ru": "Вторая версия FAST-Calib: калибровка LiDAR–камера и инструментов сбора данных.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "5cacbc2291eb063e4dfe972cb36df9a4bc2cbf6a",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "5cacbc2291eb063e4dfe972cb36df9a4bc2cbf6a"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": []
+    },
+    {
+      "name": "Handheld_ws",
+      "source": "xuankuzcr/Handheld_ws",
+      "source_url": "https://github.com/xuankuzcr/Handheld_ws",
+      "fork": "ankelkoss/Handheld_ws",
+      "fork_url": "https://github.com/ankelkoss/Handheld_ws",
+      "category": "Работы авторов FAST-LIVO2",
+      "description_ru": "Рабочее пространство ROS ручного LIV-сканера (драйверы и конфигурации).",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "6ba165471c574650006482841e5f19fc5d5204ec",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "6ba165471c574650006482841e5f19fc5d5204ec"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": []
+    },
+    {
+      "name": "our_sensor_suit",
+      "source": "xuankuzcr/our_sensor_suit",
+      "source_url": "https://github.com/xuankuzcr/our_sensor_suit",
+      "fork": "ankelkoss/our_sensor_suit",
+      "fork_url": "https://github.com/ankelkoss/our_sensor_suit",
+      "category": "Работы авторов FAST-LIVO2",
+      "description_ru": "Конструкция и описание сенсорного комплекта авторов FAST-LIVO.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "ea2f6be245f0c023757c452a83b565c691dd26b6",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "ea2f6be245f0c023757c452a83b565c691dd26b6"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": []
+    },
+    {
+      "name": "rpg_vikit",
+      "source": "xuankuzcr/rpg_vikit",
+      "source_url": "https://github.com/xuankuzcr/rpg_vikit",
+      "fork": "ankelkoss/rpg_vikit",
+      "fork_url": "https://github.com/ankelkoss/rpg_vikit",
+      "category": "Зависимости SLAM",
+      "description_ru": "Библиотека Vikit (камеры, математика, утилиты), форк авторов FAST-LIVO/FAST-LIVO2, используемый ими как зависимость.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "6c886c8e5d83997806e00294826d528cea3581dd",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "6c886c8e5d83997806e00294826d528cea3581dd"
+          }
+        },
+        {
+          "name": "test",
+          "target": {
+            "oid": "211fcd4e2c6a4c8c0bfbe1988fb5a8d3e5f774be"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": []
+    },
+    {
+      "name": "rpg_vikit_uzh-rpg",
+      "source": "uzh-rpg/rpg_vikit",
+      "source_url": "https://github.com/uzh-rpg/rpg_vikit",
+      "fork": "ankelkoss/rpg_vikit_uzh-rpg",
+      "fork_url": "https://github.com/ankelkoss/rpg_vikit_uzh-rpg",
+      "category": "Зависимости SLAM",
+      "description_ru": "Оригинальный uzh-rpg/rpg_vikit (Vikit: камеры, математика, утилиты); сохранён под именем rpg_vikit_uzh-rpg, чтобы не совпадать с форком авторов FAST-LIVO.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "10871da6d84c8324212053c40f468c6ab4862ee0",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "10871da6d84c8324212053c40f468c6ab4862ee0"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": []
+    },
+    {
+      "name": "rpg_svo_pro_open",
+      "source": "uzh-rpg/rpg_svo_pro_open",
+      "source_url": "https://github.com/uzh-rpg/rpg_svo_pro_open",
+      "fork": "ankelkoss/rpg_svo_pro_open",
+      "fork_url": "https://github.com/ankelkoss/rpg_svo_pro_open",
+      "category": "Зависимости SLAM",
+      "description_ru": "SVO Pro: полуплотная визуальная одометрия (open-source версия); основа визуальной части FAST-LIVO.",
+      "license": "GPL-3.0",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "ca371f304637e7fb355cf4624d0a02da4e3da220",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "ca371f304637e7fb355cf4624d0a02da4e3da220"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": []
+    },
+    {
+      "name": "tiny-cuda-nn",
+      "source": "NVlabs/tiny-cuda-nn",
+      "source_url": "https://github.com/NVlabs/tiny-cuda-nn",
+      "fork": "ankelkoss/tiny-cuda-nn",
+      "fork_url": "https://github.com/ankelkoss/tiny-cuda-nn",
+      "category": "Зависимости 3D-реконструкции",
+      "description_ru": "Быстрые нейросети и hash-encoding на CUDA; submodule tcnn_binding в GS-SDF и M2Mapping.",
+      "license": "NOASSERTION",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "3daa6e5b8b8e0fa17971a1a20acfbb3754494b38",
+      "upstream_branches": [
+        {
+          "name": "attempt-to-fix-ns",
+          "target": {
+            "oid": "5e61f55a2f0c0339bb0939ca9aadefd54bdbd2a5"
+          }
+        },
+        {
+          "name": "cc-120",
+          "target": {
+            "oid": "833aa0bb38a1a53bd54a19b5ab42cf330568e691"
+          }
+        },
+        {
+          "name": "cuda-13",
+          "target": {
+            "oid": "800e401b166d20ddd11f6f8299a0b71df6835e09"
+          }
+        },
+        {
+          "name": "cuda-graph-new-api",
+          "target": {
+            "oid": "894790d865b9151bed3f960ed65901943f2c07c6"
+          }
+        },
+        {
+          "name": "extended-vector",
+          "target": {
+            "oid": "beec22f08ff93864e31ce1efdfeff5120968691d"
+          }
+        },
+        {
+          "name": "faster-hashgrid",
+          "target": {
+            "oid": "44f10182520fed8cd744113948045ee7ab1bacb5"
+          }
+        },
+        {
+          "name": "fix-api-bottleneck",
+          "target": {
+            "oid": "c1423e100d10bfe869af1631b9ef78ad79bfa258"
+          }
+        },
+        {
+          "name": "fix-grid-index-overflow",
+          "target": {
+            "oid": "f46b65294ea0ad64cbfc3e22f122f9d1016c9b34"
+          }
+        },
+        {
+          "name": "jit",
+          "target": {
+            "oid": "1317f3b90efa62bf4c9ccdf39ecc4d5ef1b6ee13"
+          }
+        },
+        {
+          "name": "master",
+          "target": {
+            "oid": "3daa6e5b8b8e0fa17971a1a20acfbb3754494b38"
+          }
+        },
+        {
+          "name": "no-f16c",
+          "target": {
+            "oid": "79b9ad609c7eefae49952dbfa3c0a6305a810dde"
+          }
+        },
+        {
+          "name": "overhaul-parameter-init",
+          "target": {
+            "oid": "3a3667a08fefdd9d10ace23fa870ac3949ca991f"
+          }
+        },
+        {
+          "name": "update-fmt",
+          "target": {
+            "oid": "b33f9e2eb244cd357602ec28f1f750301ecbe670"
+          }
+        },
+        {
+          "name": "update-nix",
+          "target": {
+            "oid": "a079014889ee95643cdf767919cc42fbc818b8b1"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "v1.1",
+          "target": {
+            "oid": "edf26b631cda6459b237747645efab225a59a77b"
+          }
+        },
+        {
+          "name": "v1.2",
+          "target": {
+            "oid": "27de412db25eb5964e62971dd472f7f5c0cb4394"
+          }
+        },
+        {
+          "name": "v1.3",
+          "target": {
+            "oid": "f6e077e843399a693b448a373d2423756c4cab61"
+          }
+        },
+        {
+          "name": "v1.4",
+          "target": {
+            "oid": "f18763d97d1658c394f6046ffaa308ddd1520c26"
+          }
+        },
+        {
+          "name": "v1.5",
+          "target": {
+            "oid": "be460660b0a05fa0b13b21daa70f9ad934c14ad0"
+          }
+        },
+        {
+          "name": "v1.6",
+          "target": {
+            "oid": "8e6e242f36dd197134c9b9275a8e5108a8e3af78"
+          }
+        },
+        {
+          "name": "v2.0",
+          "target": {
+            "oid": "3c7931caab7b691c6f30dffe20952ed727d935b9"
+          }
+        }
+      ],
+      "releases": []
+    },
+    {
+      "name": "kaolin-wisp",
+      "source": "NVIDIAGameWorks/kaolin-wisp",
+      "source_url": "https://github.com/NVIDIAGameWorks/kaolin-wisp",
+      "fork": "ankelkoss/kaolin-wisp",
+      "fork_url": "https://github.com/ankelkoss/kaolin-wisp",
+      "category": "Зависимости 3D-реконструкции",
+      "description_ru": "NVIDIA Kaolin-Wisp: библиотека нейронных полей; основа kaolin_wisp_cpp в M2Mapping.",
+      "license": "NOASSERTION",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "931707e50f1511fdb4af55eeb4aed4df23b7c2b1",
+      "upstream_branches": [
+        {
+          "name": "cloop/uniform_sample",
+          "target": {
+            "oid": "cd638be15dc5a3df524b6263f6c52b87dcaf5b48"
+          }
+        },
+        {
+          "name": "main",
+          "target": {
+            "oid": "931707e50f1511fdb4af55eeb4aed4df23b7c2b1"
+          }
+        },
+        {
+          "name": "stable",
+          "target": {
+            "oid": "2a7d60587b2c1f65bc44d1c04fbb185ee82e5002"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "v0.1.0",
+          "target": {
+            "oid": "812713d9ec3bfde4e8775f308a92e0bed3d66449"
+          }
+        },
+        {
+          "name": "v0.1.1",
+          "target": {
+            "oid": "1ed83a0017b0118d1d5ec020f33c7f1a83695147"
+          }
+        },
+        {
+          "name": "v0.1.2",
+          "target": {
+            "oid": "e44604cb868f6dc226cde454549efecb0eefd130"
+          }
+        }
+      ],
+      "releases": []
+    },
+    {
+      "name": "UMI-3D-Policy",
+      "source": "Physical-Intelligence-Laboratory/UMI-3D-Policy",
+      "source_url": "https://github.com/Physical-Intelligence-Laboratory/UMI-3D-Policy",
+      "fork": "ankelkoss/UMI-3D-Policy",
+      "fork_url": "https://github.com/ankelkoss/UMI-3D-Policy",
+      "category": "Прикладные системы",
+      "description_ru": "Код обучения и запуска политик UMI-3D (манипуляция по данным портативного 3D-сенсора).",
+      "license": "Apache-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "583f4641cf4dceabbe5b0a46f2e2df9d5cc0dad5",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "583f4641cf4dceabbe5b0a46f2e2df9d5cc0dad5"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": []
+    },
+    {
+      "name": "CuMCubes",
+      "source": "lzhnb/CuMCubes",
+      "source_url": "https://github.com/lzhnb/CuMCubes",
+      "fork": "ankelkoss/CuMCubes",
+      "fork_url": "https://github.com/ankelkoss/CuMCubes",
+      "category": "Зависимости 3D-реконструкции",
+      "description_ru": "CUDA-реализация Marching Cubes для извлечения сеток из SDF/нейронных полей.",
+      "license": "BSD-3-Clause",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "cf516f485e2b53d7011b93a98e847fa045cea1f7",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "cf516f485e2b53d7011b93a98e847fa045cea1f7"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": []
+    },
+    {
+      "name": "FAST_LIO_LOCALIZATION",
+      "source": "HViktorTsoi/FAST_LIO_LOCALIZATION",
+      "source_url": "https://github.com/HViktorTsoi/FAST_LIO_LOCALIZATION",
+      "fork": "ankelkoss/FAST_LIO_LOCALIZATION",
+      "fork_url": "https://github.com/ankelkoss/FAST_LIO_LOCALIZATION",
+      "category": "Картографирование",
+      "description_ru": "Локализация на готовой карте поверх FAST-LIO (скан-матчинг по заранее построенной PCD-карте).",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "2bc274ed0b36d14a5c34ada5e1473d52aa1db0d2",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "2bc274ed0b36d14a5c34ada5e1473d52aa1db0d2"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": []
+    },
+    {
+      "name": "LINS---LiDAR-inertial-SLAM",
+      "source": "ChaoqinRobotics/LINS---LiDAR-inertial-SLAM",
+      "source_url": "https://github.com/ChaoqinRobotics/LINS---LiDAR-inertial-SLAM",
+      "fork": "ankelkoss/LINS---LiDAR-inertial-SLAM",
+      "fork_url": "https://github.com/ankelkoss/LINS---LiDAR-inertial-SLAM",
+      "category": "Зависимости SLAM",
+      "description_ru": "LINS: LiDAR-inertial SLAM на iterated ESKF; используется как пример в IKFoM.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "da4d0f1a20ec3ae35ec89d0a781a16f7eb583374",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "da4d0f1a20ec3ae35ec89d0a781a16f7eb583374"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": []
+    },
+    {
+      "name": "velo2cam_calibration",
+      "source": "beltransen/velo2cam_calibration",
+      "source_url": "https://github.com/beltransen/velo2cam_calibration",
+      "fork": "ankelkoss/velo2cam_calibration",
+      "fork_url": "https://github.com/ankelkoss/velo2cam_calibration",
+      "category": "Калибровка",
+      "description_ru": "velo2cam_calibration: автоматическая калибровка LiDAR–камера и LiDAR–LiDAR по мишени.",
+      "license": "GPL-2.0",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "bfba57837e1efd979f8514512756b450f921e2aa",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "bfba57837e1efd979f8514512756b450f921e2aa"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "v1.0",
+          "target": {
+            "oid": "79aab466da27b403ec2170b52098a79dac58dfa8"
+          }
+        },
+        {
+          "name": "v2.0",
+          "target": {
+            "oid": "d4d87f2371886ccd7c0ff9e8207442bc75f92772"
+          }
+        }
+      ],
+      "releases": []
+    },
+    {
+      "name": "rviz_map_plugin",
+      "source": "jianhengLiu/rviz_map_plugin",
+      "source_url": "https://github.com/jianhengLiu/rviz_map_plugin",
+      "fork": "ankelkoss/rviz_map_plugin",
+      "fork_url": "https://github.com/ankelkoss/rviz_map_plugin",
+      "category": "Инструменты",
+      "description_ru": "RViz-плагин отображения карт и сеток; зависимость авторских мэпперов M2Mapping.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "91de590ade9f790ad3b90cc9f740a62c646312ee",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "91de590ade9f790ad3b90cc9f740a62c646312ee"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "releases": []
+    }
+  ],
+  "upstream_issues_export": "upstream-issues/index.json",
+  "additional_generated_at": "2026-12-05T15:14:44.330632+00:00"
 }

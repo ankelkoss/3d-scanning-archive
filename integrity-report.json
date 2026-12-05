@@ -1505,19 +1505,20 @@
   "external_private_archive": {
     "repository": "https://github.com/ankelkoss/3d-scanning-external-materials-private",
     "visibility": "private",
-    "source_links": 79,
-    "projects": 33,
+    "source_links": 108,
+    "projects": 40,
     "status_counts": {
-      "authentication-required": 10,
-      "downloaded": 18,
+      "authentication-required": 14,
+      "downloaded": 20,
       "duplicate": 4,
-      "metadata-only": 17,
+      "metadata-only": 22,
+      "partially-downloaded": 1,
       "stored-in-drive": 7,
-      "unavailable": 23
+      "unavailable": 40
     },
-    "verified_files": 45,
-    "verified_data_assets": 57,
-    "verified_original_bytes": 40390617853,
+    "verified_files": 49,
+    "verified_data_assets": 61,
+    "verified_original_bytes": 42367938333,
     "release_urls": [
       "https://github.com/ankelkoss/3d-scanning-external-materials-private/releases/tag/external-hku-mars-d-map",
       "https://github.com/ankelkoss/3d-scanning-external-materials-private/releases/tag/external-hku-mars-fast-lio",
@@ -1528,7 +1529,9 @@
       "https://github.com/ankelkoss/3d-scanning-external-materials-private/releases/tag/external-hku-mars-m-detector",
       "https://github.com/ankelkoss/3d-scanning-external-materials-private/releases/tag/external-hku-mars-mlcc",
       "https://github.com/ankelkoss/3d-scanning-external-materials-private/releases/tag/external-hku-mars-std",
-      "https://github.com/ankelkoss/3d-scanning-external-materials-private/releases/tag/external-hku-mars-swarm-lio2"
+      "https://github.com/ankelkoss/3d-scanning-external-materials-private/releases/tag/external-hku-mars-swarm-lio2",
+      "https://github.com/ankelkoss/3d-scanning-external-materials-private/releases/tag/external-hku-mars-ikfom",
+      "https://github.com/ankelkoss/3d-scanning-external-materials-private/releases/tag/external-xuankuzcr-global-lvba"
     ],
     "failed_discovered_files": [
       {
@@ -1554,8 +1557,421 @@
         "expected_size_bytes": 1605571917,
         "actual_size_bytes": 2040,
         "reason": "download returned unexpected content (Google Drive 'Quota exceeded' HTML page, 2040 bytes; temporary quota, re-probed 2026-12-04); copy saved manually to the owner's Google Drive folder on 2026-12-05, not in Releases"
+      },
+      {
+        "project": "xuankuzcr/Global-LVBA",
+        "source_item_ids": [
+          "bde3a2283d9f08b0"
+        ],
+        "source_url": "https://drive.google.com/drive/folders/1bf5LQ8iSxw-fD8BObZmouw7lRxNacfrA?usp=drive_link",
+        "drive_id": "1UniOSfIgotDULta_uPpUE769azP0TWl_",
+        "original_path": "CBD_Building_01.bag",
+        "expected_size_bytes": null,
+        "actual_size_bytes": 2040,
+        "reason": "download returned unexpected content (Google Drive 'Quota exceeded' HTML page, 2040 bytes; probed 2026-12-05); expected size unknown (not reported by Drive); needs a manual 'Make a copy' into the owner's Drive"
+      },
+      {
+        "project": "xuankuzcr/Global-LVBA",
+        "source_item_ids": [
+          "bde3a2283d9f08b0"
+        ],
+        "source_url": "https://drive.google.com/drive/folders/1bf5LQ8iSxw-fD8BObZmouw7lRxNacfrA?usp=drive_link",
+        "drive_id": "1Jd09V7J7YkEU7ZTuuUPJ2faivYro1nAV",
+        "original_path": "CBD_Building_02.bag",
+        "expected_size_bytes": null,
+        "actual_size_bytes": 2040,
+        "reason": "download returned unexpected content (Google Drive 'Quota exceeded' HTML page, 2040 bytes; probed 2026-12-05); expected size unknown (not reported by Drive); needs a manual 'Make a copy' into the owner's Drive"
+      },
+      {
+        "project": "xuankuzcr/Global-LVBA",
+        "source_item_ids": [
+          "bde3a2283d9f08b0"
+        ],
+        "source_url": "https://drive.google.com/drive/folders/1bf5LQ8iSxw-fD8BObZmouw7lRxNacfrA?usp=drive_link",
+        "drive_id": "1y4t7zXk50nu-5ZxQ8nTri78cUgORdudt",
+        "original_path": "CBD_Building_03.bag",
+        "expected_size_bytes": null,
+        "actual_size_bytes": 2040,
+        "reason": "download returned unexpected content (Google Drive 'Quota exceeded' HTML page, 2040 bytes; probed 2026-12-05); expected size unknown (not reported by Drive); needs a manual 'Make a copy' into the owner's Drive"
+      },
+      {
+        "project": "xuankuzcr/Global-LVBA",
+        "source_item_ids": [
+          "bde3a2283d9f08b0"
+        ],
+        "source_url": "https://drive.google.com/drive/folders/1bf5LQ8iSxw-fD8BObZmouw7lRxNacfrA?usp=drive_link",
+        "drive_id": "1OudCWy998kISnJelu8xNFbUAKM2w3cgH",
+        "original_path": "HIT_Graffiti_Wall_01.bag",
+        "expected_size_bytes": null,
+        "actual_size_bytes": 2040,
+        "reason": "download returned unexpected content (Google Drive 'Quota exceeded' HTML page, 2040 bytes; probed 2026-12-05); expected size unknown (not reported by Drive); needs a manual 'Make a copy' into the owner's Drive"
+      },
+      {
+        "project": "xuankuzcr/Global-LVBA",
+        "source_item_ids": [
+          "bde3a2283d9f08b0"
+        ],
+        "source_url": "https://drive.google.com/drive/folders/1bf5LQ8iSxw-fD8BObZmouw7lRxNacfrA?usp=drive_link",
+        "drive_id": "18SyuS4SR7DCmKPx8MYbVLtxmdoo3R3To",
+        "original_path": "HIT_Graffiti_Wall_02.bag",
+        "expected_size_bytes": null,
+        "actual_size_bytes": 2040,
+        "reason": "download returned unexpected content (Google Drive 'Quota exceeded' HTML page, 2040 bytes; probed 2026-12-05); expected size unknown (not reported by Drive); needs a manual 'Make a copy' into the owner's Drive"
+      },
+      {
+        "project": "xuankuzcr/Global-LVBA",
+        "source_item_ids": [
+          "bde3a2283d9f08b0"
+        ],
+        "source_url": "https://drive.google.com/drive/folders/1bf5LQ8iSxw-fD8BObZmouw7lRxNacfrA?usp=drive_link",
+        "drive_id": "1CA27aTscYmrPyt7B1LV-14qorw700sZp",
+        "original_path": "HIT_Graffiti_Wall_03.bag",
+        "expected_size_bytes": null,
+        "actual_size_bytes": 2040,
+        "reason": "download returned unexpected content (Google Drive 'Quota exceeded' HTML page, 2040 bytes; probed 2026-12-05); expected size unknown (not reported by Drive); needs a manual 'Make a copy' into the owner's Drive"
+      },
+      {
+        "project": "xuankuzcr/Global-LVBA",
+        "source_item_ids": [
+          "bde3a2283d9f08b0"
+        ],
+        "source_url": "https://drive.google.com/drive/folders/1bf5LQ8iSxw-fD8BObZmouw7lRxNacfrA?usp=drive_link",
+        "drive_id": "1q2EZjrQV1T4NtYMAqgy3KMDN4BL3Xdt7",
+        "original_path": "HIT_Graffiti_Wall_04.bag",
+        "expected_size_bytes": null,
+        "actual_size_bytes": 2040,
+        "reason": "download returned unexpected content (Google Drive 'Quota exceeded' HTML page, 2040 bytes; probed 2026-12-05); expected size unknown (not reported by Drive); needs a manual 'Make a copy' into the owner's Drive"
+      },
+      {
+        "project": "xuankuzcr/Global-LVBA",
+        "source_item_ids": [
+          "bde3a2283d9f08b0"
+        ],
+        "source_url": "https://drive.google.com/drive/folders/1bf5LQ8iSxw-fD8BObZmouw7lRxNacfrA?usp=drive_link",
+        "drive_id": "15X21HhXfRxEvAq-KPUwFQvnJEo-7-58B",
+        "original_path": "HKU_Centennial_Garden_01.bag",
+        "expected_size_bytes": null,
+        "actual_size_bytes": 2040,
+        "reason": "download returned unexpected content (Google Drive 'Quota exceeded' HTML page, 2040 bytes; probed 2026-12-05); expected size unknown (not reported by Drive); needs a manual 'Make a copy' into the owner's Drive"
+      },
+      {
+        "project": "xuankuzcr/Global-LVBA",
+        "source_item_ids": [
+          "bde3a2283d9f08b0"
+        ],
+        "source_url": "https://drive.google.com/drive/folders/1bf5LQ8iSxw-fD8BObZmouw7lRxNacfrA?usp=drive_link",
+        "drive_id": "1innScHcQvQsTBsXHyPPgvIg1S4aSV_X5",
+        "original_path": "HKU_Centennial_Garden_02.bag",
+        "expected_size_bytes": null,
+        "actual_size_bytes": 2040,
+        "reason": "download returned unexpected content (Google Drive 'Quota exceeded' HTML page, 2040 bytes; probed 2026-12-05); expected size unknown (not reported by Drive); needs a manual 'Make a copy' into the owner's Drive"
+      },
+      {
+        "project": "xuankuzcr/Global-LVBA",
+        "source_item_ids": [
+          "bde3a2283d9f08b0"
+        ],
+        "source_url": "https://drive.google.com/drive/folders/1bf5LQ8iSxw-fD8BObZmouw7lRxNacfrA?usp=drive_link",
+        "drive_id": "180-SKN4xsIVc1TJWtyH1C4pz1OBmJtul",
+        "original_path": "HKU_Cultural_Center_01.bag",
+        "expected_size_bytes": null,
+        "actual_size_bytes": 2040,
+        "reason": "download returned unexpected content (Google Drive 'Quota exceeded' HTML page, 2040 bytes; probed 2026-12-05); expected size unknown (not reported by Drive); needs a manual 'Make a copy' into the owner's Drive"
+      },
+      {
+        "project": "xuankuzcr/Global-LVBA",
+        "source_item_ids": [
+          "bde3a2283d9f08b0"
+        ],
+        "source_url": "https://drive.google.com/drive/folders/1bf5LQ8iSxw-fD8BObZmouw7lRxNacfrA?usp=drive_link",
+        "drive_id": "1HPdHWMmv_YyMRB2_PttxLA0JhFd_6NmH",
+        "original_path": "HKU_Cultural_Center_02.bag",
+        "expected_size_bytes": null,
+        "actual_size_bytes": 2040,
+        "reason": "download returned unexpected content (Google Drive 'Quota exceeded' HTML page, 2040 bytes; probed 2026-12-05); expected size unknown (not reported by Drive); needs a manual 'Make a copy' into the owner's Drive"
+      },
+      {
+        "project": "xuankuzcr/Global-LVBA",
+        "source_item_ids": [
+          "bde3a2283d9f08b0"
+        ],
+        "source_url": "https://drive.google.com/drive/folders/1bf5LQ8iSxw-fD8BObZmouw7lRxNacfrA?usp=drive_link",
+        "drive_id": "194gEIlkvrUsExoQlJXbq4vM6v1pvuJSP",
+        "original_path": "HKU_Landmark.bag",
+        "expected_size_bytes": null,
+        "actual_size_bytes": 2040,
+        "reason": "download returned unexpected content (Google Drive 'Quota exceeded' HTML page, 2040 bytes; probed 2026-12-05); expected size unknown (not reported by Drive); needs a manual 'Make a copy' into the owner's Drive"
+      },
+      {
+        "project": "xuankuzcr/Global-LVBA",
+        "source_item_ids": [
+          "bde3a2283d9f08b0"
+        ],
+        "source_url": "https://drive.google.com/drive/folders/1bf5LQ8iSxw-fD8BObZmouw7lRxNacfrA?usp=drive_link",
+        "drive_id": "1W3ex0-180l0GhXXf3rwEvUN74NzplSS1",
+        "original_path": "HKU_Lecture_Center_01.bag",
+        "expected_size_bytes": null,
+        "actual_size_bytes": 2040,
+        "reason": "download returned unexpected content (Google Drive 'Quota exceeded' HTML page, 2040 bytes; probed 2026-12-05); expected size unknown (not reported by Drive); needs a manual 'Make a copy' into the owner's Drive"
+      },
+      {
+        "project": "xuankuzcr/Global-LVBA",
+        "source_item_ids": [
+          "bde3a2283d9f08b0"
+        ],
+        "source_url": "https://drive.google.com/drive/folders/1bf5LQ8iSxw-fD8BObZmouw7lRxNacfrA?usp=drive_link",
+        "drive_id": "1aTc3db6T1zoUF3GNZ0CaaZvrv5ZufByx",
+        "original_path": "HKU_Lecture_Center_02.bag",
+        "expected_size_bytes": null,
+        "actual_size_bytes": 2040,
+        "reason": "download returned unexpected content (Google Drive 'Quota exceeded' HTML page, 2040 bytes; probed 2026-12-05); expected size unknown (not reported by Drive); needs a manual 'Make a copy' into the owner's Drive"
+      },
+      {
+        "project": "xuankuzcr/Global-LVBA",
+        "source_item_ids": [
+          "bde3a2283d9f08b0"
+        ],
+        "source_url": "https://drive.google.com/drive/folders/1bf5LQ8iSxw-fD8BObZmouw7lRxNacfrA?usp=drive_link",
+        "drive_id": "1eyOdK9yteK3LUkxaM3UAxg85vukq0B51",
+        "original_path": "HKU_Main_Building.bag",
+        "expected_size_bytes": null,
+        "actual_size_bytes": 2040,
+        "reason": "download returned unexpected content (Google Drive 'Quota exceeded' HTML page, 2040 bytes; probed 2026-12-05); expected size unknown (not reported by Drive); needs a manual 'Make a copy' into the owner's Drive"
+      },
+      {
+        "project": "xuankuzcr/Global-LVBA",
+        "source_item_ids": [
+          "bde3a2283d9f08b0"
+        ],
+        "source_url": "https://drive.google.com/drive/folders/1bf5LQ8iSxw-fD8BObZmouw7lRxNacfrA?usp=drive_link",
+        "drive_id": "1t9plYoZJteeVINTRmogIcySiPOCsMTeZ",
+        "original_path": "Red_Sculpture.bag",
+        "expected_size_bytes": null,
+        "actual_size_bytes": 2040,
+        "reason": "download returned unexpected content (Google Drive 'Quota exceeded' HTML page, 2040 bytes; probed 2026-12-05); expected size unknown (not reported by Drive); needs a manual 'Make a copy' into the owner's Drive"
+      },
+      {
+        "project": "xuankuzcr/Global-LVBA",
+        "source_item_ids": [
+          "bde3a2283d9f08b0"
+        ],
+        "source_url": "https://drive.google.com/drive/folders/1bf5LQ8iSxw-fD8BObZmouw7lRxNacfrA?usp=drive_link",
+        "drive_id": "1DKOfH8pfObRenoWf4-IfkTMHcliXnigD",
+        "original_path": "Retail_Street.bag",
+        "expected_size_bytes": null,
+        "actual_size_bytes": 2040,
+        "reason": "download returned unexpected content (Google Drive 'Quota exceeded' HTML page, 2040 bytes; probed 2026-12-05); expected size unknown (not reported by Drive); needs a manual 'Make a copy' into the owner's Drive"
+      },
+      {
+        "project": "xuankuzcr/Global-LVBA",
+        "source_item_ids": [
+          "bde3a2283d9f08b0"
+        ],
+        "source_url": "https://drive.google.com/drive/folders/1bf5LQ8iSxw-fD8BObZmouw7lRxNacfrA?usp=drive_link",
+        "drive_id": "1R1y-T-0toyl38K4ZVQ6KW9qmxNWzjaZZ",
+        "original_path": "SYSU_01.bag",
+        "expected_size_bytes": null,
+        "actual_size_bytes": 2040,
+        "reason": "download returned unexpected content (Google Drive 'Quota exceeded' HTML page, 2040 bytes; probed 2026-12-05); expected size unknown (not reported by Drive); needs a manual 'Make a copy' into the owner's Drive"
+      },
+      {
+        "project": "xuankuzcr/Global-LVBA",
+        "source_item_ids": [
+          "bde3a2283d9f08b0"
+        ],
+        "source_url": "https://drive.google.com/drive/folders/1bf5LQ8iSxw-fD8BObZmouw7lRxNacfrA?usp=drive_link",
+        "drive_id": "1eEVRhlOxvDUo8wmJiib17IuLXnU6Rhmj",
+        "original_path": "SYSU_02.bag",
+        "expected_size_bytes": null,
+        "actual_size_bytes": 2040,
+        "reason": "download returned unexpected content (Google Drive 'Quota exceeded' HTML page, 2040 bytes; probed 2026-12-05); expected size unknown (not reported by Drive); needs a manual 'Make a copy' into the owner's Drive"
       }
     ],
     "verification": "Every transferred file has a source URL, expected-size check, original SHA-256, per-asset SHA-256, and remote GitHub asset size/digest verification."
-  }
+  },
+  "additional_forks_2026_12_05": {
+    "checked_at": "2026-12-05T15:14:44.330632+00:00",
+    "forks_present": 20,
+    "forks_queued_by_rate_limit": [
+      "jianhengLiu/rviz_fps_plugin",
+      "ntu-aris/viral_eval",
+      "pitzer/SiftGPU",
+      "g-truc/glm",
+      "NVIDIA/cub",
+      "rmbrualla/pycolmap",
+      "liruilong940607/tensorf",
+      "liruilong940607/barf",
+      "liruilong940607/tineuvox",
+      "liruilong940607/kplanes",
+      "mavlink/c_library_v2",
+      "PX4/uavcan",
+      "PX4/jMAVSim",
+      "PX4/sitl_gazebo",
+      "PX4/Matrix",
+      "PX4/ecl",
+      "PX4/cmake_hexagon",
+      "PX4/GpsDrivers",
+      "PX4/micro-CDR",
+      "PX4/NuttX",
+      "PX4/NuttX-apps",
+      "ATLFlight/dspal",
+      "PX4/PX4-FlightGear-Bridge"
+    ],
+    "parent_ok_all": true,
+    "upstream_branches_verified": 38,
+    "upstream_tags_verified": 41,
+    "missing_refs": 0,
+    "divergent_refs": 0,
+    "repositories": [
+      {
+        "source": "Livox-SDK/livox_ros_driver",
+        "fork": "ankelkoss/livox_ros_driver",
+        "branches": 1,
+        "tags": 3
+      },
+      {
+        "source": "Livox-SDK/Livox-SDK",
+        "fork": "ankelkoss/Livox-SDK",
+        "branches": 3,
+        "tags": 10
+      },
+      {
+        "source": "Livox-SDK/livox_ros_driver2",
+        "fork": "ankelkoss/livox_ros_driver2",
+        "branches": 1,
+        "tags": 9
+      },
+      {
+        "source": "Livox-SDK/Livox-SDK2",
+        "fork": "ankelkoss/Livox-SDK2",
+        "branches": 1,
+        "tags": 7
+      },
+      {
+        "source": "Livox-SDK/livox_mapping",
+        "fork": "ankelkoss/livox_mapping",
+        "branches": 1,
+        "tags": 0
+      },
+      {
+        "source": "xuankuzcr/FAST-LIVO2-RTK",
+        "fork": "ankelkoss/FAST-LIVO2-RTK",
+        "branches": 1,
+        "tags": 0
+      },
+      {
+        "source": "xuankuzcr/FAST-Calib2",
+        "fork": "ankelkoss/FAST-Calib2",
+        "branches": 1,
+        "tags": 0
+      },
+      {
+        "source": "xuankuzcr/Handheld_ws",
+        "fork": "ankelkoss/Handheld_ws",
+        "branches": 1,
+        "tags": 0
+      },
+      {
+        "source": "xuankuzcr/our_sensor_suit",
+        "fork": "ankelkoss/our_sensor_suit",
+        "branches": 1,
+        "tags": 0
+      },
+      {
+        "source": "xuankuzcr/rpg_vikit",
+        "fork": "ankelkoss/rpg_vikit",
+        "branches": 2,
+        "tags": 0
+      },
+      {
+        "source": "uzh-rpg/rpg_vikit",
+        "fork": "ankelkoss/rpg_vikit_uzh-rpg",
+        "branches": 1,
+        "tags": 0
+      },
+      {
+        "source": "uzh-rpg/rpg_svo_pro_open",
+        "fork": "ankelkoss/rpg_svo_pro_open",
+        "branches": 1,
+        "tags": 0
+      },
+      {
+        "source": "NVlabs/tiny-cuda-nn",
+        "fork": "ankelkoss/tiny-cuda-nn",
+        "branches": 14,
+        "tags": 7
+      },
+      {
+        "source": "NVIDIAGameWorks/kaolin-wisp",
+        "fork": "ankelkoss/kaolin-wisp",
+        "branches": 3,
+        "tags": 3
+      },
+      {
+        "source": "Physical-Intelligence-Laboratory/UMI-3D-Policy",
+        "fork": "ankelkoss/UMI-3D-Policy",
+        "branches": 1,
+        "tags": 0
+      },
+      {
+        "source": "lzhnb/CuMCubes",
+        "fork": "ankelkoss/CuMCubes",
+        "branches": 1,
+        "tags": 0
+      },
+      {
+        "source": "HViktorTsoi/FAST_LIO_LOCALIZATION",
+        "fork": "ankelkoss/FAST_LIO_LOCALIZATION",
+        "branches": 1,
+        "tags": 0
+      },
+      {
+        "source": "ChaoqinRobotics/LINS---LiDAR-inertial-SLAM",
+        "fork": "ankelkoss/LINS---LiDAR-inertial-SLAM",
+        "branches": 1,
+        "tags": 0
+      },
+      {
+        "source": "beltransen/velo2cam_calibration",
+        "fork": "ankelkoss/velo2cam_calibration",
+        "branches": 1,
+        "tags": 2
+      },
+      {
+        "source": "jianhengLiu/rviz_map_plugin",
+        "fork": "ankelkoss/rviz_map_plugin",
+        "branches": 1,
+        "tags": 0
+      }
+    ],
+    "note": "uzh-rpg/rpg_vikit is stored as rpg_vikit_uzh-rpg because xuankuzcr/rpg_vikit (used by FAST-LIVO) already occupies the name rpg_vikit."
+  },
+  "upstream_issues_export": {
+    "exported_at": "2026-12-05T13:52:17.269728+00:00",
+    "files": 69,
+    "issues": 2703,
+    "pull_requests": 167,
+    "issue_comments": 8106,
+    "review_comments": 15,
+    "bytes": 3474660,
+    "index": "upstream-issues/index.json"
+  },
+  "docker_images_archived": [
+    {
+      "image": "kenny0407/marslab_fastlio2:latest",
+      "source": "README hku-mars/FAST_LIO",
+      "release": "https://github.com/ankelkoss/3d-scanning-external-materials-private/releases/tag/external-hku-mars-fast-lio",
+      "asset": "kenny0407_marslab_fastlio2_latest.oci.tar",
+      "bytes": 1548840960,
+      "sha256": "940593edec6dee4cf213d027eebe5662cf67d974e8528b069ff931f03d56970b",
+      "image_manifest_digest": "sha256:a95402bb9e9a8ec579399506966dd6641d668a1e6caf85f1b49738157df37a01"
+    }
+  ],
+  "docker_images_not_archived": [
+    {
+      "image": "alexwanwan/mesh_learner:latest",
+      "reason": "compressed size 13 557 728 242 bytes exceeds available local disk and release limits; Docker Hub API metadata saved in the private registry"
+    }
+  ],
+  "generated_at_additions": "2026-12-05T15:14:44.330632+00:00"
 }

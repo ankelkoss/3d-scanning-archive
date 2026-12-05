@@ -40,8 +40,8 @@
 - Проверено: 163 upstream-ветки и 109 тегов; пропусков и расхождений нет.
 - Проверено 11 целевых Releases.
 - Дополнительно сохранено 40 уникальных исходных файлов общим объёмом 77 102 475 026 байт; с checksum/metadata assets загружено 77 102 494 353 байта.
-- В отдельном приватном архиве сохранено ещё 45 исходных файлов общим объёмом 40 390 617 853 байта в 10 Releases; повторно проверены 57 data assets, ошибок размера или SHA‑256 нет.
-- Для 79 внешних ссылок в 33 проектах зафиксированы итоговые статусы: 18 `downloaded`, 4 `duplicate`, 17 `metadata-only`, 10 `authentication-required`, 7 `stored-in-drive`, 23 `unavailable`.
+- В отдельном приватном архиве сохранено ещё 49 файлов общим объёмом 42 367 938 333 байт в 12 Releases; повторно проверены 61 data assets, ошибок размера или SHA‑256 нет.
+- Для 108 внешних ссылок в 40 проектах зафиксированы итоговые статусы: 14 `authentication-required`, 20 `downloaded`, 4 `duplicate`, 22 `metadata-only`, 1 `partially-downloaded`, 7 `stored-in-drive`, 40 `unavailable`.
 - Итоговая проверка целостности: пройдена.
 
 ## Каталог
@@ -209,7 +209,7 @@
 
 - В `FAST_LIO` submodule `ikd-Tree` архивируется отдельным форком, включая ветку `fast_lio`.
 - Для `GS-SDF` и `M2Mapping` отдельно сохраняются авторские `ply_utils`, `llog`, `kaolin_wisp_cpp`, `tcnn_binding`, `gsplat_cpp`, `simple-knn` и `nerfacc_cpp`.
-- Вложенные авторские версии `kaolin`, `gsplat` и `nerfacc` также сохраняются отдельными форками; их общедоступные submodules (`CUB`, `GLM`, `pycolmap` и benchmark-зависимости) не дублируются.
+- Вложенные авторские версии `kaolin`, `gsplat` и `nerfacc` также сохраняются отдельными форками; их общедоступные submodules (`CUB`, `GLM`, `pycolmap`, benchmark-зависимости) и submodules PX4 сохранены дополнительными форками (см. «Дополнение 2026-12-05»).
 - В форке `ROG-Map` дополнительно сохраняется ветка `neural_mapping` из форка автора `jianhengLiu/ROG-Map`.
 - Для `PULSAR` отдельно сохраняется `lawrence-cn/PULSAR_PX4`.
 
@@ -237,6 +237,87 @@
 
 Внешние ROS Bag, point-cloud, calibration и demo-файлы без явной лицензии на публичное повторное распространение переносятся в приватный репозиторий [`3d-scanning-external-materials-private`](https://github.com/ankelkoss/3d-scanning-external-materials-private). Для полученных файлов публикуются размеры, SHA‑256 и манифесты; недоступные, удалённые или требующие авторизации ресурсы сохраняются как URL и диагностические метаданные с явным статусом.
 
+<!-- extra:start -->
+## Дополнение 2026-12-05
+
+Повторный аудит показал, что для 3D-проекта нужны ещё зависимости и работы авторов, которых не было среди первых 69 форков. Добавлено форков: 20 (все ветки и теги; связь parent/source, refs и SHA проверены: пропусков 0, расхождений 0). Они перечислены в `additional_repositories` файла [archive-index.json](archive-index.json).
+
+Форков в очереди из-за ограничения GitHub на создание форков: 23 — `jianhengLiu/rviz_fps_plugin`, `ntu-aris/viral_eval`, `pitzer/SiftGPU`, `g-truc/glm`, `NVIDIA/cub`, `rmbrualla/pycolmap`, `liruilong940607/tensorf`, `liruilong940607/barf`, `liruilong940607/tineuvox`, `liruilong940607/kplanes`, `mavlink/c_library_v2`, `PX4/uavcan`, `PX4/jMAVSim`, `PX4/sitl_gazebo`, `PX4/Matrix`, `PX4/ecl`, `PX4/cmake_hexagon`, `PX4/GpsDrivers`, `PX4/micro-CDR`, `PX4/NuttX`, `PX4/NuttX-apps`, `ATLFlight/dspal`, `PX4/PX4-FlightGear-Bridge`.
+
+### Драйверы Livox
+
+| Проект | Назначение | Оригинал | Форк | Лицензия | Ветки / теги |
+|---|---|---|---|---|---:|
+| livox_ros_driver | ROS-драйвер LiDAR Livox (v1): зависимость 19 проектов архива (FAST-LIO, FAST-LIVO, R3LIVE, loam_livox и др.). | [original](https://github.com/Livox-SDK/livox_ros_driver) | [archive](https://github.com/ankelkoss/livox_ros_driver) | NOASSERTION | 1 / 3 |
+| Livox-SDK | Livox SDK: C/C++ API для получения данных LiDAR Livox (MID/Horizon/Avia). | [original](https://github.com/Livox-SDK/Livox-SDK) | [archive](https://github.com/ankelkoss/Livox-SDK) | NOASSERTION | 3 / 10 |
+| livox_ros_driver2 | ROS/ROS2-драйвер Livox для Mid-360, HAP и новых серий; нужен FAST-LIO2/FAST-LIVO2 на новых сенсорах. | [original](https://github.com/Livox-SDK/livox_ros_driver2) | [archive](https://github.com/ankelkoss/livox_ros_driver2) | NOASSERTION | 1 / 9 |
+| Livox-SDK2 | Livox SDK2: низкоуровневый SDK для Mid-360, HAP и новых LiDAR. | [original](https://github.com/Livox-SDK/Livox-SDK2) | [archive](https://github.com/ankelkoss/Livox-SDK2) | NOASSERTION | 1 / 7 |
+| livox_mapping | Livox Mapping: LOAM-подобная система картографирования на Livox от производителя. | [original](https://github.com/Livox-SDK/livox_mapping) | [archive](https://github.com/ankelkoss/livox_mapping) | NOASSERTION | 1 / 0 |
+
+### Работы авторов FAST-LIVO2
+
+| Проект | Назначение | Оригинал | Форк | Лицензия | Ветки / теги |
+|---|---|---|---|---|---:|
+| FAST-LIVO2-RTK | FAST-LIVO2 с RTK: привязка LiDAR-inertial-visual одометрии к глобальной системе координат. | [original](https://github.com/xuankuzcr/FAST-LIVO2-RTK) | [archive](https://github.com/ankelkoss/FAST-LIVO2-RTK) | GPL-2.0 | 1 / 0 |
+| FAST-Calib2 | Вторая версия FAST-Calib: калибровка LiDAR–камера и инструментов сбора данных. | [original](https://github.com/xuankuzcr/FAST-Calib2) | [archive](https://github.com/ankelkoss/FAST-Calib2) | GPL-2.0 | 1 / 0 |
+| Handheld_ws | Рабочее пространство ROS ручного LIV-сканера (драйверы и конфигурации). | [original](https://github.com/xuankuzcr/Handheld_ws) | [archive](https://github.com/ankelkoss/Handheld_ws) | не указана | 1 / 0 |
+| our_sensor_suit | Конструкция и описание сенсорного комплекта авторов FAST-LIVO. | [original](https://github.com/xuankuzcr/our_sensor_suit) | [archive](https://github.com/ankelkoss/our_sensor_suit) | не указана | 1 / 0 |
+
+### Зависимости SLAM
+
+| Проект | Назначение | Оригинал | Форк | Лицензия | Ветки / теги |
+|---|---|---|---|---|---:|
+| rpg_vikit | Библиотека Vikit (камеры, математика, утилиты), форк авторов FAST-LIVO/FAST-LIVO2, используемый ими как зависимость. | [original](https://github.com/xuankuzcr/rpg_vikit) | [archive](https://github.com/ankelkoss/rpg_vikit) | не указана | 2 / 0 |
+| rpg_vikit_uzh-rpg | Оригинальный uzh-rpg/rpg_vikit (Vikit: камеры, математика, утилиты); сохранён под именем rpg_vikit_uzh-rpg, чтобы не совпадать с форком авторов FAST-LIVO. | [original](https://github.com/uzh-rpg/rpg_vikit) | [archive](https://github.com/ankelkoss/rpg_vikit_uzh-rpg) | не указана | 1 / 0 |
+| rpg_svo_pro_open | SVO Pro: полуплотная визуальная одометрия (open-source версия); основа визуальной части FAST-LIVO. | [original](https://github.com/uzh-rpg/rpg_svo_pro_open) | [archive](https://github.com/ankelkoss/rpg_svo_pro_open) | GPL-3.0 | 1 / 0 |
+| LINS---LiDAR-inertial-SLAM | LINS: LiDAR-inertial SLAM на iterated ESKF; используется как пример в IKFoM. | [original](https://github.com/ChaoqinRobotics/LINS---LiDAR-inertial-SLAM) | [archive](https://github.com/ankelkoss/LINS---LiDAR-inertial-SLAM) | не указана | 1 / 0 |
+
+### Зависимости 3D-реконструкции
+
+| Проект | Назначение | Оригинал | Форк | Лицензия | Ветки / теги |
+|---|---|---|---|---|---:|
+| tiny-cuda-nn | Быстрые нейросети и hash-encoding на CUDA; submodule tcnn_binding в GS-SDF и M2Mapping. | [original](https://github.com/NVlabs/tiny-cuda-nn) | [archive](https://github.com/ankelkoss/tiny-cuda-nn) | NOASSERTION | 14 / 7 |
+| kaolin-wisp | NVIDIA Kaolin-Wisp: библиотека нейронных полей; основа kaolin_wisp_cpp в M2Mapping. | [original](https://github.com/NVIDIAGameWorks/kaolin-wisp) | [archive](https://github.com/ankelkoss/kaolin-wisp) | NOASSERTION | 3 / 3 |
+| CuMCubes | CUDA-реализация Marching Cubes для извлечения сеток из SDF/нейронных полей. | [original](https://github.com/lzhnb/CuMCubes) | [archive](https://github.com/ankelkoss/CuMCubes) | BSD-3-Clause | 1 / 0 |
+
+### Прикладные системы
+
+| Проект | Назначение | Оригинал | Форк | Лицензия | Ветки / теги |
+|---|---|---|---|---|---:|
+| UMI-3D-Policy | Код обучения и запуска политик UMI-3D (манипуляция по данным портативного 3D-сенсора). | [original](https://github.com/Physical-Intelligence-Laboratory/UMI-3D-Policy) | [archive](https://github.com/ankelkoss/UMI-3D-Policy) | Apache-2.0 | 1 / 0 |
+
+### Картографирование
+
+| Проект | Назначение | Оригинал | Форк | Лицензия | Ветки / теги |
+|---|---|---|---|---|---:|
+| FAST_LIO_LOCALIZATION | Локализация на готовой карте поверх FAST-LIO (скан-матчинг по заранее построенной PCD-карте). | [original](https://github.com/HViktorTsoi/FAST_LIO_LOCALIZATION) | [archive](https://github.com/ankelkoss/FAST_LIO_LOCALIZATION) | GPL-2.0 | 1 / 0 |
+
+### Калибровка
+
+| Проект | Назначение | Оригинал | Форк | Лицензия | Ветки / теги |
+|---|---|---|---|---|---:|
+| velo2cam_calibration | velo2cam_calibration: автоматическая калибровка LiDAR–камера и LiDAR–LiDAR по мишени. | [original](https://github.com/beltransen/velo2cam_calibration) | [archive](https://github.com/ankelkoss/velo2cam_calibration) | GPL-2.0 | 1 / 2 |
+
+### Инструменты
+
+| Проект | Назначение | Оригинал | Форк | Лицензия | Ветки / теги |
+|---|---|---|---|---|---:|
+| rviz_map_plugin | RViz-плагин отображения карт и сеток; зависимость авторских мэпперов M2Mapping. | [original](https://github.com/jianhengLiu/rviz_map_plugin) | [archive](https://github.com/ankelkoss/rviz_map_plugin) | не указана | 1 / 0 |
+
+### Issues и Pull Requests
+
+Снимок Issues, PR и комментариев всех 69 источников: 2703 issues, 167 PR, 8106 комментариев, 15 комментариев к коду. Файлы и счётчики — в [upstream-issues](upstream-issues/README.md).
+
+### Docker-образы
+
+- `kenny0407/marslab_fastlio2:latest` (образ из README FAST_LIO) — сохранён в приватном архиве как OCI-образ (linux/amd64), 1 548 840 960 байт; SHA‑256 и digest манифеста образа в [integrity-report.json](integrity-report.json).
+- `alexwanwan/mesh_learner:latest` (образ из README Mesh-Learner) — 13,6 ГБ в сжатом виде, не копировался; метаданные Docker Hub сохранены в приватном реестре.
+
+### Новые внешние ссылки
+
+Найдено 29 ссылок на датасеты и образы во вложенной документации, которых не было в реестре; решения по ним — в разделе «Дополнительно найденные ссылки» файла [external-materials.md](external-materials.md). Из них получены и сохранены в приватном архиве `lidar_imu_dataset.zip` (IKFoM), `calibration.yaml` и `Bright_Screen_Wall.bag` (Global-LVBA / FAST-LIVO2-Dataset). Остальные 19 файлов папки FAST-LIVO2-Dataset Google Drive не отдаёт (Quota exceeded): для них нужна ручная копия «Создать копию» в Drive.
+<!-- extra:end -->
+
 ## Проверка целостности
 
 Для каждого форка проверяются:
@@ -250,7 +331,7 @@
 
 ## Ограничения
 
-- Fork GitHub не переносит Issues, Pull Requests и Releases автоматически; значимые ссылки и отдельно разрешённые assets фиксируются здесь.
+- Fork GitHub не переносит Issues, Pull Requests и Releases автоматически: Issues и PR всех 69 источников сохранены снимком в [upstream-issues](upstream-issues/README.md); значимые ссылки и отдельно разрешённые assets фиксируются здесь.
 - Пустые GitHub Wiki не копируются.
 - Материалы без лицензии не переопубликовываются.
 - Архив не гарантирует работоспособность проектов на современном окружении: проекты намеренно не устанавливались и не компилировались.
