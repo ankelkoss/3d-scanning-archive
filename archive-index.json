@@ -4007,6 +4007,7 @@
           }
         }
       ],
+      "source_current_name": null,
       "releases": []
     },
     {
@@ -4103,6 +4104,7 @@
           }
         }
       ],
+      "source_current_name": null,
       "releases": []
     },
     {
@@ -4181,6 +4183,7 @@
           }
         }
       ],
+      "source_current_name": null,
       "releases": []
     },
     {
@@ -4247,6 +4250,7 @@
           }
         }
       ],
+      "source_current_name": null,
       "releases": []
     },
     {
@@ -4270,6 +4274,7 @@
         }
       ],
       "upstream_tags": [],
+      "source_current_name": null,
       "releases": []
     },
     {
@@ -4293,6 +4298,7 @@
         }
       ],
       "upstream_tags": [],
+      "source_current_name": null,
       "releases": []
     },
     {
@@ -4316,6 +4322,7 @@
         }
       ],
       "upstream_tags": [],
+      "source_current_name": null,
       "releases": []
     },
     {
@@ -4339,6 +4346,7 @@
         }
       ],
       "upstream_tags": [],
+      "source_current_name": null,
       "releases": []
     },
     {
@@ -4362,6 +4370,7 @@
         }
       ],
       "upstream_tags": [],
+      "source_current_name": null,
       "releases": []
     },
     {
@@ -4391,6 +4400,7 @@
         }
       ],
       "upstream_tags": [],
+      "source_current_name": null,
       "releases": []
     },
     {
@@ -4414,6 +4424,7 @@
         }
       ],
       "upstream_tags": [],
+      "source_current_name": null,
       "releases": []
     },
     {
@@ -4437,6 +4448,7 @@
         }
       ],
       "upstream_tags": [],
+      "source_current_name": null,
       "releases": []
     },
     {
@@ -4581,6 +4593,7 @@
           }
         }
       ],
+      "source_current_name": null,
       "releases": []
     },
     {
@@ -4635,6 +4648,7 @@
           }
         }
       ],
+      "source_current_name": null,
       "releases": []
     },
     {
@@ -4658,6 +4672,7 @@
         }
       ],
       "upstream_tags": [],
+      "source_current_name": null,
       "releases": []
     },
     {
@@ -4681,6 +4696,7 @@
         }
       ],
       "upstream_tags": [],
+      "source_current_name": null,
       "releases": []
     },
     {
@@ -4704,6 +4720,7 @@
         }
       ],
       "upstream_tags": [],
+      "source_current_name": null,
       "releases": []
     },
     {
@@ -4727,6 +4744,7 @@
         }
       ],
       "upstream_tags": [],
+      "source_current_name": null,
       "releases": []
     },
     {
@@ -4763,6 +4781,7 @@
           }
         }
       ],
+      "source_current_name": null,
       "releases": []
     },
     {
@@ -4786,9 +4805,5364 @@
         }
       ],
       "upstream_tags": [],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "rviz_fps_plugin",
+      "source": "jianhengLiu/rviz_fps_plugin",
+      "source_url": "https://github.com/jianhengLiu/rviz_fps_plugin",
+      "fork": "ankelkoss/rviz_fps_plugin",
+      "fork_url": "https://github.com/ankelkoss/rviz_fps_plugin",
+      "category": "Инструменты",
+      "description_ru": "RViz-плагин камеры от первого лица для осмотра 3D-карт.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "kinetic",
+      "default_commit": "830bcf61c9d73190efc3eb29fa3bb57f546e00a8",
+      "upstream_branches": [
+        {
+          "name": "hydro",
+          "target": {
+            "oid": "163086cce8b6692fecba42f7d4833437512bf2aa"
+          }
+        },
+        {
+          "name": "hydro-rosbuild",
+          "target": {
+            "oid": "fd681e7388f8d1bf20a22ae872aa2fbcae8374cc"
+          }
+        },
+        {
+          "name": "indigo",
+          "target": {
+            "oid": "f619575dcebf8de5fd65d2bc12fc75a80fdad880"
+          }
+        },
+        {
+          "name": "kinetic",
+          "target": {
+            "oid": "830bcf61c9d73190efc3eb29fa3bb57f546e00a8"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "viral_eval",
+      "source": "ntu-aris/viral_eval",
+      "source_url": "https://github.com/ntu-aris/viral_eval",
+      "fork": "ankelkoss/viral_eval",
+      "fork_url": "https://github.com/ankelkoss/viral_eval",
+      "category": "Инструменты",
+      "description_ru": "Скрипты оценки траекторий датасета VIRAL (NTU); используется в проектах LiDAR-визуальной одометрии.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "194dd4595b1fb5e8ae2a5a0c01255f816ab4082f",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "194dd4595b1fb5e8ae2a5a0c01255f816ab4082f"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "SiftGPU",
+      "source": "pitzer/SiftGPU",
+      "source_url": "https://github.com/pitzer/SiftGPU",
+      "fork": "ankelkoss/SiftGPU",
+      "fork_url": "https://github.com/ankelkoss/SiftGPU",
+      "category": "Submodules",
+      "description_ru": "SiftGPU: SIFT на GPU; submodule Global-LVBA (upstream в архиве у автора).",
+      "license": "NOASSERTION",
+      "archived_upstream": true,
+      "default_branch": "master",
+      "default_commit": "90e9f4c1fcc8ebcc592b3c5b43d60bd4b4ba3560",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "90e9f4c1fcc8ebcc592b3c5b43d60bd4b4ba3560"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "glm",
+      "source": "g-truc/glm",
+      "source_url": "https://github.com/g-truc/glm",
+      "fork": "ankelkoss/glm",
+      "fork_url": "https://github.com/ankelkoss/glm",
+      "category": "Submodules",
+      "description_ru": "GLM: математическая библиотека для графики; submodule gsplat.",
+      "license": "NOASSERTION",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "6f14f4792a0cde5d0cf2c910506724d61cb95834",
+      "upstream_branches": [
+        {
+          "name": "0.8.4",
+          "target": {
+            "oid": "fe667e4a544eda7671d4cccad4c3f86d2c44b593"
+          }
+        },
+        {
+          "name": "0.9.0",
+          "target": {
+            "oid": "72067fd97807919d3d267f85f657a1dccd36e924"
+          }
+        },
+        {
+          "name": "0.9.1",
+          "target": {
+            "oid": "9a11b8155e1bf65b694c0a4b0fd13e8e333f3a76"
+          }
+        },
+        {
+          "name": "0.9.2",
+          "target": {
+            "oid": "e71dd49d6135cb4a7f0845ff1bab0473dce1e21f"
+          }
+        },
+        {
+          "name": "0.9.3",
+          "target": {
+            "oid": "72a01d3432204128442b2198d3f595bb84f011bb"
+          }
+        },
+        {
+          "name": "0.9.4",
+          "target": {
+            "oid": "e95993407c22b86225489d4b70bfd8ed089dabb3"
+          }
+        },
+        {
+          "name": "0.9.5",
+          "target": {
+            "oid": "5ad706ec7519eb4ca5b2fccdf40682b775a27205"
+          }
+        },
+        {
+          "name": "0.9.6",
+          "target": {
+            "oid": "ba68939dece885cfc0b70125fc88a86d322b3ab5"
+          }
+        },
+        {
+          "name": "0.9.7",
+          "target": {
+            "oid": "dff3af56a884e31d21eae7ab3eb72a8d192adc54"
+          }
+        },
+        {
+          "name": "0.9.8",
+          "target": {
+            "oid": "89e52e327d7a3ae61eb402850ba36ac4dd111987"
+          }
+        },
+        {
+          "name": "0.9.9",
+          "target": {
+            "oid": "bf71a834948186f4097caa076cd2663c69a10e1e"
+          }
+        },
+        {
+          "name": "1.0",
+          "target": {
+            "oid": "f451d0ad6226ba4381c13d8ec497b98548671fc5"
+          }
+        },
+        {
+          "name": "alignas",
+          "target": {
+            "oid": "4313b3f34910d0d4ec08dffdd5a1f0c90b0eaeff"
+          }
+        },
+        {
+          "name": "master",
+          "target": {
+            "oid": "6f14f4792a0cde5d0cf2c910506724d61cb95834"
+          }
+        },
+        {
+          "name": "remove-cxx98-workaround",
+          "target": {
+            "oid": "ff64b7da64274397d91f683c389b80408f088af3"
+          }
+        },
+        {
+          "name": "remove-cxx98-workarounds",
+          "target": {
+            "oid": "8409c195cda73a27bde4cf6c122a5f59cd9f23f9"
+          }
+        },
+        {
+          "name": "use-cxx17",
+          "target": {
+            "oid": "a88bd16b7fc9a4aea000a4d2b86dd6d29aa8ec37"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "0.9.0.0",
+          "target": {
+            "oid": "e6b8aaa7cded809a4b017387e60215ed10dfd12a"
+          }
+        },
+        {
+          "name": "0.9.0.1",
+          "target": {
+            "oid": "b5052986d25adc4a0ee6dc3036f8fb65624e6d35"
+          }
+        },
+        {
+          "name": "0.9.0.2",
+          "target": {
+            "oid": "1a891b9efbd6c78118210bc2f708dbbafe3450bb"
+          }
+        },
+        {
+          "name": "0.9.0.3",
+          "target": {
+            "oid": "a9c7b3075f20e146345db3bfef690e1d50ac40ab"
+          }
+        },
+        {
+          "name": "0.9.0.4",
+          "target": {
+            "oid": "a1bfc1071b6606984f6a893f648dd74ff52aa6f4"
+          }
+        },
+        {
+          "name": "0.9.0.5",
+          "target": {
+            "oid": "81456e8b6281218fb3069d5fa43b05f0e4e9e2c4"
+          }
+        },
+        {
+          "name": "0.9.0.6",
+          "target": {
+            "oid": "9b0012298454dbca0120e3a1b69f65d639106cc8"
+          }
+        },
+        {
+          "name": "0.9.0.7",
+          "target": {
+            "oid": "dd1ec7ec911cf1129e1f0c088b69e04a126780b2"
+          }
+        },
+        {
+          "name": "0.9.1.0",
+          "target": {
+            "oid": "debd1af2255a9e7946f6e7ebcbd3959b19120442"
+          }
+        },
+        {
+          "name": "0.9.1.1",
+          "target": {
+            "oid": "b7babdb5bc79190b851aa1bedc8e0b8d95178bfc"
+          }
+        },
+        {
+          "name": "0.9.1.2",
+          "target": {
+            "oid": "0fe8a365ba541a1798fb329ad1f66c385fe6058f"
+          }
+        },
+        {
+          "name": "0.9.1.3",
+          "target": {
+            "oid": "67e504e40bc186836bdadad8d97270647327f205"
+          }
+        },
+        {
+          "name": "0.9.2.0",
+          "target": {
+            "oid": "f3f1f8a8f33e9dbab81978a20f2f88a6f425f5c9"
+          }
+        },
+        {
+          "name": "0.9.2.1",
+          "target": {
+            "oid": "24ab822b5c6d01f5dc5101263dd11f1a82dbf534"
+          }
+        },
+        {
+          "name": "0.9.2.2",
+          "target": {
+            "oid": "b1b8b18256cf38a710b736acbbbdb22fa0a49dce"
+          }
+        },
+        {
+          "name": "0.9.2.3",
+          "target": {
+            "oid": "7559439c9383a6e687d319fdc052340da3343f66"
+          }
+        },
+        {
+          "name": "0.9.2.4",
+          "target": {
+            "oid": "fb2d15b5df9f3d95bc43980887a0304426f1757e"
+          }
+        },
+        {
+          "name": "0.9.2.5",
+          "target": {
+            "oid": "5498879b8a173f01f6033838b8e6d72dd90eb8dc"
+          }
+        },
+        {
+          "name": "0.9.2.6",
+          "target": {
+            "oid": "f1975617c09e2ecf38e92d07a1c055d5301243e4"
+          }
+        },
+        {
+          "name": "0.9.2.7",
+          "target": {
+            "oid": "cd1569c543d6244752d527d4ba2d9d29a69eadde"
+          }
+        },
+        {
+          "name": "0.9.3.0",
+          "target": {
+            "oid": "3f83158d83a96263e705cc28c3689409b9eeddbf"
+          }
+        },
+        {
+          "name": "0.9.3.1",
+          "target": {
+            "oid": "92de55115b9e20bc1abe83a36d67b99cebc1839a"
+          }
+        },
+        {
+          "name": "0.9.3.2",
+          "target": {
+            "oid": "82f86a8057c169ae0d6c939dfa148970e97d6693"
+          }
+        },
+        {
+          "name": "0.9.3.3",
+          "target": {
+            "oid": "c4d886a3d65faef5851c96c952a874ce1daf19e4"
+          }
+        },
+        {
+          "name": "0.9.3.4",
+          "target": {
+            "oid": "485700a54648d43ea977c15af73bcf3e56e271be"
+          }
+        },
+        {
+          "name": "0.9.4.0",
+          "target": {
+            "oid": "753d5db251e09bdd4bc5025ea7ec4e6e69022cb0"
+          }
+        },
+        {
+          "name": "0.9.4.1",
+          "target": {
+            "oid": "b31d1b560cabd4d34798c834eb8dfc04a0544b34"
+          }
+        },
+        {
+          "name": "0.9.4.2",
+          "target": {
+            "oid": "0df4b94c4b8b2ae788479588726432a6c4d6abd2"
+          }
+        },
+        {
+          "name": "0.9.4.3",
+          "target": {
+            "oid": "c097769bada4d3c0efc288c6fe6fe49488bc05fa"
+          }
+        },
+        {
+          "name": "0.9.4.4",
+          "target": {
+            "oid": "bbf9989334690e7fe69cdfa970a002ac7ff62dc0"
+          }
+        },
+        {
+          "name": "0.9.4.5",
+          "target": {
+            "oid": "37ae8da67c8f6810fc40d85a11dc452b3ef2218f"
+          }
+        },
+        {
+          "name": "0.9.4.6",
+          "target": {
+            "oid": "15b19a10be774975aee34c1cb277178999261e5f"
+          }
+        },
+        {
+          "name": "0.9.5.0",
+          "target": {
+            "oid": "fee3eddd373a90fc0096e0ff1abe116aaf01e2df"
+          }
+        },
+        {
+          "name": "0.9.5.1",
+          "target": {
+            "oid": "cfbd6e43b23f9e5840bf91dd21f6bbcb18e48645"
+          }
+        },
+        {
+          "name": "0.9.5.2",
+          "target": {
+            "oid": "2b17a9085932861a76e962314184332309c045e0"
+          }
+        },
+        {
+          "name": "0.9.5.3",
+          "target": {
+            "oid": "682979ddd8b4b0839c36bb0796a71c095b71cbd6"
+          }
+        },
+        {
+          "name": "0.9.5.4",
+          "target": {
+            "oid": "4fa38c7a03df4064f9c4fff75f9d5a93f0049ae5"
+          }
+        },
+        {
+          "name": "0.9.6.0",
+          "target": {
+            "oid": "7af5ec895934e204994aee05328b7765766414c2"
+          }
+        },
+        {
+          "name": "0.9.6.1",
+          "target": {
+            "oid": "4340f3fa6f3122046ed639041d80906d9340a9ef"
+          }
+        },
+        {
+          "name": "0.9.6.2",
+          "target": {
+            "oid": "78443328165be1420e625963423ec9afa26f1527"
+          }
+        },
+        {
+          "name": "0.9.6.3",
+          "target": {
+            "oid": "09241ec000060fd3d085a11d608eb7909e004c75"
+          }
+        },
+        {
+          "name": "0.9.7.0",
+          "target": {
+            "oid": "134166940d8afcab05ddd4dc21c32536a15163ab"
+          }
+        },
+        {
+          "name": "0.9.7.1",
+          "target": {
+            "oid": "8f39bb8730d45570384f3156eb0126b835024d69"
+          }
+        },
+        {
+          "name": "0.9.7.2",
+          "target": {
+            "oid": "eb4a19805a68d77ede6bed6fb51987838b9cf6b2"
+          }
+        },
+        {
+          "name": "0.9.7.3",
+          "target": {
+            "oid": "5809830f641c570f88e6ada2dcb3f94be840d6b8"
+          }
+        },
+        {
+          "name": "0.9.7.4",
+          "target": {
+            "oid": "407d671954030b5875f3ad0328f2810ab7839f37"
+          }
+        },
+        {
+          "name": "0.9.7.5",
+          "target": {
+            "oid": "767aa16e5bf25a92d6cb1da2a3062d4ccde91774"
+          }
+        },
+        {
+          "name": "0.9.7.6",
+          "target": {
+            "oid": "dff3af56a884e31d21eae7ab3eb72a8d192adc54"
+          }
+        },
+        {
+          "name": "0.9.8.0",
+          "target": {
+            "oid": "454d480ceb4ac10ca76ac24b49836b7d5a35f786"
+          }
+        },
+        {
+          "name": "0.9.8.1",
+          "target": {
+            "oid": "48f896bad9ec5e822d581b0793e514e240824008"
+          }
+        },
+        {
+          "name": "0.9.8.2",
+          "target": {
+            "oid": "c4f52dc98f3e5c87e4a3077fad2b7fe611135aae"
+          }
+        },
+        {
+          "name": "0.9.8.3",
+          "target": {
+            "oid": "6a1e2ec5d5e79e6d869c947cbdbcbb297bdf9d32"
+          }
+        },
+        {
+          "name": "0.9.8.4",
+          "target": {
+            "oid": "5dcc56489e1b66dfd5bca751fa9b8dc68059e008"
+          }
+        },
+        {
+          "name": "0.9.8.5",
+          "target": {
+            "oid": "6fa203eeb7fbcbb6f620501fad40359c8a456049"
+          }
+        },
+        {
+          "name": "0.9.9-a1",
+          "target": {
+            "oid": "8a8a6c2b76180a3c65d11467c79270bfcc75bb25"
+          }
+        },
+        {
+          "name": "0.9.9-a2",
+          "target": {
+            "oid": "fcbedf5058ef8613dd02aac62ef00d55dcfeadd7"
+          }
+        },
+        {
+          "name": "0.9.9.0",
+          "target": {
+            "oid": "fe7c7b5ac15ba8d5c9c45984831dc2e830726b33"
+          }
+        },
+        {
+          "name": "0.9.9.1",
+          "target": {
+            "oid": "416fa93e42f8fe1d85a93888a113fecd79e01453"
+          }
+        },
+        {
+          "name": "0.9.9.2",
+          "target": {
+            "oid": "21a30e11164c6ffc1ec12811cf7ce82c9f3b2d1f"
+          }
+        },
+        {
+          "name": "0.9.9.3",
+          "target": {
+            "oid": "9749727c2db4742369219e1d452f43e918734b4e"
+          }
+        },
+        {
+          "name": "0.9.9.4",
+          "target": {
+            "oid": "658d8960d081e0c9c312d49758c7ef919371b428"
+          }
+        },
+        {
+          "name": "0.9.9.5",
+          "target": {
+            "oid": "d162eee1e6f7c317a09229fe6ceab8ec6ab9a4b4"
+          }
+        },
+        {
+          "name": "0.9.9.6",
+          "target": {
+            "oid": "4db8f89aace8f04c839b606e15b39fb8383ec732"
+          }
+        },
+        {
+          "name": "0.9.9.7",
+          "target": {
+            "oid": "13724cfae64a8b5313d1cabc9a963d2c9dbeda12"
+          }
+        },
+        {
+          "name": "0.9.9.8",
+          "target": {
+            "oid": "bf71a834948186f4097caa076cd2663c69a10e1e"
+          }
+        },
+        {
+          "name": "1.0.0",
+          "target": {
+            "oid": "33b0eb9fa336ffd8551024b1d2690e418014553b"
+          }
+        },
+        {
+          "name": "1.0.1",
+          "target": {
+            "oid": "0af55ccecd98d4e5a8d1fad7de25ba429d60e863"
+          }
+        },
+        {
+          "name": "1.0.2",
+          "target": {
+            "oid": "a532f5b1cf27d6a3c099437e6959cf7e398a0a67"
+          }
+        },
+        {
+          "name": "1.0.3",
+          "target": {
+            "oid": "8d1fd52e5ab5590e2c81768ace50c72bae28f2ed"
+          }
+        }
+      ],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "cub",
+      "source": "NVIDIA/cub",
+      "source_url": "https://github.com/NVIDIA/cub",
+      "fork": "ankelkoss/cub",
+      "fork_url": "https://github.com/ankelkoss/cub",
+      "category": "Submodules",
+      "description_ru": "NVIDIA CUB: примитивы CUDA; submodule kaolin (upstream в архиве у NVIDIA).",
+      "license": "BSD-3-Clause",
+      "archived_upstream": true,
+      "default_branch": "main",
+      "default_commit": "0fc3c3701632a4be906765b73be20a9ad0da603d",
+      "upstream_branches": [
+        {
+          "name": "1.12.X",
+          "target": {
+            "oid": "c1aa59a1a792ec6821f154dd47973f43f1be01be"
+          }
+        },
+        {
+          "name": "1.13.X",
+          "target": {
+            "oid": "45e946dc16d2a53013c09cded58f2f9f18959594"
+          }
+        },
+        {
+          "name": "1.15.X",
+          "target": {
+            "oid": "0ce36615a8df48d836006d20cedb8a5baaadb443"
+          }
+        },
+        {
+          "name": "1.16.X",
+          "target": {
+            "oid": "ed040d585c3237d706973d7ad290bfee40958270"
+          }
+        },
+        {
+          "name": "1.17.X",
+          "target": {
+            "oid": "c493b3bf143ccd66c917a1982ea64bb2a8a82932"
+          }
+        },
+        {
+          "name": "2.0.X",
+          "target": {
+            "oid": "b1a3300162e32df16ba4471207d1a7667906b37a"
+          }
+        },
+        {
+          "name": "2.1.x",
+          "target": {
+            "oid": "23113d33d04e6a3c12816f9718d7f1cb6d0a2613"
+          }
+        },
+        {
+          "name": "cub-test-nvcxx-compat",
+          "target": {
+            "oid": "ec400949966e253155e0d0c76d6bb4e72482b966"
+          }
+        },
+        {
+          "name": "feature/new-docs",
+          "target": {
+            "oid": "669c80c06d954b8e815db2f925ece1fe20e801eb"
+          }
+        },
+        {
+          "name": "feature/sm70-and-sm80-retune",
+          "target": {
+            "oid": "a3d89dcc0b113f26e666416e663afc27547101b0"
+          }
+        },
+        {
+          "name": "feature/thread-load-async",
+          "target": {
+            "oid": "c9745f201ca92d33973a1c854ed42e31f61aa8d1"
+          }
+        },
+        {
+          "name": "main",
+          "target": {
+            "oid": "0fc3c3701632a4be906765b73be20a9ad0da603d"
+          }
+        },
+        {
+          "name": "master",
+          "target": {
+            "oid": "0fc3c3701632a4be906765b73be20a9ad0da603d"
+          }
+        },
+        {
+          "name": "monorepo",
+          "target": {
+            "oid": "5d36150d6eba16e715ba593dba01019f5d720574"
+          }
+        },
+        {
+          "name": "monorepo_submodules",
+          "target": {
+            "oid": "b729edbf8e6d43709e3ff21f9f78d6178b54fc60"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "0.9.0",
+          "target": {
+            "oid": "1d9307e5f72cba705091ed1e7a7d51fa1a4dc48d"
+          }
+        },
+        {
+          "name": "0.9.1",
+          "target": {
+            "oid": "6e2a232e562b7d432d26c335c8f7dbaa51734f76"
+          }
+        },
+        {
+          "name": "0.9.2",
+          "target": {
+            "oid": "ee2a048777edd1a116530673a54d0822bfc4118f"
+          }
+        },
+        {
+          "name": "0.9.3",
+          "target": {
+            "oid": "e0bc53681975855df5e18d25c2e74ce3267e9c6e"
+          }
+        },
+        {
+          "name": "0.9.4",
+          "target": {
+            "oid": "6e1684d4336be03851e2c3ec48f343bc5500c15f"
+          }
+        },
+        {
+          "name": "1.0.1",
+          "target": {
+            "oid": "215f377f91b04813c0928d8a3fe770d63d64b9e8"
+          }
+        },
+        {
+          "name": "1.0.2",
+          "target": {
+            "oid": "6293711ed17455566d0cb2671a5698767417b743"
+          }
+        },
+        {
+          "name": "1.1.1",
+          "target": {
+            "oid": "6bd2d91703cd17d99b7ac69a425781401fb5f550"
+          }
+        },
+        {
+          "name": "1.10.0",
+          "target": {
+            "oid": "a3ee304a1f8e22f278df10600df2e4b333012592"
+          }
+        },
+        {
+          "name": "1.11.0",
+          "target": {
+            "oid": "618a46c27764f0e0b86fb3643a572ed039180ad8"
+          }
+        },
+        {
+          "name": "1.12.0",
+          "target": {
+            "oid": "7cdf6dfc7ed60e4f44d025b84ea8260755f298e6"
+          }
+        },
+        {
+          "name": "1.12.0-rc0",
+          "target": {
+            "oid": "fef1b9c3b3d095ce9c1b51bec70d3f6d7cac11db"
+          }
+        },
+        {
+          "name": "1.12.0-rc1",
+          "target": {
+            "oid": "7cdf6dfc7ed60e4f44d025b84ea8260755f298e6"
+          }
+        },
+        {
+          "name": "1.12.1",
+          "target": {
+            "oid": "c1aa59a1a792ec6821f154dd47973f43f1be01be"
+          }
+        },
+        {
+          "name": "1.13.0",
+          "target": {
+            "oid": "ae1721befef81fecbaec81b64ee1128e1a827614"
+          }
+        },
+        {
+          "name": "1.13.0-rc0",
+          "target": {
+            "oid": "ae1721befef81fecbaec81b64ee1128e1a827614"
+          }
+        },
+        {
+          "name": "1.13.1",
+          "target": {
+            "oid": "45e946dc16d2a53013c09cded58f2f9f18959594"
+          }
+        },
+        {
+          "name": "1.14.0",
+          "target": {
+            "oid": "792ac3df5c67f27f84b9acf7650272fc5688fa64"
+          }
+        },
+        {
+          "name": "1.15.0",
+          "target": {
+            "oid": "0905d7effcb3395d4157895e1d77bbcb252e55c8"
+          }
+        },
+        {
+          "name": "1.15.0-rc0",
+          "target": {
+            "oid": "ef752cb28d10beabaf5f71dba5bb6167d0cc7bbb"
+          }
+        },
+        {
+          "name": "1.15.0-rc1",
+          "target": {
+            "oid": "0905d7effcb3395d4157895e1d77bbcb252e55c8"
+          }
+        },
+        {
+          "name": "1.15.0-rc2",
+          "target": {
+            "oid": "0905d7effcb3395d4157895e1d77bbcb252e55c8"
+          }
+        },
+        {
+          "name": "1.16.0",
+          "target": {
+            "oid": "ed040d585c3237d706973d7ad290bfee40958270"
+          }
+        },
+        {
+          "name": "1.16.0-rc0",
+          "target": {
+            "oid": "acff1a1bee771acba841ae226f93450a7411d860"
+          }
+        },
+        {
+          "name": "1.16.0-rc1",
+          "target": {
+            "oid": "ed040d585c3237d706973d7ad290bfee40958270"
+          }
+        },
+        {
+          "name": "1.17.0",
+          "target": {
+            "oid": "cdaa9558a85e45d849016e5fe7b6e4ee79113f95"
+          }
+        },
+        {
+          "name": "1.17.0-rc0",
+          "target": {
+            "oid": "835266f525d2d7d7d7bcf673b9b444c097c87875"
+          }
+        },
+        {
+          "name": "1.17.0-rc1",
+          "target": {
+            "oid": "28de483b4e76957e9a860b9792c6ad8809ac1ecd"
+          }
+        },
+        {
+          "name": "1.17.0-rc2",
+          "target": {
+            "oid": "0b4b976f8bca1b892a232cc097bbe60565c638ef"
+          }
+        },
+        {
+          "name": "1.17.1",
+          "target": {
+            "oid": "5da01435a7e39b48331f432f14c90c81360e394e"
+          }
+        },
+        {
+          "name": "1.17.2",
+          "target": {
+            "oid": "c493b3bf143ccd66c917a1982ea64bb2a8a82932"
+          }
+        },
+        {
+          "name": "1.2.0",
+          "target": {
+            "oid": "c60ec5bd0f9a961c9ccb3987178e6870137788d4"
+          }
+        },
+        {
+          "name": "1.2.2",
+          "target": {
+            "oid": "e10154d4b32a4b8f505bc8e474741ea36370f47e"
+          }
+        },
+        {
+          "name": "1.2.3",
+          "target": {
+            "oid": "403271b83e8ebc2f133c3937793b9f887f3284e8"
+          }
+        },
+        {
+          "name": "1.3.0",
+          "target": {
+            "oid": "c19fef9a60e4db64d265a20a3480b3ba2a06e64e"
+          }
+        },
+        {
+          "name": "1.3.1",
+          "target": {
+            "oid": "1283fc3ce301c64b24af0f5cf5060aa436f24a7d"
+          }
+        },
+        {
+          "name": "1.3.2",
+          "target": {
+            "oid": "58e5c66cc5d93d4d3be9aeb7cf5dde02950ae926"
+          }
+        },
+        {
+          "name": "1.4.0",
+          "target": {
+            "oid": "cf248e3259172f201e35d0ac704c083f7b3e780c"
+          }
+        },
+        {
+          "name": "1.4.1",
+          "target": {
+            "oid": "08f82e0584b874f164f35d730fd7a28782ca1349"
+          }
+        },
+        {
+          "name": "1.5.0",
+          "target": {
+            "oid": "f25f7264fb2d43c2e2335fcbd87adbf8b6c58234"
+          }
+        },
+        {
+          "name": "1.5.1",
+          "target": {
+            "oid": "541967077a9e7ba0bf75e833ec436264452ba3dc"
+          }
+        },
+        {
+          "name": "1.5.2",
+          "target": {
+            "oid": "346a1848caefc6c744e3426c8731520a1bd7e19f"
+          }
+        },
+        {
+          "name": "1.5.3",
+          "target": {
+            "oid": "d84db8ad03e47377ad4ce767760be883bc52deb7"
+          }
+        },
+        {
+          "name": "1.5.4",
+          "target": {
+            "oid": "694c71c1b5f31370e1f05eee56a10553cc4b7323"
+          }
+        },
+        {
+          "name": "1.5.5",
+          "target": {
+            "oid": "b14ba0d2e581efdbb8014f0c9dffba86b6225483"
+          }
+        },
+        {
+          "name": "1.6.0",
+          "target": {
+            "oid": "d84db8ad03e47377ad4ce767760be883bc52deb7"
+          }
+        },
+        {
+          "name": "1.6.1",
+          "target": {
+            "oid": "694c71c1b5f31370e1f05eee56a10553cc4b7323"
+          }
+        },
+        {
+          "name": "1.6.2",
+          "target": {
+            "oid": "b14ba0d2e581efdbb8014f0c9dffba86b6225483"
+          }
+        },
+        {
+          "name": "1.6.3",
+          "target": {
+            "oid": "af707078e959c3797e16d90ad2530244211f0219"
+          }
+        },
+        {
+          "name": "1.6.4",
+          "target": {
+            "oid": "7ba78ae3ad4d454fc59a7dd9f548ca94e2bcaf6a"
+          }
+        },
+        {
+          "name": "1.7.0",
+          "target": {
+            "oid": "b20808b1b04ec3d6a625e51fbc1eb76f337754ad"
+          }
+        },
+        {
+          "name": "1.7.1",
+          "target": {
+            "oid": "b165e1fb11eeea64ccf95053e40f2424312599cc"
+          }
+        },
+        {
+          "name": "1.7.2",
+          "target": {
+            "oid": "53cfb10366168af9e6d30a11c6d3dde8c17b613d"
+          }
+        },
+        {
+          "name": "1.7.3",
+          "target": {
+            "oid": "68a50fac158180feed926677c12e76440d4fa722"
+          }
+        },
+        {
+          "name": "1.7.4",
+          "target": {
+            "oid": "d622848f9fb62f13e5e064e1deb43b6bcbb12bad"
+          }
+        },
+        {
+          "name": "1.7.5",
+          "target": {
+            "oid": "1fafcc0f3644217a2b5d6973901cde3df1080fed"
+          }
+        },
+        {
+          "name": "1.8.0",
+          "target": {
+            "oid": "c3cceac115c072fb63df1836ff46d8c60d9eb304"
+          }
+        },
+        {
+          "name": "1.9.10",
+          "target": {
+            "oid": "d106ddb991a56c3df1b6d51b2409e36ba8181ce4"
+          }
+        },
+        {
+          "name": "1.9.10-1",
+          "target": {
+            "oid": "fa99fd3e76b62ab9f582c2fcbedca5df7fab640e"
+          }
+        },
+        {
+          "name": "1.9.8",
+          "target": {
+            "oid": "6552e4d429c194e11962feb638abf87bcf220af0"
+          }
+        },
+        {
+          "name": "1.9.8-1",
+          "target": {
+            "oid": "1caaac18483cfae068ad8e4aed1780a27c6be0b9"
+          }
+        },
+        {
+          "name": "1.9.9",
+          "target": {
+            "oid": "0158fa19f28619886232defd412433974af89611"
+          }
+        },
+        {
+          "name": "2.0.0",
+          "target": {
+            "oid": "7106f901990803ca512cd7d9e6d7d2782f2c4839"
+          }
+        },
+        {
+          "name": "2.0.0-rc0",
+          "target": {
+            "oid": "e6dee61b80729dde18d55b326e9f156f84b45e7b"
+          }
+        },
+        {
+          "name": "2.0.0-rc1",
+          "target": {
+            "oid": "e6dee61b80729dde18d55b326e9f156f84b45e7b"
+          }
+        },
+        {
+          "name": "2.0.0-rc2",
+          "target": {
+            "oid": "e6dee61b80729dde18d55b326e9f156f84b45e7b"
+          }
+        },
+        {
+          "name": "2.0.1",
+          "target": {
+            "oid": "7106f901990803ca512cd7d9e6d7d2782f2c4839"
+          }
+        },
+        {
+          "name": "2.1.0",
+          "target": {
+            "oid": "48b555897ee66bcd057a521ed39d62b7688c7d59"
+          }
+        },
+        {
+          "name": "2.1.0-rc0",
+          "target": {
+            "oid": "48b555897ee66bcd057a521ed39d62b7688c7d59"
+          }
+        },
+        {
+          "name": "cuda-11.0",
+          "target": {
+            "oid": "0158fa19f28619886232defd412433974af89611"
+          }
+        },
+        {
+          "name": "cuda-11.0ea",
+          "target": {
+            "oid": "6552e4d429c194e11962feb638abf87bcf220af0"
+          }
+        },
+        {
+          "name": "cuda-11.1",
+          "target": {
+            "oid": "fa99fd3e76b62ab9f582c2fcbedca5df7fab640e"
+          }
+        },
+        {
+          "name": "cuda-11.2",
+          "target": {
+            "oid": "a3ee304a1f8e22f278df10600df2e4b333012592"
+          }
+        },
+        {
+          "name": "cuda-11.3",
+          "target": {
+            "oid": "618a46c27764f0e0b86fb3643a572ed039180ad8"
+          }
+        },
+        {
+          "name": "cuda-11.4",
+          "target": {
+            "oid": "c1aa59a1a792ec6821f154dd47973f43f1be01be"
+          }
+        },
+        {
+          "name": "cuda-11.5",
+          "target": {
+            "oid": "45e946dc16d2a53013c09cded58f2f9f18959594"
+          }
+        },
+        {
+          "name": "cuda-11.6",
+          "target": {
+            "oid": "0905d7effcb3395d4157895e1d77bbcb252e55c8"
+          }
+        },
+        {
+          "name": "nvhpc-20.3-cuda-11.0",
+          "target": {
+            "oid": "1caaac18483cfae068ad8e4aed1780a27c6be0b9"
+          }
+        },
+        {
+          "name": "nvhpc-20.5",
+          "target": {
+            "oid": "d106ddb991a56c3df1b6d51b2409e36ba8181ce4"
+          }
+        },
+        {
+          "name": "nvhpc-20.7",
+          "target": {
+            "oid": "fa99fd3e76b62ab9f582c2fcbedca5df7fab640e"
+          }
+        },
+        {
+          "name": "nvhpc-20.9",
+          "target": {
+            "oid": "a3ee304a1f8e22f278df10600df2e4b333012592"
+          }
+        },
+        {
+          "name": "nvhpc-21.3",
+          "target": {
+            "oid": "7cdf6dfc7ed60e4f44d025b84ea8260755f298e6"
+          }
+        },
+        {
+          "name": "nvhpc-21.7",
+          "target": {
+            "oid": "ae1721befef81fecbaec81b64ee1128e1a827614"
+          }
+        },
+        {
+          "name": "nvhpc-21.9",
+          "target": {
+            "oid": "792ac3df5c67f27f84b9acf7650272fc5688fa64"
+          }
+        },
+        {
+          "name": "nvhpc-22.1",
+          "target": {
+            "oid": "0905d7effcb3395d4157895e1d77bbcb252e55c8"
+          }
+        }
+      ],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "pycolmap",
+      "source": "rmbrualla/pycolmap",
+      "source_url": "https://github.com/rmbrualla/pycolmap",
+      "fork": "ankelkoss/pycolmap",
+      "fork_url": "https://github.com/ankelkoss/pycolmap",
+      "category": "Submodules",
+      "description_ru": "pycolmap (rmbrualla): чтение COLMAP-проектов; submodule nerfacc.",
+      "license": "MIT",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "cc7ea4b7301720ac29287dbe450952511b32125e",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "cc7ea4b7301720ac29287dbe450952511b32125e"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "tensorf",
+      "source": "liruilong940607/tensorf",
+      "source_url": "https://github.com/liruilong940607/tensorf",
+      "fork": "ankelkoss/tensorf",
+      "fork_url": "https://github.com/ankelkoss/tensorf",
+      "category": "Submodules",
+      "description_ru": "TensoRF для бенчмарков nerfacc; submodule nerfacc.",
+      "license": "MIT",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "5ffe1aa5c2d1510fdd482cd8e575497af7e23066",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "5ffe1aa5c2d1510fdd482cd8e575497af7e23066"
+          }
+        },
+        {
+          "name": "nerfacc",
+          "target": {
+            "oid": "40941f49ab7d35879b8cf50ae95c42cccc354715"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "barf",
+      "source": "liruilong940607/barf",
+      "source_url": "https://github.com/liruilong940607/barf",
+      "fork": "ankelkoss/barf",
+      "fork_url": "https://github.com/ankelkoss/barf",
+      "category": "Submodules",
+      "description_ru": "BARF для бенчмарков nerfacc; submodule nerfacc.",
+      "license": "MIT",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "9a9e1729b76a72d255c874878fa82d9084b09e05",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "9a9e1729b76a72d255c874878fa82d9084b09e05"
+          }
+        },
+        {
+          "name": "nerfacc",
+          "target": {
+            "oid": "90440d975fc76b3559126992b2fbce27dd02456f"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "tineuvox",
+      "source": "liruilong940607/tineuvox",
+      "source_url": "https://github.com/liruilong940607/tineuvox",
+      "fork": "ankelkoss/tineuvox",
+      "fork_url": "https://github.com/ankelkoss/tineuvox",
+      "category": "Submodules",
+      "description_ru": "TiNeuVox для бенчмарков nerfacc; submodule nerfacc.",
+      "license": "Apache-2.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "cb1cd29e37c1a738131249878fe43bbb6a86c3ec",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "cb1cd29e37c1a738131249878fe43bbb6a86c3ec"
+          }
+        },
+        {
+          "name": "nerfacc",
+          "target": {
+            "oid": "0999858745577ff32e5226c51c5c78b8315546c8"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "kplanes",
+      "source": "liruilong940607/kplanes",
+      "source_url": "https://github.com/liruilong940607/kplanes",
+      "fork": "ankelkoss/kplanes",
+      "fork_url": "https://github.com/ankelkoss/kplanes",
+      "category": "Submodules",
+      "description_ru": "K-Planes для бенчмарков nerfacc; submodule nerfacc.",
+      "license": "NOASSERTION",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "40e799039fd073e06329cea54d038a367d13b2fe",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "40e799039fd073e06329cea54d038a367d13b2fe"
+          }
+        },
+        {
+          "name": "nerfacc",
+          "target": {
+            "oid": "b97bc2eefc18f00cd54833800e7fc1072e58be51"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "c_library_v2",
+      "source": "mavlink/c_library_v2",
+      "source_url": "https://github.com/mavlink/c_library_v2",
+      "fork": "ankelkoss/c_library_v2",
+      "fork_url": "https://github.com/ankelkoss/c_library_v2",
+      "category": "Submodules PX4",
+      "description_ru": "MAVLink C library v2: протокол связи автопилота; submodule PULSAR_PX4.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "1a82fdbcbb05c6b6004056fec99c99d700e079b6",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "1a82fdbcbb05c6b6004056fec99c99d700e079b6"
+          }
+        },
+        {
+          "name": "mavlink2",
+          "target": {
+            "oid": "699a2b0df1b259a962a01af788e8306ee8d016d8"
+          }
+        },
+        {
+          "name": "pr-param2_hacks",
+          "target": {
+            "oid": "4c1d6908ec90789d57a1ff40601885a78d8fba8e"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "uavcan",
+      "source": "PX4/uavcan",
+      "source_url": "https://github.com/PX4/uavcan",
+      "fork": "ankelkoss/uavcan",
+      "fork_url": "https://github.com/ankelkoss/uavcan",
+      "category": "Submodules PX4",
+      "description_ru": "libuavcan: UAVCAN для PX4; submodule PULSAR_PX4.",
+      "license": "MIT",
+      "archived_upstream": false,
+      "default_branch": "px4",
+      "default_commit": "9a0fd624c448cad5633720676233f74846387a9f",
+      "upstream_branches": [
+        {
+          "name": "04377cc2-pr-non-complient",
+          "target": {
+            "oid": "c445d90d370cb61e11d26ba46b86256b63b25561"
+          }
+        },
+        {
+          "name": "master",
+          "target": {
+            "oid": "8913f14d11ceb558fdabc5cdbe1cc6a866ac4c67"
+          }
+        },
+        {
+          "name": "pr-nuttx_update_7.31+",
+          "target": {
+            "oid": "0c6ed108f5bd13efb02d1a233f236439fa5de8b2"
+          }
+        },
+        {
+          "name": "px4",
+          "target": {
+            "oid": "9a0fd624c448cad5633720676233f74846387a9f"
+          }
+        },
+        {
+          "name": "px4-pr-nuttx-9.1.0-stop-gap",
+          "target": {
+            "oid": "4b3320300b47af199b45296d0de3bfb49649c2fc"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "source_current_name": "PX4/libuavcan",
+      "releases": []
+    },
+    {
+      "name": "jMAVSim",
+      "source": "PX4/jMAVSim",
+      "source_url": "https://github.com/PX4/jMAVSim",
+      "fork": "ankelkoss/jMAVSim",
+      "fork_url": "https://github.com/ankelkoss/jMAVSim",
+      "category": "Submodules PX4",
+      "description_ru": "jMAVSim: симулятор мультикоптера PX4; submodule PULSAR_PX4.",
+      "license": "BSD-3-Clause",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "665b26d62d36a33b6bf01c5931c589beb812c6a2",
+      "upstream_branches": [
+        {
+          "name": "apple-m1-support",
+          "target": {
+            "oid": "46639795e91eb0b15b65008fbdec1efeaff5ea01"
+          }
+        },
+        {
+          "name": "follow",
+          "target": {
+            "oid": "25efcb57ce0e0e98fb3d281c130a8a6e6cbbf472"
+          }
+        },
+        {
+          "name": "main",
+          "target": {
+            "oid": "665b26d62d36a33b6bf01c5931c589beb812c6a2"
+          }
+        },
+        {
+          "name": "pr-default_update_rate",
+          "target": {
+            "oid": "0af86a714efa81030ccb432ef63e3f873089dbf5"
+          }
+        },
+        {
+          "name": "pr-maven",
+          "target": {
+            "oid": "335472dfcd4549be9a88578f9d95c368c69444b7"
+          }
+        },
+        {
+          "name": "shade",
+          "target": {
+            "oid": "0873b47e21603a2284186938e4d98a3821afeeeb"
+          }
+        },
+        {
+          "name": "uart_write_buffer_check",
+          "target": {
+            "oid": "974181ab5eb11d9e5373ca5efb049bc0baed2ba9"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "sitl_gazebo",
+      "source": "PX4/sitl_gazebo",
+      "source_url": "https://github.com/PX4/sitl_gazebo",
+      "fork": "ankelkoss/sitl_gazebo",
+      "fork_url": "https://github.com/ankelkoss/sitl_gazebo",
+      "category": "Submodules PX4",
+      "description_ru": "sitl_gazebo: плагины Gazebo для PX4 SITL; submodule PULSAR_PX4.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "ab7dbc572b4519238f8263ef4a288e6eb80a6076",
+      "upstream_branches": [
+        {
+          "name": "add-lockstep-julianoes",
+          "target": {
+            "oid": "f308aa572e8cb3b1f7b08d98dfcb5f1c05395189"
+          }
+        },
+        {
+          "name": "backup_distance_sensor",
+          "target": {
+            "oid": "caa5adf8e5a7085966dec101b5f24271e65bc73d"
+          }
+        },
+        {
+          "name": "collision",
+          "target": {
+            "oid": "47cb1353b7d7414139925f8672a106ad280a2e9d"
+          }
+        },
+        {
+          "name": "drop-tests",
+          "target": {
+            "oid": "f1eef18464c2207b34d616fffb1c8b8d7b4fdde7"
+          }
+        },
+        {
+          "name": "feat/lockstep-actuator-timeout",
+          "target": {
+            "oid": "3e1b33af9283668193727ce5d93cd76691b000d5"
+          }
+        },
+        {
+          "name": "flow",
+          "target": {
+            "oid": "2b8dd09254ae0ac4851b50c0c8e0e124bdb382a5"
+          }
+        },
+        {
+          "name": "iris-benchmarking",
+          "target": {
+            "oid": "c01cacdc18ad748beec0dba20a8384c4c1397dd2"
+          }
+        },
+        {
+          "name": "main",
+          "target": {
+            "oid": "ab7dbc572b4519238f8263ef4a288e6eb80a6076"
+          }
+        },
+        {
+          "name": "mrpollo-patch-1",
+          "target": {
+            "oid": "71f0479b595150d70b45c5d27f26861971049775"
+          }
+        },
+        {
+          "name": "pr-add-sloped-worlds",
+          "target": {
+            "oid": "18c47d9cfaa43cc193dad0bae2ad00b02db8a118"
+          }
+        },
+        {
+          "name": "pr-battery-plugin",
+          "target": {
+            "oid": "dbdbd7ce2cf80c34cb528987611dea098968e87c"
+          }
+        },
+        {
+          "name": "pr-cam-udp-port",
+          "target": {
+            "oid": "edf9ef6367871d7af21c574f5a50889d85ae96c5"
+          }
+        },
+        {
+          "name": "pr-cansat-model",
+          "target": {
+            "oid": "3b05e39b5778df7ce754ebd214e4229e9e2c5b68"
+          }
+        },
+        {
+          "name": "pr-cmake_gold",
+          "target": {
+            "oid": "4b00d7459977c5d7d3a0d98c5b5dd56e5769e818"
+          }
+        },
+        {
+          "name": "pr-control_allocation",
+          "target": {
+            "oid": "e1cc6b0f51875b624eb08063b6d83d765d2ddea0"
+          }
+        },
+        {
+          "name": "pr-control_allocation_plane",
+          "target": {
+            "oid": "0b79bbb9cd19a049f74a6795dfa9070dc2f7e9d5"
+          }
+        },
+        {
+          "name": "pr-debug-tailsitter",
+          "target": {
+            "oid": "be61bac68c471b63c37df794af6926f21356e1d8"
+          }
+        },
+        {
+          "name": "pr-disable-lockstep",
+          "target": {
+            "oid": "3cb9b94c80d0b55ece8088adfdeb594d7ffac81a"
+          }
+        },
+        {
+          "name": "pr-distance-sensor",
+          "target": {
+            "oid": "d6a9d131cc0739c209e4448bcb4c2b84ff1c0965"
+          }
+        },
+        {
+          "name": "pr-fix-build-test",
+          "target": {
+            "oid": "36b4390c1bb38d782c204307a425f001b8a1f499"
+          }
+        },
+        {
+          "name": "pr-fix-busyloop-mavlink",
+          "target": {
+            "oid": "7f61e7e696f95557e2a307437271a814c797d6a5"
+          }
+        },
+        {
+          "name": "pr-fix-realtimefactor",
+          "target": {
+            "oid": "4c1c1850042fda80c420ed967e596b97ebf0cd93"
+          }
+        },
+        {
+          "name": "pr-gazebo-airsim-plugin",
+          "target": {
+            "oid": "58e1ddb64b67cf5460a20e09fed2dd16429864fd"
+          }
+        },
+        {
+          "name": "pr-geocoord-gps-plugin",
+          "target": {
+            "oid": "e6d8605258187a2010b29916ff251458f48662c8"
+          }
+        },
+        {
+          "name": "pr-geocoord-plugin-backport",
+          "target": {
+            "oid": "c9d95f50034b76d57f0518e91a61c17bfa4ed81b"
+          }
+        },
+        {
+          "name": "pr-geographic-lib",
+          "target": {
+            "oid": "3162519888b825a167fc3fff49c32903f81f7bce"
+          }
+        },
+        {
+          "name": "pr-gold_linker",
+          "target": {
+            "oid": "d29856868c0a0cdbdf661854eb73732160d4a982"
+          }
+        },
+        {
+          "name": "pr-hitl-capable-jinja",
+          "target": {
+            "oid": "c0d926f7b15126498a05c466891d08083b864afc"
+          }
+        },
+        {
+          "name": "pr-hitl-plane",
+          "target": {
+            "oid": "782bb75fca81bd1488c289e74f01a9e714fe1f45"
+          }
+        },
+        {
+          "name": "pr-jl-mixers_6dof",
+          "target": {
+            "oid": "45c6e5b4fd965c2b682170c4681977c8f2d14e9e"
+          }
+        },
+        {
+          "name": "pr-mavlink_interface_debug",
+          "target": {
+            "oid": "7b3de339ebd78729dc259f140b466d150146a9fb"
+          }
+        },
+        {
+          "name": "pr-monocopter",
+          "target": {
+            "oid": "cc4aed2096aa6de9da0c2047d62b7c36dcf55146"
+          }
+        },
+        {
+          "name": "pr-odometry-plugin",
+          "target": {
+            "oid": "f1ddbd61a63810a3af2a501ce2d43c54b387aac2"
+          }
+        },
+        {
+          "name": "pr-plane-vision",
+          "target": {
+            "oid": "a800cff851c747bb5cc9b54c9eafa492c70288c7"
+          }
+        },
+        {
+          "name": "pr-plane-wheels",
+          "target": {
+            "oid": "de2198d487f54f9464e8f53e4783df640514fae3"
+          }
+        },
+        {
+          "name": "pr-psi-aerodynamics",
+          "target": {
+            "oid": "8c43414603b7f88753571e5376547185847ba965"
+          }
+        },
+        {
+          "name": "pr-singularity-free-liftdrag",
+          "target": {
+            "oid": "f40edb8d38074a4a5f1a37c56aca3c7c7afd0bd8"
+          }
+        },
+        {
+          "name": "pr-space",
+          "target": {
+            "oid": "e27669f7dd8bf7d6ca9f993398c4ec04bd58ccbc"
+          }
+        },
+        {
+          "name": "pr-swan-k1-julianoes-wip",
+          "target": {
+            "oid": "ebd6e1142dbd5fea4077c5ef4be073d43dca0daa"
+          }
+        },
+        {
+          "name": "pr-tailsitter-mesh",
+          "target": {
+            "oid": "4b50a148f04eb0155456bd4d215f7998bb2e3aba"
+          }
+        },
+        {
+          "name": "pr-thermal-plugin",
+          "target": {
+            "oid": "4a08da6023fdbf63c209792c35a160cd44782e13"
+          }
+        },
+        {
+          "name": "pr-thruster-plugin",
+          "target": {
+            "oid": "797350b39e6c277365b1681b79873679ed514643"
+          }
+        },
+        {
+          "name": "pr-trad-heli-model",
+          "target": {
+            "oid": "98bde621c9fcd0a97da5567da568a1ea43af8788"
+          }
+        },
+        {
+          "name": "pr-visualize-liftdrag",
+          "target": {
+            "oid": "85b9d34b76b1c6998775f0343d1f5c50ec194fef"
+          }
+        },
+        {
+          "name": "pr-wind-shear-plugin",
+          "target": {
+            "oid": "9ba4d5914292fbdcdd1a6cb9f556e27a1f1b58e8"
+          }
+        },
+        {
+          "name": "pusher_vtol",
+          "target": {
+            "oid": "897c4170b7f40f648b3b0f8387bcecc97fa882f4"
+          }
+        },
+        {
+          "name": "removingActionsMacOs10-15",
+          "target": {
+            "oid": "1770951d45f3b6b943527e45aa3db8cab8efa0b4"
+          }
+        },
+        {
+          "name": "revert-1015-remove_unused_prop",
+          "target": {
+            "oid": "94871cb383bf1f2779ae87d5e113bdefa4afa522"
+          }
+        },
+        {
+          "name": "sniffer-to-protobuf",
+          "target": {
+            "oid": "3c5e744573cba69ae307647c082935bbb298c593"
+          }
+        },
+        {
+          "name": "sync-before-abort",
+          "target": {
+            "oid": "67e140addb6a88397cf65f8198739bff648c6fa4"
+          }
+        },
+        {
+          "name": "tarmac-workaround-do-no-remove",
+          "target": {
+            "oid": "fe2ce9c8155ebeee54c32e64f65dd5e97288cbec"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "source_current_name": "PX4/PX4-SITL_gazebo-classic",
+      "releases": []
+    },
+    {
+      "name": "Matrix",
+      "source": "PX4/Matrix",
+      "source_url": "https://github.com/PX4/Matrix",
+      "fork": "ankelkoss/Matrix",
+      "fork_url": "https://github.com/ankelkoss/Matrix",
+      "category": "Submodules PX4",
+      "description_ru": "PX4 Matrix: шаблонная библиотека линейной алгебры (архивирована upstream); submodule PULSAR_PX4.",
+      "license": "BSD-3-Clause",
+      "archived_upstream": true,
+      "default_branch": "master",
+      "default_commit": "c8da7960a14a920cee74b11e4061e93d9870901a",
+      "upstream_branches": [
+        {
+          "name": "compiler-warnings",
+          "target": {
+            "oid": "72e3aeff47a451ea9f70ec8196daea3be3dcfe80"
+          }
+        },
+        {
+          "name": "data-access",
+          "target": {
+            "oid": "151ef3aa312e23e1c235305bf558b271beab805b"
+          }
+        },
+        {
+          "name": "master",
+          "target": {
+            "oid": "c8da7960a14a920cee74b11e4061e93d9870901a"
+          }
+        },
+        {
+          "name": "pr-cleanup",
+          "target": {
+            "oid": "6a7d83dd979eb6b4a1a99f740887b39234f7f093"
+          }
+        },
+        {
+          "name": "pr-cmake_header_only_lib",
+          "target": {
+            "oid": "37518aa33bbf4583d56ab423f26960e5e0abb463"
+          }
+        },
+        {
+          "name": "pr-cmake_wip",
+          "target": {
+            "oid": "745ebbeef39eeb0b27958ca59e2e5a6f4535d8a8"
+          }
+        },
+        {
+          "name": "pr-map",
+          "target": {
+            "oid": "f7a9cc406b081e83f5cde5a7153fa98d3fe9a915"
+          }
+        },
+        {
+          "name": "pr-matrix_copyto_memcpy",
+          "target": {
+            "oid": "65c8642cc81eac3679420ae34f855f58898d5ca3"
+          }
+        },
+        {
+          "name": "pr-remove_default_init",
+          "target": {
+            "oid": "9fda65b149a3811210bd22abd2fc77e8d0a78169"
+          }
+        },
+        {
+          "name": "pr-vector3f_optimize",
+          "target": {
+            "oid": "f3d9f221120d34be2a0bc2367189c95f7538ec48"
+          }
+        },
+        {
+          "name": "px4_matrix_ver",
+          "target": {
+            "oid": "c31686379c7bbeacb469c3407b5e4ef159098c9c"
+          }
+        },
+        {
+          "name": "reduce-temporaries",
+          "target": {
+            "oid": "db97062742a3b4c5089548c5a50148f5391aab4e"
+          }
+        },
+        {
+          "name": "tinysolver",
+          "target": {
+            "oid": "b0631fa9d9298429644552e88f27cd4dbee7dbbd"
+          }
+        },
+        {
+          "name": "wip-julianoes",
+          "target": {
+            "oid": "39ea13d0fecb9aabbd62ccd734a8429d5da0f3bd"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "v1.0.0",
+          "target": {
+            "oid": "0b1bed6b00096248b81d65ec2be45843e20620b5"
+          }
+        },
+        {
+          "name": "v1.0.1",
+          "target": {
+            "oid": "c563c41cd40b794a5407647220e1261d000b2e3d"
+          }
+        },
+        {
+          "name": "v1.0.2",
+          "target": {
+            "oid": "558777f34c654e992a1e99083cbbfa23b907d810"
+          }
+        }
+      ],
+      "source_current_name": "PX4/PX4-Matrix",
+      "releases": []
+    },
+    {
+      "name": "ecl",
+      "source": "PX4/ecl",
+      "source_url": "https://github.com/PX4/ecl",
+      "fork": "ankelkoss/ecl",
+      "fork_url": "https://github.com/ankelkoss/ecl",
+      "category": "Submodules PX4",
+      "description_ru": "PX4 ECL: библиотека оценки состояния EKF (архивирована upstream); submodule PULSAR_PX4.",
+      "license": "BSD-3-Clause",
+      "archived_upstream": true,
+      "default_branch": "master",
+      "default_commit": "46dd05a9159817035dab6acebc33f8a3da69d3a7",
+      "upstream_branches": [
+        {
+          "name": "Release_v1.10",
+          "target": {
+            "oid": "dec1ed0aeb395a885b60b1d61cfb57bd932c7d34"
+          }
+        },
+        {
+          "name": "Release_v1.10.0",
+          "target": {
+            "oid": "dec1ed0aeb395a885b60b1d61cfb57bd932c7d34"
+          }
+        },
+        {
+          "name": "Release_v1.11",
+          "target": {
+            "oid": "395c8d3c3d74e0e01789f32383a6b5621fe3cca1"
+          }
+        },
+        {
+          "name": "Release_v1.7.0",
+          "target": {
+            "oid": "cd95d0eafb19a809dc109733fd548334e0285bf3"
+          }
+        },
+        {
+          "name": "accel-bias-divergence-debug",
+          "target": {
+            "oid": "7dae26ff03eed1d35c8ba2ec294afa50fe515ad0"
+          }
+        },
+        {
+          "name": "coverity_scan",
+          "target": {
+            "oid": "b3fed06fe822d08d19ab1d2c2f8daf7b7d21951c"
+          }
+        },
+        {
+          "name": "dev-ekf-heading-reset-local",
+          "target": {
+            "oid": "fbdc822a79c03a6917818a551405b271c052f06d"
+          }
+        },
+        {
+          "name": "ekfOptFlowFixes",
+          "target": {
+            "oid": "97f8ae5c94d6ae555c1bc91b0f5255a045b2ea71"
+          }
+        },
+        {
+          "name": "flow_interface",
+          "target": {
+            "oid": "463045183cc8d259867b296910e460b32bbabd03"
+          }
+        },
+        {
+          "name": "gnss-yaw-noise",
+          "target": {
+            "oid": "f772d61b8ae75edb6eafb3eae3fb81b1d3a50fd7"
+          }
+        },
+        {
+          "name": "gtest",
+          "target": {
+            "oid": "4008d163d77f503e6acbd7ddc1d87ac6d479c897"
+          }
+        },
+        {
+          "name": "master",
+          "target": {
+            "oid": "46dd05a9159817035dab6acebc33f8a3da69d3a7"
+          }
+        },
+        {
+          "name": "nomag_init",
+          "target": {
+            "oid": "90402e6550764702b5ef1b5b4f75b54059ab9c41"
+          }
+        },
+        {
+          "name": "pr-alphafilter_minor",
+          "target": {
+            "oid": "cc6e347956adc57951303e5ceb70cbb49f0180c5"
+          }
+        },
+        {
+          "name": "pr-covariance_partial_double",
+          "target": {
+            "oid": "e5b64668d2b73dc8a3cc03578db1f1aeaf1902f9"
+          }
+        },
+        {
+          "name": "pr-ecl_ekf_defines",
+          "target": {
+            "oid": "2f795fadeb60768c162c994bc980fa83d1f367ff"
+          }
+        },
+        {
+          "name": "pr-ecl_float_t",
+          "target": {
+            "oid": "0d433296a6c600eff618d2782b6dd1a2a06d8445"
+          }
+        },
+        {
+          "name": "pr-ekfBadImuHgtReset",
+          "target": {
+            "oid": "64c615d8fd97c258ebbed8a1e8aaaf81918178eb"
+          }
+        },
+        {
+          "name": "pr-ekfCovarianceFix",
+          "target": {
+            "oid": "fe5803bc81f69350a49bcef92a7ec99086eb4512"
+          }
+        },
+        {
+          "name": "pr-ekfSymPyDerivationConversion",
+          "target": {
+            "oid": "475ecfce3347d182446fbb9ff3f510d2b6358e93"
+          }
+        },
+        {
+          "name": "pr-ekfSymPyMagFusionAlt",
+          "target": {
+            "oid": "c47b29691212e0a90c9e43830599cb72f782eb79"
+          }
+        },
+        {
+          "name": "pr-ekfYawFailDetect",
+          "target": {
+            "oid": "68b6f194e21bdf23ca0be39173a9368ca7f4290d"
+          }
+        },
+        {
+          "name": "pr-ekf_covariance_double_hacks",
+          "target": {
+            "oid": "621d9321d8999070cecda9aaabe0601634fe1cd5"
+          }
+        },
+        {
+          "name": "pr-ekf_initialise_filter_baro_mag",
+          "target": {
+            "oid": "d1923d9f8fa0d48ffbee0126ffbd8cc126732707"
+          }
+        },
+        {
+          "name": "pr-ekf_output_predictor_hacks",
+          "target": {
+            "oid": "7125bc3253949c307a527cc263b009f6a5eefdaa"
+          }
+        },
+        {
+          "name": "pr-ekf_update_interval_parameter",
+          "target": {
+            "oid": "13f538f82d7c530e18a44860599960bcbf611894"
+          }
+        },
+        {
+          "name": "pr-ekf_vel_test_ratio",
+          "target": {
+            "oid": "66e19b6310ae809cc324465545b3ea81c7d12178"
+          }
+        },
+        {
+          "name": "pr-estimator_status_flags",
+          "target": {
+            "oid": "dc2626a371b665cd9723cc9aba3426a17a81593c"
+          }
+        },
+        {
+          "name": "pr-ev_rng_aid",
+          "target": {
+            "oid": "3fbbd90b7ef599b2b28cae3df41213089dcb47d5"
+          }
+        },
+        {
+          "name": "pr-float_t",
+          "target": {
+            "oid": "e25ea2c0e59a8c0ba3e24d4271f2e23ce413a328"
+          }
+        },
+        {
+          "name": "pr-geo_globallocal",
+          "target": {
+            "oid": "a76b7a4904e88c135c4736b769010eb1a1b609c3"
+          }
+        },
+        {
+          "name": "pr-geo_split",
+          "target": {
+            "oid": "08c61a79cb8a4b4a0c849921c75eb329587c96fb"
+          }
+        },
+        {
+          "name": "pr-globallocal_purge",
+          "target": {
+            "oid": "88f5c3642b08271ae163fcdf9d48e29d519196f1"
+          }
+        },
+        {
+          "name": "pr-gps-yaw-simplification",
+          "target": {
+            "oid": "166bf64a1944b153f8669f7803ddce649c697fb0"
+          }
+        },
+        {
+          "name": "pr-indoor_mag_hacks",
+          "target": {
+            "oid": "08f2bb65bd8f13ca4dbd47bc788d61fb0347035d"
+          }
+        },
+        {
+          "name": "pr-l1-velocity-control",
+          "target": {
+            "oid": "2f3c76cb3998094641257ab38a55cb951c8e69dd"
+          }
+        },
+        {
+          "name": "pr-l1_updates",
+          "target": {
+            "oid": "3eacc89fd474f24f5ce3cb9e496b6e9d7116678d"
+          }
+        },
+        {
+          "name": "pr-mag-fusion-restart",
+          "target": {
+            "oid": "99b53726d932c3819e38296406d5ddd16e3e972e"
+          }
+        },
+        {
+          "name": "pr-matrix_init",
+          "target": {
+            "oid": "4d634f5a578253ed859e0270c2c282ab5af14487"
+          }
+        },
+        {
+          "name": "pr-namespace",
+          "target": {
+            "oid": "5292c85fdb87d94ff20ec3ffd854a87f0489c0aa"
+          }
+        },
+        {
+          "name": "pr-of-control-improvements",
+          "target": {
+            "oid": "3bf4a6dd11bd0f43b4a8adaee849fdbfd2ea6305"
+          }
+        },
+        {
+          "name": "pr-rng_aid_hacks",
+          "target": {
+            "oid": "0d61e975828a6e0f1174dcf986002c461e9de700"
+          }
+        },
+        {
+          "name": "pr-rng_aid_landed",
+          "target": {
+            "oid": "7090b705df597b43c19650a4a701723482f83c34"
+          }
+        },
+        {
+          "name": "pr-tecs_throttle",
+          "target": {
+            "oid": "2d41b851c03096406e09c00c9dd8e073111486cc"
+          }
+        },
+        {
+          "name": "pr-tecs_vz",
+          "target": {
+            "oid": "912c3d111163882425df5878ef59a4a3199a76d0"
+          }
+        },
+        {
+          "name": "pr-terrain-fusion-cleanup",
+          "target": {
+            "oid": "0afbf88116ea793d846595e8ab81949d5eff2c34"
+          }
+        },
+        {
+          "name": "pr-update_geo_lookup",
+          "target": {
+            "oid": "3455c8b54ab77778e00ef7868d97f120a99a82fb"
+          }
+        },
+        {
+          "name": "pr-wind_cov_init",
+          "target": {
+            "oid": "470621cc6e6f784ce3643d6b7d0f4eb1a63242b3"
+          }
+        },
+        {
+          "name": "refactor_unit_test",
+          "target": {
+            "oid": "a0ba17feebb5033ccea508696c5c76acf9141318"
+          }
+        },
+        {
+          "name": "stable-coverage",
+          "target": {
+            "oid": "cd7f6f16dd90dfc46f2166f6c948158dca6c39e5"
+          }
+        },
+        {
+          "name": "synthetic_mag",
+          "target": {
+            "oid": "add2183be1224520d812d37b8afd30bfe7d24df4"
+          }
+        },
+        {
+          "name": "test-terrain-est-ground",
+          "target": {
+            "oid": "88e4f7aec2e8229befce50ec908a76390833df10"
+          }
+        },
+        {
+          "name": "variable_initializations",
+          "target": {
+            "oid": "21a9593347bb0ef5625bd3224c2679fd35e62960"
+          }
+        },
+        {
+          "name": "variadic_KHP_computation",
+          "target": {
+            "oid": "6a3b01413e68df192754374655de423a6c55840a"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "Release_v1.7.0",
+          "target": {
+            "oid": "4f3b97a778a9d7e61e0bef018ca9d66cd279c3cb"
+          }
+        },
+        {
+          "name": "Release_v1.7.1",
+          "target": {
+            "oid": "cd95d0eafb19a809dc109733fd548334e0285bf3"
+          }
+        },
+        {
+          "name": "v0.9.0",
+          "target": {
+            "oid": "16bdbebdc6c97bbd58bd9de1f12791ecc5421e3a"
+          }
+        },
+        {
+          "name": "v1.9.0-rc1",
+          "target": {
+            "oid": "a27a43eafa8f4dd514e89984f5394260a36ea4f6"
+          }
+        }
+      ],
+      "source_current_name": "PX4/PX4-ECL",
+      "releases": []
+    },
+    {
+      "name": "cmake_hexagon",
+      "source": "PX4/cmake_hexagon",
+      "source_url": "https://github.com/PX4/cmake_hexagon",
+      "fork": "ankelkoss/cmake_hexagon",
+      "fork_url": "https://github.com/ankelkoss/cmake_hexagon",
+      "category": "Submodules PX4",
+      "description_ru": "cmake_hexagon: сборка под Qualcomm Hexagon; submodule PULSAR_PX4.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "342aca20c1b5077dbb4e86b807b055130cfdd09b",
+      "upstream_branches": [
+        {
+          "name": "8096_adsp",
+          "target": {
+            "oid": "291a68cd48a3298ae4b3a7ee16b3149742ff2c44"
+          }
+        },
+        {
+          "name": "APQ8096_AddFlagsForAppsBuild",
+          "target": {
+            "oid": "a991ea6e8f5f3c2e59274a5212d4d2b22238e748"
+          }
+        },
+        {
+          "name": "Compile_rpcmem_source_for_apps_target",
+          "target": {
+            "oid": "1c53f121aaf3cf199ca149981f73aa2e83249686"
+          }
+        },
+        {
+          "name": "CreateNewToolChainForAPQ8096",
+          "target": {
+            "oid": "ae5d5ed95fda571c9bb3721413af8b61537f4fe9"
+          }
+        },
+        {
+          "name": "Include_qurt_flags_in_qurtlib",
+          "target": {
+            "oid": "d81d319d443d6297a64fadbd512bd85e97f767d9"
+          }
+        },
+        {
+          "name": "PR_qaic_include_paths",
+          "target": {
+            "oid": "73433774788060bd11674df434951193ddd5ed0b"
+          }
+        },
+        {
+          "name": "add_8x96_load_support",
+          "target": {
+            "oid": "fd12f13728725ec43133015f1940552988a17b4e"
+          }
+        },
+        {
+          "name": "double_link_fix",
+          "target": {
+            "oid": "59d16520ad3c9746fe73f63acd0e074ba36b948d"
+          }
+        },
+        {
+          "name": "feature/waypoint_follow_mavlink",
+          "target": {
+            "oid": "3de140ffb617a0db2a6b0cc06cb6d942bd799607"
+          }
+        },
+        {
+          "name": "master",
+          "target": {
+            "oid": "342aca20c1b5077dbb4e86b807b055130cfdd09b"
+          }
+        },
+        {
+          "name": "px4",
+          "target": {
+            "oid": "08fd0a73045346448adf6969660196228b23e1fa"
+          }
+        },
+        {
+          "name": "rkintada_hexagon_tools_check",
+          "target": {
+            "oid": "2cc3ba7b8faca53fa02d49f744bee118cc39490c"
+          }
+        },
+        {
+          "name": "sdk3.1",
+          "target": {
+            "oid": "7be3adfeabed50a6476ef3c7361aec9b56aa1ed6"
+          }
+        },
+        {
+          "name": "slpi_support",
+          "target": {
+            "oid": "56ce7624cfa94a6acaa0fac726cc0555ae6e2791"
+          }
+        },
+        {
+          "name": "slpi_support-2",
+          "target": {
+            "oid": "b7f3f0f0bae40c3e3226f3e9925ff30a4e7cd81d"
+          }
+        },
+        {
+          "name": "snapdragon_flight_release_1.1",
+          "target": {
+            "oid": "643e95f15723afdf8a86cc78f472f4706ee8f1b8"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "GpsDrivers",
+      "source": "PX4/GpsDrivers",
+      "source_url": "https://github.com/PX4/GpsDrivers",
+      "fork": "ankelkoss/GpsDrivers",
+      "fork_url": "https://github.com/ankelkoss/GpsDrivers",
+      "category": "Submodules PX4",
+      "description_ru": "GpsDrivers: драйверы GPS PX4; submodule PULSAR_PX4.",
+      "license": "BSD-3-Clause",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "27f8f528caaf7c813ce59ac21c63cbe1a1eb53df",
+      "upstream_branches": [
+        {
+          "name": "backport-release/1.13",
+          "target": {
+            "oid": "6534b050ee1a48af7932c46a9a87277eed1cc997"
+          }
+        },
+        {
+          "name": "beidou_rtcm",
+          "target": {
+            "oid": "9b45d641d47b2eca2544bc256955a1eab5ea2b61"
+          }
+        },
+        {
+          "name": "dakejahl/satellite-info",
+          "target": {
+            "oid": "64beb817e48aa0c4d6775cafef6530ed1c132bb4"
+          }
+        },
+        {
+          "name": "do-not-merge-ubx-debug",
+          "target": {
+            "oid": "d8bff60057d493e16bf5cc897bf7de199c3a471e"
+          }
+        },
+        {
+          "name": "dq/gps-cfg-wipe-devicemask-vt-develop_3.3",
+          "target": {
+            "oid": "1122bd6818fc957994101230573f7f9048c13806"
+          }
+        },
+        {
+          "name": "dq/gps-cfg-wipe-devicemask-vt-develop_3.4",
+          "target": {
+            "oid": "7788055b5eea2285b6559cd68d3748455bd46248"
+          }
+        },
+        {
+          "name": "dq/gps-cfg-wipe-devicemask-vt-main",
+          "target": {
+            "oid": "d2ac0fca2ce220c3a37c38095a5c9d091a4f14ed"
+          }
+        },
+        {
+          "name": "enable_debug_messages",
+          "target": {
+            "oid": "137a718aeb1b4e5c3e13e812ec762c3e2a284221"
+          }
+        },
+        {
+          "name": "gps_input_for_ranging",
+          "target": {
+            "oid": "a28c23c9e1220a29b3c238a7545a57b002159382"
+          }
+        },
+        {
+          "name": "main",
+          "target": {
+            "oid": "27f8f528caaf7c813ce59ac21c63cbe1a1eb53df"
+          }
+        },
+        {
+          "name": "pr-b443b79-work-with-dma",
+          "target": {
+            "oid": "0d0d2eddf665c5338bc1df399da546c826279105"
+          }
+        },
+        {
+          "name": "pr-cmake",
+          "target": {
+            "oid": "2691b5b219f5054bd2fba64a6d71734a1f9dbcf7"
+          }
+        },
+        {
+          "name": "pr-gps-debug",
+          "target": {
+            "oid": "fa9f36a80b3fa2ed92b8542d1e10efc9f1751586"
+          }
+        },
+        {
+          "name": "pr-gps_packet_consolidation",
+          "target": {
+            "oid": "5db264c9cdd9499985b95eec88eb69883f9e3c86"
+          }
+        },
+        {
+          "name": "pr-liv4f",
+          "target": {
+            "oid": "ed49447871890091840dabde4d084bc4a14b6121"
+          }
+        },
+        {
+          "name": "pr-remove_direct_time_update",
+          "target": {
+            "oid": "2f6ce7db217275aaa614f439325bf7136a0423d7"
+          }
+        },
+        {
+          "name": "pr-sensor_gps",
+          "target": {
+            "oid": "9b5bfcebe0a8834094f0dcaa0b50743b53da8fa4"
+          }
+        },
+        {
+          "name": "pr-sensor_gps_heading",
+          "target": {
+            "oid": "8594714049927ca0f2e1cd246cee58d7a316c072"
+          }
+        },
+        {
+          "name": "pr-timestamp_sample",
+          "target": {
+            "oid": "c0dac87150fb22d50fab493afcb42f8c230c4451"
+          }
+        },
+        {
+          "name": "pr-uavcan-ardupilot-movingbase",
+          "target": {
+            "oid": "ca5547ae397103b363f6a57cd82e4b4ad4818c14"
+          }
+        },
+        {
+          "name": "pr-ubx_mon_span",
+          "target": {
+            "oid": "3d34296e69d2975b2fdf47bd150eb99d14d0f03e"
+          }
+        },
+        {
+          "name": "pr-ubx_mon_span_pr",
+          "target": {
+            "oid": "0728850c52903ccefb4082b4286ff6652321670d"
+          }
+        },
+        {
+          "name": "pr-ubx_moving_baseline_default_baudrate",
+          "target": {
+            "oid": "5846a6d899ca3d1f8d5a1f4eb87a1f15dd2562a9"
+          }
+        },
+        {
+          "name": "pr-ubx_print_mon_ver",
+          "target": {
+            "oid": "5ab2c2ea2ac91770c3c979d7915ab4bd1a285a43"
+          }
+        },
+        {
+          "name": "pr-ubx_quality_info",
+          "target": {
+            "oid": "51103d82ac2697a78bc028c9fe957f2d23f9b66a"
+          }
+        },
+        {
+          "name": "pr-ubx_uart2_default_baudrate",
+          "target": {
+            "oid": "f137b1ff3d8d9d9540991b7180af3efff6891fa2"
+          }
+        },
+        {
+          "name": "qgc-4.3",
+          "target": {
+            "oid": "c873a63ef4ba2205a6050e5c2a21726ef7055663"
+          }
+        },
+        {
+          "name": "release/1.11",
+          "target": {
+            "oid": "bcd57ae2396fe0fd88b725d81a686e072ef0ecc9"
+          }
+        },
+        {
+          "name": "release/1.14",
+          "target": {
+            "oid": "b3ffec3f173a4dcb4d9e604222a30215023e9880"
+          }
+        },
+        {
+          "name": "release/1.15",
+          "target": {
+            "oid": "ad769ff53d683d06937c92bae58377d65893967b"
+          }
+        },
+        {
+          "name": "release/1.18",
+          "target": {
+            "oid": "3d2f8d87fa152182adc1e1c0dd07dc633678e269"
+          }
+        },
+        {
+          "name": "release_1.11_ubx_heading_f9p",
+          "target": {
+            "oid": "9e27b50b01d9b3436808dc31b1bad6645df8fbba"
+          }
+        },
+        {
+          "name": "ubx-sacc-hack",
+          "target": {
+            "oid": "8b972262f3b1c8f2784e4ac91fc5b9d87f7c7902"
+          }
+        },
+        {
+          "name": "ubx-timegps-backport",
+          "target": {
+            "oid": "09ad8d2d9cb5bd90f8289c3a2ff326f42c1bd804"
+          }
+        },
+        {
+          "name": "ubx_extended_logging",
+          "target": {
+            "oid": "ed3d157ea140883658fa5de146538ec675cbd3f3"
+          }
+        },
+        {
+          "name": "ubx_lower_baudrate",
+          "target": {
+            "oid": "22672278dfa3a30f2418d260d1ae3674ca915754"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "source_current_name": "PX4/PX4-GPSDrivers",
+      "releases": []
+    },
+    {
+      "name": "micro-CDR",
+      "source": "PX4/micro-CDR",
+      "source_url": "https://github.com/PX4/micro-CDR",
+      "fork": "ankelkoss/micro-CDR",
+      "fork_url": "https://github.com/ankelkoss/micro-CDR",
+      "category": "Submodules PX4",
+      "description_ru": "Micro-CDR: сериализация микро-XRCE; submodule PULSAR_PX4.",
+      "license": "Apache-2.0",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "21d3cfe3ae570d1674da0105ab23b80958e0449a",
+      "upstream_branches": [
+        {
+          "name": "develop",
+          "target": {
+            "oid": "bf546d5d10ef0a81e0a6f8561c7e9a54ef0b20b0"
+          }
+        },
+        {
+          "name": "master",
+          "target": {
+            "oid": "21d3cfe3ae570d1674da0105ab23b80958e0449a"
+          }
+        },
+        {
+          "name": "px4",
+          "target": {
+            "oid": "56b2696e4a9bb43d2aef9690fc5c6a2d6b1af8ee"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "v1.0.0",
+          "target": {
+            "oid": "f10f78b16b06689d42b027665f3ff9f86f37ee54"
+          }
+        },
+        {
+          "name": "v1.0.0b",
+          "target": {
+            "oid": "0061c9af1f17e560bee604dd882772913bf90073"
+          }
+        },
+        {
+          "name": "v1.0.0beta2",
+          "target": {
+            "oid": "8125eac84c11d70ce148da4b67b2d73d46bf6c33"
+          }
+        },
+        {
+          "name": "v1.0.1",
+          "target": {
+            "oid": "8b3546e8848e4c07c16ec55730d3ad1aa94396ab"
+          }
+        }
+      ],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "NuttX",
+      "source": "PX4/NuttX",
+      "source_url": "https://github.com/PX4/NuttX",
+      "fork": "ankelkoss/NuttX",
+      "fork_url": "https://github.com/ankelkoss/NuttX",
+      "category": "Submodules PX4",
+      "description_ru": "NuttX (форк PX4): RTOS прошивки PX4; submodule PULSAR_PX4.",
+      "license": "Apache-2.0",
+      "archived_upstream": false,
+      "default_branch": "px4_firmware_nuttx-12.12.0+",
+      "default_commit": "24138945409ac986a8459d25633377ee785342dd",
+      "upstream_branches": [
+        {
+          "name": "DO-NOT-MERGE-test-pipe-no-prio-protocol",
+          "target": {
+            "oid": "d486d0012b9148951519a27fad0dd0834cb8e324"
+          }
+        },
+        {
+          "name": "Pr-FDCan_CDev",
+          "target": {
+            "oid": "4c6244f34bffb38c0c18cfd2cb7c0b3da753c595"
+          }
+        },
+        {
+          "name": "backport-semaphore-fixes",
+          "target": {
+            "oid": "efc2e5df27ad073f2da4d1a32730c3e02ec58813"
+          }
+        },
+        {
+          "name": "dependabot/github_actions/actions/cache-6",
+          "target": {
+            "oid": "94376a5d159f773ede8e710e7014eb6a6ea8fec4"
+          }
+        },
+        {
+          "name": "dependabot/github_actions/actions/download-artifact-8",
+          "target": {
+            "oid": "8259dd9a51b9939e4ced264d62d06ca8eca30d9c"
+          }
+        },
+        {
+          "name": "dependabot/github_actions/actions/setup-python-7",
+          "target": {
+            "oid": "257587beceb79fe756dd7e8a6da5707c633ec2b5"
+          }
+        },
+        {
+          "name": "dependabot/github_actions/actions/upload-artifact-7",
+          "target": {
+            "oid": "1a50e50b3e2b9d652613cda697865cd6634bfe41"
+          }
+        },
+        {
+          "name": "dependabot/github_actions/docker/login-action-4",
+          "target": {
+            "oid": "d4202ad977ebb37ac64633da50df01953935cd84"
+          }
+        },
+        {
+          "name": "dependabot/pip/Documentation/certifi-2026.10.18",
+          "target": {
+            "oid": "f0c1f358c5e27fa6b3d82973a79287bfa9669296"
+          }
+        },
+        {
+          "name": "dependabot/pip/Documentation/jinja2-3.1.6",
+          "target": {
+            "oid": "74a7fd18dbab0e0aff0b89d99a7d01ac030564d0"
+          }
+        },
+        {
+          "name": "dependabot/pip/Documentation/requests-2.32.4",
+          "target": {
+            "oid": "e4953edf35d02a7d1057cd7021bd791478bf0a98"
+          }
+        },
+        {
+          "name": "dependabot/pip/Documentation/tornado-6.6.1",
+          "target": {
+            "oid": "f56babafcfc1302a46f83a715f5e525ac23f4085"
+          }
+        },
+        {
+          "name": "dependabot/pip/Documentation/urllib3-2.6.3",
+          "target": {
+            "oid": "1f767682c3276da99a56eb9b0093c1a4c96f6be4"
+          }
+        },
+        {
+          "name": "dependabot/pip/tools/pynuttx/pillow-12.3.0",
+          "target": {
+            "oid": "b2a4b8c6fd9b5b39faccb7d06206b89a53360913"
+          }
+        },
+        {
+          "name": "do-not-merge-only-context-switch-without-sched-lock",
+          "target": {
+            "oid": "7759b36e014ea2ab204c8edb05e5da03af848f3d"
+          }
+        },
+        {
+          "name": "do-not-merge-test-cs-uart-receive",
+          "target": {
+            "oid": "c57ded1625efa984a2310e698d8a0db889fbceda"
+          }
+        },
+        {
+          "name": "enable/rng",
+          "target": {
+            "oid": "34faa6a3cd6a23331af724ecc3d1507227162187"
+          }
+        },
+        {
+          "name": "exp-px4-nuttx",
+          "target": {
+            "oid": "eb73e70d8b68c69edfed07007dd6111e2fe5c057"
+          }
+        },
+        {
+          "name": "han1raaijmakers-nxpDroneBoards",
+          "target": {
+            "oid": "52a1057cf19740327cce9321b08a72a46200dc2d"
+          }
+        },
+        {
+          "name": "imx95-flexspi",
+          "target": {
+            "oid": "6c7284c2a07fd5dba97cc10dcc5384c4bebef0de"
+          }
+        },
+        {
+          "name": "imx95-flexspi-old",
+          "target": {
+            "oid": "b460f7d2da6eedc2f3f6557e11388a9fe5c52cd4"
+          }
+        },
+        {
+          "name": "legacy",
+          "target": {
+            "oid": "f1c5d8ac96930a9d2c8affdcccd80d86146c7312"
+          }
+        },
+        {
+          "name": "master",
+          "target": {
+            "oid": "5d16925a24640ad0c045d5b074a0a06bd68c79ff"
+          }
+        },
+        {
+          "name": "master-pr-pending",
+          "target": {
+            "oid": "2d59c932cfd66eca6ded8f8e9b250e9c191b0303"
+          }
+        },
+        {
+          "name": "master-to-upstream",
+          "target": {
+            "oid": "94f0b834f428c751d1d077e45ba9e63836063d3c"
+          }
+        },
+        {
+          "name": "master-version-fix",
+          "target": {
+            "oid": "7e2b96bf840dc6c731fc4863892f9fd76a081114"
+          }
+        },
+        {
+          "name": "master_nxp_drone_boards",
+          "target": {
+            "oid": "5e9ad0588920781822aeedbd266fe40a22e3602b"
+          }
+        },
+        {
+          "name": "nuttx-changes-eth",
+          "target": {
+            "oid": "0016d36710c5870dc6514fd231f5b706eb444656"
+          }
+        },
+        {
+          "name": "nuttx-next",
+          "target": {
+            "oid": "904a602c74dc08a100b5c2bd490807de19e73e10"
+          }
+        },
+        {
+          "name": "pr-10.4-test",
+          "target": {
+            "oid": "6ae751cd56f27a51ae91af8f5c5ce00c04b874cb"
+          }
+        },
+        {
+          "name": "pr-10.4-test-pr-s32k3-dma-loop",
+          "target": {
+            "oid": "8f21ebc98999e6b47ecf892156835e2fee1e0496"
+          }
+        },
+        {
+          "name": "pr-cmake",
+          "target": {
+            "oid": "8af946a3037499629c8fc735aca5ebc6df3b409a"
+          }
+        },
+        {
+          "name": "pr-cmake_master",
+          "target": {
+            "oid": "f30a6566fa97910158f1f2e32c7ae947651d5378"
+          }
+        },
+        {
+          "name": "pr-f412_contd",
+          "target": {
+            "oid": "6a22b8f632ec8e3706dff0aed14054bf4c279d63"
+          }
+        },
+        {
+          "name": "pr-f412_i2c",
+          "target": {
+            "oid": "aeef694b26e1e0bb64ec6e781c7d1aabecebca38"
+          }
+        },
+        {
+          "name": "pr-f412_master",
+          "target": {
+            "oid": "e4f4a44f5ae85fb7867fe5abad50d448b0e62e83"
+          }
+        },
+        {
+          "name": "pr-f412_px4",
+          "target": {
+            "oid": "d20f32a755e94cb21852c08a28cbc0ac383ade50"
+          }
+        },
+        {
+          "name": "pr-f412_support_backport",
+          "target": {
+            "oid": "c16a631679197148012b5ddde6f267edbbf41054"
+          }
+        },
+        {
+          "name": "pr-f412ce_fixes",
+          "target": {
+            "oid": "f9e7588aa876b78e1ef652c43f6f7e7618d67492"
+          }
+        },
+        {
+          "name": "pr-f412ce_gpio",
+          "target": {
+            "oid": "2bf172b3d8fcd52bb675bd3da83b8b4b257a1868"
+          }
+        },
+        {
+          "name": "pr-f412ce_gpio_2",
+          "target": {
+            "oid": "c88805a9b78f75541d2a17dd9e83b8e6745ca852"
+          }
+        },
+        {
+          "name": "pr-f413",
+          "target": {
+            "oid": "36c299e4199173ab749bf219eec0ea342195d112"
+          }
+        },
+        {
+          "name": "pr-fix-stm32f7-sdmmc",
+          "target": {
+            "oid": "8e50a836a227f7e6320e00f8afd28708429d72d8"
+          }
+        },
+        {
+          "name": "pr-jenkins",
+          "target": {
+            "oid": "1b37093a14d82ff0ddf02946b61ddb25350e8bf7"
+          }
+        },
+        {
+          "name": "pr-jenkins_example",
+          "target": {
+            "oid": "581dc724d436a936517be67ac2a82fafec76d3d6"
+          }
+        },
+        {
+          "name": "pr-kinetis-bp",
+          "target": {
+            "oid": "724aa6c1d3dda6cbb86f1461a79d2827870ece47"
+          }
+        },
+        {
+          "name": "pr-mcp-fix",
+          "target": {
+            "oid": "c0fcef36f094af5ac95c9ac6594eb21fffe0cafa"
+          }
+        },
+        {
+          "name": "pr-mmcsd_stm32f7_fixes",
+          "target": {
+            "oid": "e7d5fa5aad60e0581ab7128c9299d5b6bd7eaa83"
+          }
+        },
+        {
+          "name": "pr-net-fixes",
+          "target": {
+            "oid": "0db69057931b6820aef719ac9dbc9b19faf3f348"
+          }
+        },
+        {
+          "name": "pr-nuttx_libcxx",
+          "target": {
+            "oid": "6977a7ff952b1769cf4eead820f2b87c6aefb443"
+          }
+        },
+        {
+          "name": "pr-nuttx_sd_testing",
+          "target": {
+            "oid": "ab06749855b959ee036df60f5d09a4355658ca83"
+          }
+        },
+        {
+          "name": "pr-px4_firmware_nuttx-8.2_socketcan",
+          "target": {
+            "oid": "8d6aef560504b9102214a7559bb808f63d228bbd"
+          }
+        },
+        {
+          "name": "pr-ramtron_debug",
+          "target": {
+            "oid": "e8ee26be5a1db0c00824cb5178361c826a7d09c7"
+          }
+        },
+        {
+          "name": "pr-sem_holder",
+          "target": {
+            "oid": "b91deca665fc71fa728dc992b14a95be39a14904"
+          }
+        },
+        {
+          "name": "pr-sem_holder_debug_hacks",
+          "target": {
+            "oid": "22dbf796a3f61e5edbaae0e2716e1794eb10debe"
+          }
+        },
+        {
+          "name": "pr-spi_dma_timeout",
+          "target": {
+            "oid": "dfa79d18c4ce5a1332663f3876db78499c62bee9"
+          }
+        },
+        {
+          "name": "pr-stm32-serial-revert",
+          "target": {
+            "oid": "0ab5f5978d3fd26757f4e36899d0f44be8b2c30c"
+          }
+        },
+        {
+          "name": "pr-stm32f7-ramfuncs",
+          "target": {
+            "oid": "dadac124334947abddd289fd6f39a7ff5e5ba97e"
+          }
+        },
+        {
+          "name": "pr-stm32h7_spi",
+          "target": {
+            "oid": "7723b1fb1ae953563a2ab67830e74689fde4dd06"
+          }
+        },
+        {
+          "name": "pr-v6s-nor",
+          "target": {
+            "oid": "2607849f73eae7d7845ac2b4bc2a7cc0d5a36535"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.0.0+",
+          "target": {
+            "oid": "eeaa803749e44e1b233cf35964f588f57777833c"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.0.0+-bp-OTG_ID",
+          "target": {
+            "oid": "bf06434168d1b60474e90b277ff117975e250e6a"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.0.0+-imx_sw",
+          "target": {
+            "oid": "13fe3b055d2f0b175e8ba13c8ef263ab509577b4"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.0.0+-pr-stm32x7-lse-fixes",
+          "target": {
+            "oid": "a5a8d6f24c313c506c1c9788c0f2558c7b4cb169"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.0.0+-pr-x-delayed",
+          "target": {
+            "oid": "bba787d33ac726d8b65adcac9daf5cd09813f123"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.0.0+-sd-fix-test",
+          "target": {
+            "oid": "4f96b8f8837948d00e62e6e84323313ee236c9e2"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.1.0+",
+          "target": {
+            "oid": "4a1dd8680cd29f51fb0fe66dcfbf6f69bec747cf"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.1.0++",
+          "target": {
+            "oid": "aee881b4cf1e6f598cccd988bab0b690ef2fe099"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.1.0+-dma-sdio-idle-boost-backports",
+          "target": {
+            "oid": "454929dba2fe7bb5f748fde37442f9cee4ed1292"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.1.0+-fix-sdio-hang-cherry-pick",
+          "target": {
+            "oid": "ed3d5174964314cdc442b5da40515081c143c54e"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.1.0+-nxsched_set_priority_idle",
+          "target": {
+            "oid": "c581b607655f1800a8ac5a9953e206e74bdad006"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.1.0+-pr-fat-dma-buff",
+          "target": {
+            "oid": "8695e278fba4f79719ed6c3dd7cdf29f4303c604"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.1.0+-pr-idle-boost-protection",
+          "target": {
+            "oid": "9dc38d91c9c48bc45a4c2a193f9f5daa72bcf720"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.1.0+-pr-nxp-bp",
+          "target": {
+            "oid": "3d14b32b6790bb2ef324224cba9e717bddd4607c"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.1.0+-pr-sdio-fix-hang",
+          "target": {
+            "oid": "5914320a73d42e6f7bf3451007ccd27bc11a4233"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.1.0+-pr-sdio-fix-hang_cherry_pick",
+          "target": {
+            "oid": "d06db54da7513faa2437a25ed23a8412d346d3bf"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.1.0+-pr-stm32-no-dma-poll",
+          "target": {
+            "oid": "043409816278cd22edb47318de4ad6423030059b"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.1.0+-pr-stm32-uart-pe",
+          "target": {
+            "oid": "64382d601d7cecd7166eb01ce67502fb37c16123"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.1.0+-wip",
+          "target": {
+            "oid": "d459abbc74d370bb79077b31a4dbd5af08e807ae"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.1.0+pr-imxrt-edma-loop",
+          "target": {
+            "oid": "12bd0f9cd92215eef37bd1ca038db6e8f173e823"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.3.0+",
+          "target": {
+            "oid": "bbfbb8d1cfdbaff0274ad16c6bfaf0b461033572"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.3.0+-dma-sdio-backports",
+          "target": {
+            "oid": "78abbf36c057f2a62011d7d208134d50e95d9916"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.3.0+-flexcan-rework",
+          "target": {
+            "oid": "cb1d457fbca1ce3dfefb940cf01b9048997c091e"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.3.0+-pr-DNM-pi-testing",
+          "target": {
+            "oid": "dc7d2c8b0d2be56771caae37934170d8ab50e688"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.3.0+-pr-h7-serial-dma-busy",
+          "target": {
+            "oid": "56aa08568f8eb84f8096114e1a9485fb0d3b0d18"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.3.0+-pr-i2c-to",
+          "target": {
+            "oid": "c15489501cc486cb088f7e21cd67005cbbd24384"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.3.0+-pr-imx1170-start-hacks",
+          "target": {
+            "oid": "049a82e0c865401e50b641375e91bc8a71a60c65"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.3.0+-pr-imxrt-serial-fix",
+          "target": {
+            "oid": "fba2a48a7f745366cb16631fef843d38f2890f13"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.3.0+-pr-stm32-pb-usb",
+          "target": {
+            "oid": "1c740ca859432e71a5f4d46502c88b1983dc2dd8"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.3.0+-ramtron",
+          "target": {
+            "oid": "01b6017f15b27eba3825a86100e85ac01a549840"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.3.0+-serial-fixes-testing",
+          "target": {
+            "oid": "fcf6a09517e8ec78aea32e4aa6612a179119939d"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.3.0+-v1.14",
+          "target": {
+            "oid": "de41e7feaeffaec3ce65327e9569e8fdb553ca3d"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.3.0+-v1.14.0-rc1-pr-bp-imxrt",
+          "target": {
+            "oid": "599a2ed16d2dd26c1c104d6d7677f610c328fb84"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.3.0+-v1.15-pr-bp-imxrt",
+          "target": {
+            "oid": "6fbb26eb521999844f099ac93974fdc7ccca6016"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.3.0+pr-h7-serial-probes",
+          "target": {
+            "oid": "3d46b4b466d156ce79cff39dd6b2f394cffac5a6"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.3.0+uart-txdma",
+          "target": {
+            "oid": "88d0dcbe7c53407aac1e14e9906e7884540c4fac"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.4.0+",
+          "target": {
+            "oid": "6ae751cd56f27a51ae91af8f5c5ce00c04b874cb"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-12.12.0+",
+          "target": {
+            "oid": "24138945409ac986a8459d25633377ee785342dd"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-7.22+",
+          "target": {
+            "oid": "c225d4a691ef4572839b19635a84f2d9bf07ea74"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-7.27+",
+          "target": {
+            "oid": "3d7d39ef42cf3f1b85f67118c8970f2d8bc1bfb6"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-7.28+",
+          "target": {
+            "oid": "efeeac19851b4c1af1b43184f50155ecd6d393de"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-7.28+_rt",
+          "target": {
+            "oid": "c8004c7e000603dbe9f225a887773a9fbb956fc4"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-7.29+",
+          "target": {
+            "oid": "427238133be2b0ecd068a11e886ee8fdbc31f6dc"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-7.30+",
+          "target": {
+            "oid": "52203c4ae158c94ecaa93aa3a3bbb9a82fb5eeb9"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-8.1+",
+          "target": {
+            "oid": "79a2890ed53845453b4dbc9bf95002169245576d"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-8.2",
+          "target": {
+            "oid": "b90988b09d3a1e269e811a39ca7424664d9dafb9"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-8.2+",
+          "target": {
+            "oid": "a5501cf8539968a0a9eaed906647c4119a23ea03"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-8.2-bdma+spi_bp",
+          "target": {
+            "oid": "60d1fbc2c5d5f5d3cd0db955f40f38796b1986b5"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-8.2-kinetis-set-event",
+          "target": {
+            "oid": "e48308ad338b60ded6b34a4faa85589cf970cec2"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-8.2-pr-stm327_bp",
+          "target": {
+            "oid": "c2eb55f261bce0a7077d8530552b8fc0e7b3376b"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-8.2-rs485-rx",
+          "target": {
+            "oid": "a016dea5888b71bd48f519c0f6d14782641fb66f"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-8.2-spidma",
+          "target": {
+            "oid": "67b089796505431c13e419b8798dea2d7c8b4a36"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-8.2_imxrt_usb_pll_bp",
+          "target": {
+            "oid": "b1ec2adbe63ce8e30d3d8a34060eb9442ec94c63"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-8.2_rt_debug",
+          "target": {
+            "oid": "e79d52da48e14971c890d44c9f5677447e224813"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-8.3",
+          "target": {
+            "oid": "65739a38fb6b3de886e187dfe3eed4d60a8def86"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-9.1.0+",
+          "target": {
+            "oid": "19c831f409c9d8e51e8b41e531cf658f2175a2e9"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-9.1.0+-bp-arm-stack-fix",
+          "target": {
+            "oid": "740febe30184c598257dbdd4ac7e9b349adb7e46"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-9.1.0+-bp-f7-serial-dma-fix",
+          "target": {
+            "oid": "2af743215dfd1c2d4d043f93bd02c0e8b7392b66"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-9.1.0+-bp-f7-support-netmon",
+          "target": {
+            "oid": "62dd58f26a7f97dd6ef0e6c5effad2da32fbbc2d"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-9.1.0+-pr-netmon",
+          "target": {
+            "oid": "93b2449dedbb92f667268826a69010abc513f93e"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-9.1.0+-stm32f7-serial-fixes",
+          "target": {
+            "oid": "27c3eec84c93338bfd6f8d4361d5e087a7abe534"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-master",
+          "target": {
+            "oid": "d3501db13ce0581e10ce31be5c7cbf792fee79a7"
+          }
+        },
+        {
+          "name": "px4_uavcan_bootloaders_nuttx-master",
+          "target": {
+            "oid": "54be1950ce62212b581ed842e023f58f52adf509"
+          }
+        },
+        {
+          "name": "releases/10.0",
+          "target": {
+            "oid": "d89b1920851a890e6c4c7307b085d8f39aa9d31d"
+          }
+        },
+        {
+          "name": "releases/10.1",
+          "target": {
+            "oid": "3130ff691e386934eb276587a24d1efacf3bb30b"
+          }
+        },
+        {
+          "name": "releases/10.3",
+          "target": {
+            "oid": "3fb5737958000d6e786a885af1a576e4d7bd5ada"
+          }
+        },
+        {
+          "name": "releases/11.0",
+          "target": {
+            "oid": "d32555f3e0492b8f4caeb407db55de23322724ef"
+          }
+        },
+        {
+          "name": "releases/9.0",
+          "target": {
+            "oid": "725bdfb0e8c704823669d20931fd0a824c462212"
+          }
+        },
+        {
+          "name": "releases/9.1",
+          "target": {
+            "oid": "561cbbca96a749e4d2e9ec2ea672f257dc5348aa"
+          }
+        },
+        {
+          "name": "rs485",
+          "target": {
+            "oid": "e287f763aa48a43cf5e05d2f83fde2bdce378ccb"
+          }
+        },
+        {
+          "name": "rs485-rebased",
+          "target": {
+            "oid": "6818dcc8b68c05a9d36bd392905e478a0eb9ac56"
+          }
+        },
+        {
+          "name": "socketcan-private-frames",
+          "target": {
+            "oid": "a4869edea39d418d7bddc4b03135879c1b1efd45"
+          }
+        },
+        {
+          "name": "upstream",
+          "target": {
+            "oid": "e89edd67848c4939021286ed2bd1fc5adb6cbc39"
+          }
+        },
+        {
+          "name": "wip-px4-libcpp",
+          "target": {
+            "oid": "07f2cead19c13a805f572db9d179abf3755a0697"
+          }
+        },
+        {
+          "name": "wip-sdmmc",
+          "target": {
+            "oid": "b51fa50966addf5c53de2fa22c11d00e8cf6e658"
+          }
+        },
+        {
+          "name": "workaround-timeout",
+          "target": {
+            "oid": "d5f9bd8a409c63f8180353e37a6dfa530f02d957"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "list",
+          "target": {
+            "oid": "4c08492c0f9feb573df8749101dead3959f84bea"
+          }
+        },
+        {
+          "name": "nuttx-1.0",
+          "target": {
+            "oid": "9a90482b107bf95a2befb330855650dbb1dfc0ea"
+          }
+        },
+        {
+          "name": "nuttx-1.1",
+          "target": {
+            "oid": "08199e1216555ed39ad23e6e3134de04ab2f6cfe"
+          }
+        },
+        {
+          "name": "nuttx-1.2",
+          "target": {
+            "oid": "c65865c01418c7397d776d9cfcfc2fbd9ba51c76"
+          }
+        },
+        {
+          "name": "nuttx-10.0.0",
+          "target": {
+            "oid": "9f6f05d901c72c6b65969847e02a5c2c0adfd40a"
+          }
+        },
+        {
+          "name": "nuttx-10.0.0-RC0",
+          "target": {
+            "oid": "9f6f05d901c72c6b65969847e02a5c2c0adfd40a"
+          }
+        },
+        {
+          "name": "nuttx-10.0.1",
+          "target": {
+            "oid": "d89b1920851a890e6c4c7307b085d8f39aa9d31d"
+          }
+        },
+        {
+          "name": "nuttx-10.1.0",
+          "target": {
+            "oid": "3130ff691e386934eb276587a24d1efacf3bb30b"
+          }
+        },
+        {
+          "name": "nuttx-10.2.0",
+          "target": {
+            "oid": "3fede42098e5883f336d846ac30edfe749899494"
+          }
+        },
+        {
+          "name": "nuttx-10.3.0",
+          "target": {
+            "oid": "3fb5737958000d6e786a885af1a576e4d7bd5ada"
+          }
+        },
+        {
+          "name": "nuttx-11.0.0",
+          "target": {
+            "oid": "d32555f3e0492b8f4caeb407db55de23322724ef"
+          }
+        },
+        {
+          "name": "nuttx-12.12.0",
+          "target": {
+            "oid": "54b5a8f2c3eee821f1d2b937c26bbfe9ac5edcb6"
+          }
+        },
+        {
+          "name": "nuttx-2.1",
+          "target": {
+            "oid": "eaaa4adbb61264dad3f23047b61c14cf1e3b2c5e"
+          }
+        },
+        {
+          "name": "nuttx-2.2",
+          "target": {
+            "oid": "b7a85058a415a7440e43d0cd841ac522da2c4bd4"
+          }
+        },
+        {
+          "name": "nuttx-2.3",
+          "target": {
+            "oid": "13f01b4cf3ea8ae87e55a7ccda5ee3efa2be976d"
+          }
+        },
+        {
+          "name": "nuttx-2.4",
+          "target": {
+            "oid": "0638763b62e23df7b0689b1b190f88f1a31d7a16"
+          }
+        },
+        {
+          "name": "nuttx-2.5",
+          "target": {
+            "oid": "982949fd81c80c0504e8ad82a15c9d13b882ba54"
+          }
+        },
+        {
+          "name": "nuttx-2.6",
+          "target": {
+            "oid": "1d82a44d73aa968a3299462c67df090f6bd54cad"
+          }
+        },
+        {
+          "name": "nuttx-2.7",
+          "target": {
+            "oid": "1479e0d35d10603b75d43918c4f3ec1c85e9e224"
+          }
+        },
+        {
+          "name": "nuttx-2.8",
+          "target": {
+            "oid": "e260ea2fa8ec4c5aaf92c401ec86918bef7ed75e"
+          }
+        },
+        {
+          "name": "nuttx-3.0",
+          "target": {
+            "oid": "db8aff67782dcc0d5cd5ac7b8294882e99331518"
+          }
+        },
+        {
+          "name": "nuttx-3.1",
+          "target": {
+            "oid": "27192d3a0079e3dd0e463a2c6ad9b81f51980993"
+          }
+        },
+        {
+          "name": "nuttx-3.10",
+          "target": {
+            "oid": "07475ddcaffac6ebb022fcb33fa7dfce94af156a"
+          }
+        },
+        {
+          "name": "nuttx-3.11",
+          "target": {
+            "oid": "714c61c361cd73a6611de59666ab9265afaab71a"
+          }
+        },
+        {
+          "name": "nuttx-3.12",
+          "target": {
+            "oid": "03f04075c9cb8d6ca9fbd609c04dc123ac76cf5b"
+          }
+        },
+        {
+          "name": "nuttx-3.13",
+          "target": {
+            "oid": "7730a9d058ccb83b2b8bbceaebb2df63de6b4f31"
+          }
+        },
+        {
+          "name": "nuttx-3.14",
+          "target": {
+            "oid": "770c828e4f4aaf5ac7dae79551c36fca88c7051a"
+          }
+        },
+        {
+          "name": "nuttx-3.15",
+          "target": {
+            "oid": "abcd3febfa4da25004e6dfabf155f83af58da444"
+          }
+        },
+        {
+          "name": "nuttx-3.16",
+          "target": {
+            "oid": "f31fcafe11ab64e887bf7631a766b5d63751de50"
+          }
+        },
+        {
+          "name": "nuttx-3.17",
+          "target": {
+            "oid": "4f8370983292a44201acac383fbd75436986b649"
+          }
+        },
+        {
+          "name": "nuttx-3.18",
+          "target": {
+            "oid": "5a10c4845a8f9a89bff9f6dfa91823a998c30ecf"
+          }
+        },
+        {
+          "name": "nuttx-3.19",
+          "target": {
+            "oid": "f14b4b39422f4cbed609f280dfaf9717f5a2d08e"
+          }
+        },
+        {
+          "name": "nuttx-3.2",
+          "target": {
+            "oid": "2ce5085cc8df898ca2731bb9a8cfb1fa43c21fd1"
+          }
+        },
+        {
+          "name": "nuttx-3.3",
+          "target": {
+            "oid": "14dd3e6265110b3840850483f58d1126fd2c2687"
+          }
+        },
+        {
+          "name": "nuttx-3.4",
+          "target": {
+            "oid": "a13244eeaf61a7194ac6e7dba0e7abd61d133458"
+          }
+        },
+        {
+          "name": "nuttx-3.5",
+          "target": {
+            "oid": "26a05347348c379479ff810445060c0575a852e7"
+          }
+        },
+        {
+          "name": "nuttx-3.6",
+          "target": {
+            "oid": "1fd8bd11af0bd933c911f224e00b48d3eda47d2e"
+          }
+        },
+        {
+          "name": "nuttx-3.6.1",
+          "target": {
+            "oid": "eda24c6c3a70eab9fa63b511308fa6b2fa6d2278"
+          }
+        },
+        {
+          "name": "nuttx-3.7",
+          "target": {
+            "oid": "e3035d2dff880bdeaa3ab73d1c474a720139fbe8"
+          }
+        },
+        {
+          "name": "nuttx-3.8",
+          "target": {
+            "oid": "efb733dfc4665c14ab6d7531eccaacd61d8e2499"
+          }
+        },
+        {
+          "name": "nuttx-3.9",
+          "target": {
+            "oid": "2dda17684f03e3505b60d2e8fa6ec41e523b8270"
+          }
+        },
+        {
+          "name": "nuttx-4.0",
+          "target": {
+            "oid": "db16f9ff269f96b13b141082df274b8174df1bde"
+          }
+        },
+        {
+          "name": "nuttx-4.1",
+          "target": {
+            "oid": "a87b9791d1368abd99c644a1098b7fe87cd03be4"
+          }
+        },
+        {
+          "name": "nuttx-4.10",
+          "target": {
+            "oid": "023de4390cb367737e60d5ff8b34f646d3e08bc5"
+          }
+        },
+        {
+          "name": "nuttx-4.11",
+          "target": {
+            "oid": "7e92d3550ce6f0d8d43fd07c3d84a98e1d01a72b"
+          }
+        },
+        {
+          "name": "nuttx-4.12",
+          "target": {
+            "oid": "fae958d1a1055952b3b3ba40c89ea1ec56a63ff7"
+          }
+        },
+        {
+          "name": "nuttx-4.13",
+          "target": {
+            "oid": "50f2fe304dd0d8616c2780be3ca1479ea0afe922"
+          }
+        },
+        {
+          "name": "nuttx-4.14",
+          "target": {
+            "oid": "9866fcecf488b0920ea223afd8be9c88ff43d48a"
+          }
+        },
+        {
+          "name": "nuttx-4.2",
+          "target": {
+            "oid": "1a7c3aba4817682bf002000d3516411c155bc53a"
+          }
+        },
+        {
+          "name": "nuttx-4.3",
+          "target": {
+            "oid": "fd489c69a9fb4b9b374c0b84837fa140977f77cd"
+          }
+        },
+        {
+          "name": "nuttx-4.4",
+          "target": {
+            "oid": "c520a9867cf4f7efc0a186fd099be17ef1f33c9a"
+          }
+        },
+        {
+          "name": "nuttx-4.5",
+          "target": {
+            "oid": "c6940dd0002199d233b701cc441d41738bde6297"
+          }
+        },
+        {
+          "name": "nuttx-4.6",
+          "target": {
+            "oid": "82a88526c77392212002905d850a61268ff088fc"
+          }
+        },
+        {
+          "name": "nuttx-4.7",
+          "target": {
+            "oid": "10784ad522c8016190149e2af84aac466be25abf"
+          }
+        },
+        {
+          "name": "nuttx-4.8",
+          "target": {
+            "oid": "5670bfa7c1e2fadee04ee8bcf256b48fc64a099d"
+          }
+        },
+        {
+          "name": "nuttx-4.9",
+          "target": {
+            "oid": "d9c797730cc5b394065e8b1fb742ba757e9521b4"
+          }
+        },
+        {
+          "name": "nuttx-5.0",
+          "target": {
+            "oid": "e29e0362dfe9249a359667ba339f36284de16f08"
+          }
+        },
+        {
+          "name": "nuttx-5.1",
+          "target": {
+            "oid": "ea2fde1dd9f731dd13810992f83a1df10b003e57"
+          }
+        },
+        {
+          "name": "nuttx-5.10",
+          "target": {
+            "oid": "4a77775512e5e2011fdbc430e6c6e0d7580c168b"
+          }
+        },
+        {
+          "name": "nuttx-5.11",
+          "target": {
+            "oid": "d1b6f4fc9ad5799520723fe859dcdf8f64a8e41d"
+          }
+        },
+        {
+          "name": "nuttx-5.12",
+          "target": {
+            "oid": "30f2743926df124ef91592be5f9d998eb8738a6a"
+          }
+        },
+        {
+          "name": "nuttx-5.13",
+          "target": {
+            "oid": "c5e26473f4b3ccaccd620d789ce4ea222a1efbbd"
+          }
+        },
+        {
+          "name": "nuttx-5.14",
+          "target": {
+            "oid": "0916e9563266c428d01046f448515f955ec41eeb"
+          }
+        },
+        {
+          "name": "nuttx-5.15",
+          "target": {
+            "oid": "cf70838744c6b4bc631efadf86007c3b4a812cf1"
+          }
+        },
+        {
+          "name": "nuttx-5.16",
+          "target": {
+            "oid": "5cd1b6f23263c6c6375fa61449c7d541c58476b0"
+          }
+        },
+        {
+          "name": "nuttx-5.17",
+          "target": {
+            "oid": "2ae6b793068fff6815e6f6986d7a94ee124e869e"
+          }
+        },
+        {
+          "name": "nuttx-5.18",
+          "target": {
+            "oid": "c615c62e94be0d30d1d60fd4d75eaa4590270e15"
+          }
+        },
+        {
+          "name": "nuttx-5.19",
+          "target": {
+            "oid": "6ea1e6bcebd0695396296eb8cad093fcccf1647b"
+          }
+        },
+        {
+          "name": "nuttx-5.2",
+          "target": {
+            "oid": "ac6f9752d388d95d3e2caa19456c883ad15b3bbd"
+          }
+        },
+        {
+          "name": "nuttx-5.3",
+          "target": {
+            "oid": "1879b3f0f3c276bcd65b26b3d3600ddf1cd5334f"
+          }
+        },
+        {
+          "name": "nuttx-5.4",
+          "target": {
+            "oid": "2acc43d505ae837d92cb89af5620ba53fc700ff4"
+          }
+        },
+        {
+          "name": "nuttx-5.5",
+          "target": {
+            "oid": "23ed592d4c8e7141bad47e2e2587069f0921c6b8"
+          }
+        },
+        {
+          "name": "nuttx-5.6",
+          "target": {
+            "oid": "1bf43e83322eb13b9e176cff2b46f42ef2743468"
+          }
+        },
+        {
+          "name": "nuttx-5.7",
+          "target": {
+            "oid": "f3f0d83295f80d153917fcc8dd1733cfe1fc88b1"
+          }
+        },
+        {
+          "name": "nuttx-5.8",
+          "target": {
+            "oid": "a46a349ae99103dece7456d81dcb705653dff736"
+          }
+        },
+        {
+          "name": "nuttx-5.9",
+          "target": {
+            "oid": "35647f57a89bde03290c0f0699f3208b4e06f4ff"
+          }
+        },
+        {
+          "name": "nuttx-6.0",
+          "target": {
+            "oid": "349f6aae933e92e07d1de8bb7ce1506797c6ca0b"
+          }
+        },
+        {
+          "name": "nuttx-6.1",
+          "target": {
+            "oid": "217880b47a91c193e94ef2dc16a07fbf7a68a6ff"
+          }
+        },
+        {
+          "name": "nuttx-6.10",
+          "target": {
+            "oid": "47cf84c1d499b019caa06f757d167eae381d94a4"
+          }
+        },
+        {
+          "name": "nuttx-6.11",
+          "target": {
+            "oid": "bf70e96ce1834473efe119aeb3b4349460008b5f"
+          }
+        },
+        {
+          "name": "nuttx-6.12",
+          "target": {
+            "oid": "32991cee64f81dca1e52ed7bfd8159f6d407d3f7"
+          }
+        },
+        {
+          "name": "nuttx-6.13",
+          "target": {
+            "oid": "3cf209a55d9c40b5235bb9c3894446a325eacba8"
+          }
+        },
+        {
+          "name": "nuttx-6.14",
+          "target": {
+            "oid": "0f170dc487bdd17996b70d42540f87799db202d2"
+          }
+        },
+        {
+          "name": "nuttx-6.15",
+          "target": {
+            "oid": "c9cbea94a6b14cb1e5656ed7c22e199a61a89749"
+          }
+        },
+        {
+          "name": "nuttx-6.16",
+          "target": {
+            "oid": "e07258e20382478fa283c85567dd8b73b7cf2190"
+          }
+        },
+        {
+          "name": "nuttx-6.17",
+          "target": {
+            "oid": "43ac9ef0439ef0c7e190922cf812b1f798dd6d20"
+          }
+        },
+        {
+          "name": "nuttx-6.18",
+          "target": {
+            "oid": "cabb377bb5e3b6a93477fb25a712a6b60c702673"
+          }
+        },
+        {
+          "name": "nuttx-6.19",
+          "target": {
+            "oid": "b5a56aaea8f6df45f52c27b3ed249977dbe49a63"
+          }
+        },
+        {
+          "name": "nuttx-6.2",
+          "target": {
+            "oid": "6d9804ac6de55a3e5bdb0464f2f13d85aa964942"
+          }
+        },
+        {
+          "name": "nuttx-6.20",
+          "target": {
+            "oid": "376065f4d02d450e595f8d944bfb3937552ef516"
+          }
+        },
+        {
+          "name": "nuttx-6.21",
+          "target": {
+            "oid": "d3c85f5edd8d8154821588a88e1214299eb675ae"
+          }
+        },
+        {
+          "name": "nuttx-6.22",
+          "target": {
+            "oid": "1aa5859474aa374ffced9f3062b0c386123c64ff"
+          }
+        },
+        {
+          "name": "nuttx-6.23",
+          "target": {
+            "oid": "264b1d1f2227098f7e0da8bc36381863d9062779"
+          }
+        },
+        {
+          "name": "nuttx-6.24",
+          "target": {
+            "oid": "ed79a906dc4c7d698aa0d18130671c96b9cf1726"
+          }
+        },
+        {
+          "name": "nuttx-6.25",
+          "target": {
+            "oid": "9a05ccdbbcf01e72a094130295bad31ec0e2b345"
+          }
+        },
+        {
+          "name": "nuttx-6.26",
+          "target": {
+            "oid": "6239b70352b8e68a4ff82fe66739664246c4db47"
+          }
+        },
+        {
+          "name": "nuttx-6.27",
+          "target": {
+            "oid": "35360712f59531f8182561ad54101a96b6b735c1"
+          }
+        },
+        {
+          "name": "nuttx-6.28",
+          "target": {
+            "oid": "aaf102b5c844a1e7bce38dcdc8a66956d09bd9d6"
+          }
+        },
+        {
+          "name": "nuttx-6.29",
+          "target": {
+            "oid": "8b44b8fce71b04f47a3ad0fa167f3f7fc7549adc"
+          }
+        },
+        {
+          "name": "nuttx-6.3",
+          "target": {
+            "oid": "c2052ea36404cb75ca768995b5cd1d8a8d623816"
+          }
+        },
+        {
+          "name": "nuttx-6.30",
+          "target": {
+            "oid": "5450d6405dc79e0fed3c80c38e86688f8f6cade0"
+          }
+        },
+        {
+          "name": "nuttx-6.31",
+          "target": {
+            "oid": "62edceecd4f10b477d5035d80b7b50b640d4df79"
+          }
+        },
+        {
+          "name": "nuttx-6.32",
+          "target": {
+            "oid": "604361ac6bfd92d640deeb411022590a02351e39"
+          }
+        },
+        {
+          "name": "nuttx-6.33",
+          "target": {
+            "oid": "579dc73b50a2c06c1d4d2c7d3e7564b117653469"
+          }
+        },
+        {
+          "name": "nuttx-6.4",
+          "target": {
+            "oid": "bc3633776cd9fc1ac4ab9ddd04139321d9a0fe93"
+          }
+        },
+        {
+          "name": "nuttx-6.5",
+          "target": {
+            "oid": "83c452fa5d9ad63fec99d54d6e500cb9934e4024"
+          }
+        },
+        {
+          "name": "nuttx-6.6",
+          "target": {
+            "oid": "ef2d7974c86e215c3c658e4ccc6a9606becae7d1"
+          }
+        },
+        {
+          "name": "nuttx-6.7",
+          "target": {
+            "oid": "5279eb86c7e943e465c29ec84faa1adc86a440e3"
+          }
+        },
+        {
+          "name": "nuttx-6.8",
+          "target": {
+            "oid": "5a188d52c9ec1f72b2f5a156aac4a4091458d937"
+          }
+        },
+        {
+          "name": "nuttx-6.9",
+          "target": {
+            "oid": "27751a08f49b7ca8696bc461ad24bc1adbbc60da"
+          }
+        },
+        {
+          "name": "nuttx-7.1",
+          "target": {
+            "oid": "f15a6e23308c0b12bd5e69367e545a8ba20f7501"
+          }
+        },
+        {
+          "name": "nuttx-7.10",
+          "target": {
+            "oid": "8be0822b98d98672387e874f9023a93b1a06ac1b"
+          }
+        },
+        {
+          "name": "nuttx-7.11",
+          "target": {
+            "oid": "7d0f9436d2cb3ec5423efa85362e3e178c4f9da9"
+          }
+        },
+        {
+          "name": "nuttx-7.12",
+          "target": {
+            "oid": "337798f1bec282218e48ed1c7a89b6de6423771f"
+          }
+        },
+        {
+          "name": "nuttx-7.13",
+          "target": {
+            "oid": "7bcb86a15488021e1d95939946a1a73709cde5bd"
+          }
+        },
+        {
+          "name": "nuttx-7.14",
+          "target": {
+            "oid": "eb53d0158e712d4f3c2af5573b0ed0f57ed2c203"
+          }
+        },
+        {
+          "name": "nuttx-7.15",
+          "target": {
+            "oid": "8523e17f526c3ab6a4598a058b20d0b4ffce204c"
+          }
+        },
+        {
+          "name": "nuttx-7.16",
+          "target": {
+            "oid": "692ea396e3459cb42420509081be04ce27327217"
+          }
+        },
+        {
+          "name": "nuttx-7.17",
+          "target": {
+            "oid": "899a8aa2f03082a4bc96ed0707a60e46f193551d"
+          }
+        },
+        {
+          "name": "nuttx-7.18",
+          "target": {
+            "oid": "0fa7c62bf4a5e168513ba04434cc4d075b71f45e"
+          }
+        },
+        {
+          "name": "nuttx-7.19",
+          "target": {
+            "oid": "02146758ef15b4120ab76fc9c7b54a1a0defd6d8"
+          }
+        },
+        {
+          "name": "nuttx-7.2",
+          "target": {
+            "oid": "693ccd67ce4b0a05dd72f0f884975f8b38441ba9"
+          }
+        },
+        {
+          "name": "nuttx-7.20",
+          "target": {
+            "oid": "ced2bb1d94f8ed8f02d55be9f02f7f4d49692efd"
+          }
+        },
+        {
+          "name": "nuttx-7.21",
+          "target": {
+            "oid": "ac93d4bda9c507affc6bb52b9ff60fcb2e31b711"
+          }
+        },
+        {
+          "name": "nuttx-7.22",
+          "target": {
+            "oid": "77fadbdd0d4f4559df6c81133221102cbccf92ac"
+          }
+        },
+        {
+          "name": "nuttx-7.23",
+          "target": {
+            "oid": "68020edbf37b06c6b14306d2ce533fceec706144"
+          }
+        },
+        {
+          "name": "nuttx-7.24",
+          "target": {
+            "oid": "69cc53c15c54207e9fc355a9bea575b91be07de0"
+          }
+        },
+        {
+          "name": "nuttx-7.25",
+          "target": {
+            "oid": "0eb9a05b9ea1a426330be21016b70a34a234f4ec"
+          }
+        },
+        {
+          "name": "nuttx-7.26",
+          "target": {
+            "oid": "9479ad54f94dda73a236089607f70ffe083907e3"
+          }
+        },
+        {
+          "name": "nuttx-7.27",
+          "target": {
+            "oid": "052ff5ee84589ae8cd3fbd96f81bc0cc033d8edc"
+          }
+        },
+        {
+          "name": "nuttx-7.28",
+          "target": {
+            "oid": "b35a140636219256e74967bdb40b516bb2375944"
+          }
+        },
+        {
+          "name": "nuttx-7.29",
+          "target": {
+            "oid": "101f3bddecb70cfb8dc78c5b4fad98f3480ae399"
+          }
+        },
+        {
+          "name": "nuttx-7.3",
+          "target": {
+            "oid": "350fa87fea6df20a7c470330d88222cee8cd6df0"
+          }
+        },
+        {
+          "name": "nuttx-7.30",
+          "target": {
+            "oid": "52203c4ae158c94ecaa93aa3a3bbb9a82fb5eeb9"
+          }
+        },
+        {
+          "name": "nuttx-7.31",
+          "target": {
+            "oid": "064543dfd0ea11d2052a919819de5b5c2e417140"
+          }
+        },
+        {
+          "name": "nuttx-7.4",
+          "target": {
+            "oid": "eab47a056678c7a91594e5db0fd5a8e0678dcba7"
+          }
+        },
+        {
+          "name": "nuttx-7.5",
+          "target": {
+            "oid": "ec010372c5f926e3128b1880f3bc55c66ee5766a"
+          }
+        },
+        {
+          "name": "nuttx-7.6",
+          "target": {
+            "oid": "9333feeea55224c28d9132058fc5d905d5d4de14"
+          }
+        },
+        {
+          "name": "nuttx-7.7",
+          "target": {
+            "oid": "d7f7cfc44c9e30d3f8adaedcc8c28bba756fba11"
+          }
+        },
+        {
+          "name": "nuttx-7.8",
+          "target": {
+            "oid": "fb796f6b9f9683d2a00b20dbab91cf3e8b40a5af"
+          }
+        },
+        {
+          "name": "nuttx-7.9",
+          "target": {
+            "oid": "6b283c303c36974452fa9e7a4ddb18e1f9250019"
+          }
+        },
+        {
+          "name": "nuttx-8.1",
+          "target": {
+            "oid": "a9c55d40aba92bdf84253b57c07005ee29ea1186"
+          }
+        },
+        {
+          "name": "nuttx-8.2",
+          "target": {
+            "oid": "66401c8960c5211ded41ae4f60bfb1746a84bd50"
+          }
+        },
+        {
+          "name": "nuttx-9.0.0",
+          "target": {
+            "oid": "725bdfb0e8c704823669d20931fd0a824c462212"
+          }
+        },
+        {
+          "name": "nuttx-9.1.0",
+          "target": {
+            "oid": "e4e4cce6962430e2b07336d2c564b14298995661"
+          }
+        },
+        {
+          "name": "nuttx-9.1.0-15139-g1c488eb864",
+          "target": {
+            "oid": "38b71817b96eec5405d08536cafde0dfee06a904"
+          }
+        },
+        {
+          "name": "nuttx-9.1.1",
+          "target": {
+            "oid": "561cbbca96a749e4d2e9ec2ea672f257dc5348aa"
+          }
+        },
+        {
+          "name": "upstream_7.18+",
+          "target": {
+            "oid": "8b81cf5c7ece0c228eaaea3e9d8e667fc4d21a06"
+          }
+        },
+        {
+          "name": "upstream_7.22+",
+          "target": {
+            "oid": "3647ace55958c094cfe93f07092d308a768f5ca3"
+          }
+        }
+      ],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "NuttX-apps",
+      "source": "PX4/NuttX-apps",
+      "source_url": "https://github.com/PX4/NuttX-apps",
+      "fork": "ankelkoss/NuttX-apps",
+      "fork_url": "https://github.com/ankelkoss/NuttX-apps",
+      "category": "Submodules PX4",
+      "description_ru": "NuttX-apps (форк PX4): приложения NuttX; submodule PULSAR_PX4.",
+      "license": "Apache-2.0",
+      "archived_upstream": false,
+      "default_branch": "px4_firmware_nuttx-10.3.0+",
+      "default_commit": "e37940d8535f603a16b8f6f21c21edaf584218aa",
+      "upstream_branches": [
+        {
+          "name": "dependabot/github_actions/actions/checkout-4",
+          "target": {
+            "oid": "d23b2593106846e0e5c35dfd7b59ead648dca9fc"
+          }
+        },
+        {
+          "name": "master",
+          "target": {
+            "oid": "289ae14d09d8a894e93d6466bccfd7f71dd3bb1d"
+          }
+        },
+        {
+          "name": "master_nxp_drone_boards",
+          "target": {
+            "oid": "960a92c652afc3c3c6deec63af3e7ca659db81d6"
+          }
+        },
+        {
+          "name": "nuttx-next",
+          "target": {
+            "oid": "909eff540d8004371d5838b9c0764cc753d665cf"
+          }
+        },
+        {
+          "name": "nuttx-next-bp-rejected-netmon",
+          "target": {
+            "oid": "af732cdf24d81cfbb51f7ef6189a83c2687df7c2"
+          }
+        },
+        {
+          "name": "pr-10.4-test",
+          "target": {
+            "oid": "a489381b49835ecba6f3b873b5071d882a18152f"
+          }
+        },
+        {
+          "name": "pr-backport-can-changes",
+          "target": {
+            "oid": "b7078bb0721a29e2634b593db8ce0bfa17998700"
+          }
+        },
+        {
+          "name": "pr-cmake",
+          "target": {
+            "oid": "0907ecde3228aff4b2605a50adcf44d4a90a9055"
+          }
+        },
+        {
+          "name": "pr-cmake_master",
+          "target": {
+            "oid": "24bbb30aa821a153ffcd078323c929006779a7eb"
+          }
+        },
+        {
+          "name": "pr-microros",
+          "target": {
+            "oid": "1040665505c6892f8a6e4ec20a5b4397c7b21ce0"
+          }
+        },
+        {
+          "name": "pr-px4_firmware_nuttx-8.2_socketcan",
+          "target": {
+            "oid": "1d80b3494f8ce3a9f094f5bc681f01e70793a78a"
+          }
+        },
+        {
+          "name": "px4-master_auto_rebase",
+          "target": {
+            "oid": "4898f0ab78af5255fb367e284615580bbcda651d"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.0.0+",
+          "target": {
+            "oid": "979e27408fa90a3c3d6432190c8f65cc80c3e6b6"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.0.0+-bp-rejected-netmon",
+          "target": {
+            "oid": "af732cdf24d81cfbb51f7ef6189a83c2687df7c2"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.0.0+-pr-bp-dhcpc-fix",
+          "target": {
+            "oid": "1260ce792cae5e93272daa37b5a684bf3d3d7362"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.1.0+",
+          "target": {
+            "oid": "6d9010f47e7b00d9d86bbdd4630c78cd8d57ba35"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.1.0+-pr-bp-mkfatfs-fix",
+          "target": {
+            "oid": "d534398fa0995a8120de59531e9834783011b5e2"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.1.0+-pr-mkfat-use-boardioctl",
+          "target": {
+            "oid": "fbb6531d89a8396d75482b652e0b0a3de734fbe5"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.1.0+-pr-mkfat-usedmamemory",
+          "target": {
+            "oid": "e51188b13ac75cb984e65f304e4a395dd485e159"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.1.0+-pr-otest-add-priority-retoration-test",
+          "target": {
+            "oid": "cc159bc04fdfc2b02fbde27c0dd90e7067ec8c91"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.1.0+-upstream",
+          "target": {
+            "oid": "0d06c1cb836e597d5c54728963e6f412b21775ff"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.3.0+",
+          "target": {
+            "oid": "e37940d8535f603a16b8f6f21c21edaf584218aa"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.3.0+-netinit-sd",
+          "target": {
+            "oid": "70477dff464acd3983ad5a4b0742014f029dec5e"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-10.4.0+",
+          "target": {
+            "oid": "a489381b49835ecba6f3b873b5071d882a18152f"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-12.12.0+",
+          "target": {
+            "oid": "4319b404bcfd5df1d363cb6456ed6e8977199b67"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-7.22+",
+          "target": {
+            "oid": "d19cc40bdca5416a0891798f4b13bfa14f07abeb"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-7.27+",
+          "target": {
+            "oid": "6fb399fd65aacd8399ea1d11e397fda37ac01cde"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-7.28+",
+          "target": {
+            "oid": "7db2a352fb19438bb966e419c61e55092056d385"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-7.28++",
+          "target": {
+            "oid": "e54c456c5d6bbf52afb1503968486860c17942bc"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-7.28+_rt",
+          "target": {
+            "oid": "2eaf2e0ff8cfed1f5b113d303d35ba47a40513ae"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-7.29+",
+          "target": {
+            "oid": "13eeff0ec3f23d84fabf1e9fe216846957ad15cf"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-7.29+_bp_spitool",
+          "target": {
+            "oid": "27d4ee0d12d2db32925b6c38b9e32eb5d6f1d69d"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-7.30+",
+          "target": {
+            "oid": "ce071a49d18a8018951b8f66021d6603c94165ed"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-8.1+",
+          "target": {
+            "oid": "91276ba94eba636aaadd42088a1c020c05685c72"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-8.1+_h7",
+          "target": {
+            "oid": "3e4db5cb40e5d7b11ec9c756a1709c821d6322ba"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-8.2",
+          "target": {
+            "oid": "95e105548a2037f42bf2f13b214ae083b921ff03"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-8.2+",
+          "target": {
+            "oid": "9f1aa3c3dc8c9542d42bb66812b0c172c524b0c3"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-8.3",
+          "target": {
+            "oid": "7cb5bc3b76d2c49795fc2663d6dfaf8d78e1b34b"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-9.1.0+",
+          "target": {
+            "oid": "3edfb4a3acc0d01838d01367c2f5f7da9b1db57f"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-9.1.0+-bp-rejected-netmon",
+          "target": {
+            "oid": "761b0668e5a7f0da3957e3ed11d5af5179e32b22"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-9.1.0+-pr-netmon",
+          "target": {
+            "oid": "f3ce2b64242bd93a94d0381ee1d543526ba694c0"
+          }
+        },
+        {
+          "name": "px4_firmware_nuttx-master",
+          "target": {
+            "oid": "b52aed887817a3a6374742e9d5d6298ebe300b08"
+          }
+        },
+        {
+          "name": "releases/10.3",
+          "target": {
+            "oid": "10c75df01cfb65d3d865313ebc03af6aec8505e5"
+          }
+        },
+        {
+          "name": "releases/11.0",
+          "target": {
+            "oid": "8b43f9f9ca30f44c1cccae9a9078d5d45b776d35"
+          }
+        },
+        {
+          "name": "upstream",
+          "target": {
+            "oid": "3367bde8fe98ff040c04e2a7c20edfd47adb6d5d"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "nuttx-10.0.0",
+          "target": {
+            "oid": "fcdaba9254efc355ecad812a01d8f3f774122954"
+          }
+        },
+        {
+          "name": "nuttx-10.0.0-RC0",
+          "target": {
+            "oid": "fcdaba9254efc355ecad812a01d8f3f774122954"
+          }
+        },
+        {
+          "name": "nuttx-10.0.1",
+          "target": {
+            "oid": "fcdaba9254efc355ecad812a01d8f3f774122954"
+          }
+        },
+        {
+          "name": "nuttx-10.1.0",
+          "target": {
+            "oid": "4348d91d1356335483089c3865282d80f13bedcd"
+          }
+        },
+        {
+          "name": "nuttx-10.3.0",
+          "target": {
+            "oid": "10c75df01cfb65d3d865313ebc03af6aec8505e5"
+          }
+        },
+        {
+          "name": "nuttx-11.0.0",
+          "target": {
+            "oid": "8b43f9f9ca30f44c1cccae9a9078d5d45b776d35"
+          }
+        },
+        {
+          "name": "nuttx-5.19",
+          "target": {
+            "oid": "978bb750bf6dc3d2686b20c7ba09a52c7f9394ac"
+          }
+        },
+        {
+          "name": "nuttx-6.0",
+          "target": {
+            "oid": "35ff9cc3dd71685909ad438af3f9fac60f93b3f1"
+          }
+        },
+        {
+          "name": "nuttx-6.1",
+          "target": {
+            "oid": "786c94ef9ce81ecd7a8596da171c372d986be30b"
+          }
+        },
+        {
+          "name": "nuttx-6.10",
+          "target": {
+            "oid": "b9c6b30f83dec390e606ca7172baf107f12db984"
+          }
+        },
+        {
+          "name": "nuttx-6.11",
+          "target": {
+            "oid": "514525e3fe2ffd2cd71efa59747c7cbea611ea73"
+          }
+        },
+        {
+          "name": "nuttx-6.12",
+          "target": {
+            "oid": "a8628e93978e8d2550375ade8cd2d7ebc439fd8b"
+          }
+        },
+        {
+          "name": "nuttx-6.13",
+          "target": {
+            "oid": "0e25792d16c5915e7da5b68d572ab5d4c5d9fe44"
+          }
+        },
+        {
+          "name": "nuttx-6.14",
+          "target": {
+            "oid": "ac307ce7fb5cfe5309e20328b91ab1b528ef80ad"
+          }
+        },
+        {
+          "name": "nuttx-6.15",
+          "target": {
+            "oid": "8dfdb061cf2e9ce787daf2d73afbbc4b8bda183b"
+          }
+        },
+        {
+          "name": "nuttx-6.16",
+          "target": {
+            "oid": "b10e90e4f65d7d5c0335957944bc28dece638c73"
+          }
+        },
+        {
+          "name": "nuttx-6.17",
+          "target": {
+            "oid": "564b45fb82852c0b336e75faa4ba06376975d2fd"
+          }
+        },
+        {
+          "name": "nuttx-6.18",
+          "target": {
+            "oid": "fcc07454f10c79e3f3a8cfb4bec018c6d154acbc"
+          }
+        },
+        {
+          "name": "nuttx-6.19",
+          "target": {
+            "oid": "23c742b882f91fdc75bf2bc4c3a333009b5753fb"
+          }
+        },
+        {
+          "name": "nuttx-6.2",
+          "target": {
+            "oid": "6e38a22820d3fd5f750011876a093f260867968c"
+          }
+        },
+        {
+          "name": "nuttx-6.20",
+          "target": {
+            "oid": "3d935c341caa52dbc1ba6b228e3252d5445d3bdb"
+          }
+        },
+        {
+          "name": "nuttx-6.21",
+          "target": {
+            "oid": "6670d6da33c8be68a5da223158fa2c086685e15c"
+          }
+        },
+        {
+          "name": "nuttx-6.22",
+          "target": {
+            "oid": "5aff42304b88b9fa6a6a1b7f5aab5cac0c9f5926"
+          }
+        },
+        {
+          "name": "nuttx-6.23",
+          "target": {
+            "oid": "81348a381b36c485ea71b33227c59cc16718810b"
+          }
+        },
+        {
+          "name": "nuttx-6.24",
+          "target": {
+            "oid": "47f9ba61fdac5b381368de451bd69667333750de"
+          }
+        },
+        {
+          "name": "nuttx-6.25",
+          "target": {
+            "oid": "bea0deec231f75fcff3f60ad7b1cc2978a85153e"
+          }
+        },
+        {
+          "name": "nuttx-6.26",
+          "target": {
+            "oid": "6a34c24c0c6c9eae2881ba501be776a352986831"
+          }
+        },
+        {
+          "name": "nuttx-6.27",
+          "target": {
+            "oid": "94824f3e1251a3718279d553d5d47a727610799c"
+          }
+        },
+        {
+          "name": "nuttx-6.28",
+          "target": {
+            "oid": "1ac7315ca603a85622e2fea19dcc073e35647ffc"
+          }
+        },
+        {
+          "name": "nuttx-6.29",
+          "target": {
+            "oid": "09a7da9c18527800e10f8f180970fcfccf1bc447"
+          }
+        },
+        {
+          "name": "nuttx-6.3",
+          "target": {
+            "oid": "47a396143e1723eb60ad34591e6cb8bed23e82a4"
+          }
+        },
+        {
+          "name": "nuttx-6.30",
+          "target": {
+            "oid": "98a8baeaf204fdc43604e4f5a6cfd49b3d0dd90f"
+          }
+        },
+        {
+          "name": "nuttx-6.31",
+          "target": {
+            "oid": "b6e3ef8e839f9a051a5b217b1b2074a09c1b2783"
+          }
+        },
+        {
+          "name": "nuttx-6.32",
+          "target": {
+            "oid": "a55aa436b30af120fc35a77ee8f373fe15e56aa7"
+          }
+        },
+        {
+          "name": "nuttx-6.33",
+          "target": {
+            "oid": "8ae78589291007717e8c6149a1d0e3c3f8c9d747"
+          }
+        },
+        {
+          "name": "nuttx-6.4",
+          "target": {
+            "oid": "d67c58120aa7495eda07925499fcf0b702df35d7"
+          }
+        },
+        {
+          "name": "nuttx-6.5",
+          "target": {
+            "oid": "87158083f25c6450890394f6911addf185842d58"
+          }
+        },
+        {
+          "name": "nuttx-6.6",
+          "target": {
+            "oid": "50acd0e2e54b633e606e90a2011f337eb1d552f7"
+          }
+        },
+        {
+          "name": "nuttx-6.7",
+          "target": {
+            "oid": "a5ac1ebcc6ef5d5c3549be39fb999b48277855d3"
+          }
+        },
+        {
+          "name": "nuttx-6.8",
+          "target": {
+            "oid": "bf81d60a628fe25fd931da71ee3f51fb9daa333c"
+          }
+        },
+        {
+          "name": "nuttx-6.9",
+          "target": {
+            "oid": "50f7b06bfe3f384dff6abfc13eba49d89447e4cb"
+          }
+        },
+        {
+          "name": "nuttx-7.1",
+          "target": {
+            "oid": "36908413ac934276894b2a6e431633afaf6c4548"
+          }
+        },
+        {
+          "name": "nuttx-7.10",
+          "target": {
+            "oid": "aa471f58c629f1c01fbccc3d4ce6c340885f91d8"
+          }
+        },
+        {
+          "name": "nuttx-7.11",
+          "target": {
+            "oid": "54235ebb8dff78eb2415d9c4df02f96605c5d852"
+          }
+        },
+        {
+          "name": "nuttx-7.12",
+          "target": {
+            "oid": "658165cdd53c564f4cb2e7d71b973df58cc3195d"
+          }
+        },
+        {
+          "name": "nuttx-7.13",
+          "target": {
+            "oid": "652853c7d11fb1b3f5461e4f75241b828e8204f8"
+          }
+        },
+        {
+          "name": "nuttx-7.14",
+          "target": {
+            "oid": "665b01c7621168852b95b46a375502f61d5cbe30"
+          }
+        },
+        {
+          "name": "nuttx-7.15",
+          "target": {
+            "oid": "3eba860864e4ce9c95e4eaf2df17686466cb0bbe"
+          }
+        },
+        {
+          "name": "nuttx-7.16",
+          "target": {
+            "oid": "7fff9a000ae99030a35b5e512c99c7ac3569538e"
+          }
+        },
+        {
+          "name": "nuttx-7.17",
+          "target": {
+            "oid": "d43a20daca0827efd2f329a3b2c9c6d6f2d7ecc6"
+          }
+        },
+        {
+          "name": "nuttx-7.18",
+          "target": {
+            "oid": "e5cc2bb63e96dd0924a40aba247fbbafb2b37398"
+          }
+        },
+        {
+          "name": "nuttx-7.19",
+          "target": {
+            "oid": "5291d3e9bcdb7b1a92e0682e6e2d5754e9ba08f9"
+          }
+        },
+        {
+          "name": "nuttx-7.2",
+          "target": {
+            "oid": "f188c4855e45234bf0ad4a6e40ad6e7e4e0772c3"
+          }
+        },
+        {
+          "name": "nuttx-7.20",
+          "target": {
+            "oid": "764f1df969602f4f56e9ad507564bbf6fb83a3d8"
+          }
+        },
+        {
+          "name": "nuttx-7.21",
+          "target": {
+            "oid": "f3dc5bea136e39134d3961f27101da423052356b"
+          }
+        },
+        {
+          "name": "nuttx-7.22",
+          "target": {
+            "oid": "b071ec92279a57fc3b6b0b9ab92355d01e7f0c5d"
+          }
+        },
+        {
+          "name": "nuttx-7.23",
+          "target": {
+            "oid": "f866d845e63724c1adebe9c48efc69a8cb33ca69"
+          }
+        },
+        {
+          "name": "nuttx-7.24",
+          "target": {
+            "oid": "0b3ce51a0ed61da3048d8611a70d7280132ae513"
+          }
+        },
+        {
+          "name": "nuttx-7.25",
+          "target": {
+            "oid": "9d4b9e8a6747d76acb53ca2ee93a95ec84f79001"
+          }
+        },
+        {
+          "name": "nuttx-7.26",
+          "target": {
+            "oid": "aeefb8a1147574bbcec07f36786dcde7c0760eba"
+          }
+        },
+        {
+          "name": "nuttx-7.27",
+          "target": {
+            "oid": "b52aed887817a3a6374742e9d5d6298ebe300b08"
+          }
+        },
+        {
+          "name": "nuttx-7.28",
+          "target": {
+            "oid": "6fb399fd65aacd8399ea1d11e397fda37ac01cde"
+          }
+        },
+        {
+          "name": "nuttx-7.29",
+          "target": {
+            "oid": "13eeff0ec3f23d84fabf1e9fe216846957ad15cf"
+          }
+        },
+        {
+          "name": "nuttx-7.3",
+          "target": {
+            "oid": "6348f1c79a14262fdc48342834f05b46a237f422"
+          }
+        },
+        {
+          "name": "nuttx-7.30",
+          "target": {
+            "oid": "ce071a49d18a8018951b8f66021d6603c94165ed"
+          }
+        },
+        {
+          "name": "nuttx-7.31",
+          "target": {
+            "oid": "78ee91b72537362d8fae3299641ad03dfc35f2e3"
+          }
+        },
+        {
+          "name": "nuttx-7.4",
+          "target": {
+            "oid": "b90eb1a7607f0b48379a22ee398b039e8a67c4ca"
+          }
+        },
+        {
+          "name": "nuttx-7.5",
+          "target": {
+            "oid": "ebee499d6bd5b48d59c39330cffa09dd460c1e85"
+          }
+        },
+        {
+          "name": "nuttx-7.6",
+          "target": {
+            "oid": "c388ad3d7691f4d9aa58f1e8deeb4a8110511f60"
+          }
+        },
+        {
+          "name": "nuttx-7.7",
+          "target": {
+            "oid": "c4cc30bafdd4c5ce26d8e1d4d2eccc51abcfcb77"
+          }
+        },
+        {
+          "name": "nuttx-7.8",
+          "target": {
+            "oid": "5e801986c79c499c19babe09a62f4a0700dfc416"
+          }
+        },
+        {
+          "name": "nuttx-7.9",
+          "target": {
+            "oid": "a6653611976d4e0f195dd8acfa42f3314c6870d3"
+          }
+        },
+        {
+          "name": "nuttx-8.1",
+          "target": {
+            "oid": "64bf39fd7101fafc0dcf95518d5f213e62ff0f3e"
+          }
+        },
+        {
+          "name": "nuttx-8.2",
+          "target": {
+            "oid": "91b6ad6a0d00ac107088b18588cd54d40e3cb796"
+          }
+        },
+        {
+          "name": "nuttx-9.0.0",
+          "target": {
+            "oid": "9d4872780f095d7af7414501ccf34ea23d4d565b"
+          }
+        },
+        {
+          "name": "nuttx-9.1.0",
+          "target": {
+            "oid": "4fac1c185c01adfa84f04618af9be7b9c4b884f5"
+          }
+        },
+        {
+          "name": "nuttx-9.1.1",
+          "target": {
+            "oid": "4fac1c185c01adfa84f04618af9be7b9c4b884f5"
+          }
+        },
+        {
+          "name": "upstream_7.18+",
+          "target": {
+            "oid": "bfec325aded112dbad1194494e53c11ef4713ae3"
+          }
+        },
+        {
+          "name": "upstream_7.22+",
+          "target": {
+            "oid": "7e2f17db4e770e65ee39b1a964cf4644720d976c"
+          }
+        }
+      ],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "dspal",
+      "source": "ATLFlight/dspal",
+      "source_url": "https://github.com/ATLFlight/dspal",
+      "fork": "ankelkoss/dspal",
+      "fork_url": "https://github.com/ankelkoss/dspal",
+      "category": "Submodules PX4",
+      "description_ru": "dspal: слой абстракции DSP Qualcomm Snapdragon; submodule PULSAR_PX4.",
+      "license": "NOASSERTION",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "0322a4e345e48ea28cb1cee14a33033cdaf0b16a",
+      "upstream_branches": [
+        {
+          "name": "PR_DSPAL_v1.1",
+          "target": {
+            "oid": "4dda8b4027513585e16decfa98be19e4025fa247"
+          }
+        },
+        {
+          "name": "PR_pwm_demo_flight_merged",
+          "target": {
+            "oid": "45561d992758d0a232e524633991a4b8687a2e3c"
+          }
+        },
+        {
+          "name": "PR_termios_support_2",
+          "target": {
+            "oid": "359f6f937d595822ad486dad2eb9690ace44b249"
+          }
+        },
+        {
+          "name": "excelsior_master",
+          "target": {
+            "oid": "471ca7dfc9c000d29043f1829489731257543f13"
+          }
+        },
+        {
+          "name": "fix/gpio_interrupts",
+          "target": {
+            "oid": "1235be1d259e38bd3230bcb2bba4893dc87d5eb7"
+          }
+        },
+        {
+          "name": "master",
+          "target": {
+            "oid": "0322a4e345e48ea28cb1cee14a33033cdaf0b16a"
+          }
+        },
+        {
+          "name": "old_examples",
+          "target": {
+            "oid": "d387f903ad85fd3f716a0c2023e0e79cd2493094"
+          }
+        },
+        {
+          "name": "origin/pwm_demo_flight_merged",
+          "target": {
+            "oid": "9c1c319a38843426931e97054073f6a54789ebdb"
+          }
+        },
+        {
+          "name": "pwm_DSPAL_api",
+          "target": {
+            "oid": "f85ffe6af802083f17d1821baf00866881f3452a"
+          }
+        },
+        {
+          "name": "pwm_demo_flight_merged",
+          "target": {
+            "oid": "181c0a0f18a8f3972dec9f80e7a31b7466165435"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "pre_pr_before_cleanup",
+          "target": {
+            "oid": "02d8c6774f093712dff5327ae15f61ce3c54d740"
+          }
+        }
+      ],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "PX4-FlightGear-Bridge",
+      "source": "PX4/PX4-FlightGear-Bridge",
+      "source_url": "https://github.com/PX4/PX4-FlightGear-Bridge",
+      "fork": "ankelkoss/PX4-FlightGear-Bridge",
+      "fork_url": "https://github.com/ankelkoss/PX4-FlightGear-Bridge",
+      "category": "Submodules PX4",
+      "description_ru": "PX4-FlightGear-Bridge: мост симулятора FlightGear; submodule PULSAR_PX4.",
+      "license": "BSD-3-Clause",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "f47ce7b5fbbb3aa43d33d2be1f6cd3746b13d5bf",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "f47ce7b5fbbb3aa43d33d2be1f6cd3746b13d5bf"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "source_current_name": null,
       "releases": []
     }
   ],
   "upstream_issues_export": "upstream-issues/index.json",
-  "additional_generated_at": "2026-12-05T15:14:44.330632+00:00"
+  "additional_generated_at": "2026-12-07T08:41:09.944363+00:00"
 }

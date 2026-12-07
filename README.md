@@ -240,9 +240,7 @@
 <!-- extra:start -->
 ## Дополнение 2026-12-05
 
-Повторный аудит показал, что для 3D-проекта нужны ещё зависимости и работы авторов, которых не было среди первых 69 форков. Добавлено форков: 20 (все ветки и теги; связь parent/source, refs и SHA проверены: пропусков 0, расхождений 0). Они перечислены в `additional_repositories` файла [archive-index.json](archive-index.json).
-
-Форков в очереди из-за ограничения GitHub на создание форков: 23 — `jianhengLiu/rviz_fps_plugin`, `ntu-aris/viral_eval`, `pitzer/SiftGPU`, `g-truc/glm`, `NVIDIA/cub`, `rmbrualla/pycolmap`, `liruilong940607/tensorf`, `liruilong940607/barf`, `liruilong940607/tineuvox`, `liruilong940607/kplanes`, `mavlink/c_library_v2`, `PX4/uavcan`, `PX4/jMAVSim`, `PX4/sitl_gazebo`, `PX4/Matrix`, `PX4/ecl`, `PX4/cmake_hexagon`, `PX4/GpsDrivers`, `PX4/micro-CDR`, `PX4/NuttX`, `PX4/NuttX-apps`, `ATLFlight/dspal`, `PX4/PX4-FlightGear-Bridge`.
+Повторный аудит показал, что для 3D-проекта нужны ещё зависимости и работы авторов, которых не было среди первых 69 форков. Добавлено форков: 43 (все ветки и теги; связь parent/source, refs и SHA проверены: пропусков 0, расхождений 0). Они перечислены в `additional_repositories` файла [archive-index.json](archive-index.json).
 
 ### Драйверы Livox
 
@@ -303,6 +301,39 @@
 | Проект | Назначение | Оригинал | Форк | Лицензия | Ветки / теги |
 |---|---|---|---|---|---:|
 | rviz_map_plugin | RViz-плагин отображения карт и сеток; зависимость авторских мэпперов M2Mapping. | [original](https://github.com/jianhengLiu/rviz_map_plugin) | [archive](https://github.com/ankelkoss/rviz_map_plugin) | не указана | 1 / 0 |
+| rviz_fps_plugin | RViz-плагин камеры от первого лица для осмотра 3D-карт. | [original](https://github.com/jianhengLiu/rviz_fps_plugin) | [archive](https://github.com/ankelkoss/rviz_fps_plugin) | не указана | 4 / 0 |
+| viral_eval | Скрипты оценки траекторий датасета VIRAL (NTU); используется в проектах LiDAR-визуальной одометрии. | [original](https://github.com/ntu-aris/viral_eval) | [archive](https://github.com/ankelkoss/viral_eval) | не указана | 1 / 0 |
+
+### Submodules
+
+| Проект | Назначение | Оригинал | Форк | Лицензия | Ветки / теги |
+|---|---|---|---|---|---:|
+| SiftGPU | SiftGPU: SIFT на GPU; submodule Global-LVBA (upstream в архиве у автора). | [original](https://github.com/pitzer/SiftGPU) | [archive](https://github.com/ankelkoss/SiftGPU) | NOASSERTION (архив upstream) | 1 / 0 |
+| glm | GLM: математическая библиотека для графики; submodule gsplat. | [original](https://github.com/g-truc/glm) | [archive](https://github.com/ankelkoss/glm) | NOASSERTION | 17 / 69 |
+| cub | NVIDIA CUB: примитивы CUDA; submodule kaolin (upstream в архиве у NVIDIA). | [original](https://github.com/NVIDIA/cub) | [archive](https://github.com/ankelkoss/cub) | BSD-3-Clause (архив upstream) | 15 / 85 |
+| pycolmap | pycolmap (rmbrualla): чтение COLMAP-проектов; submodule nerfacc. | [original](https://github.com/rmbrualla/pycolmap) | [archive](https://github.com/ankelkoss/pycolmap) | MIT | 1 / 0 |
+| tensorf | TensoRF для бенчмарков nerfacc; submodule nerfacc. | [original](https://github.com/liruilong940607/tensorf) | [archive](https://github.com/ankelkoss/tensorf) | MIT | 2 / 0 |
+| barf | BARF для бенчмарков nerfacc; submodule nerfacc. | [original](https://github.com/liruilong940607/barf) | [archive](https://github.com/ankelkoss/barf) | MIT | 2 / 0 |
+| tineuvox | TiNeuVox для бенчмарков nerfacc; submodule nerfacc. | [original](https://github.com/liruilong940607/tineuvox) | [archive](https://github.com/ankelkoss/tineuvox) | Apache-2.0 | 2 / 0 |
+| kplanes | K-Planes для бенчмарков nerfacc; submodule nerfacc. | [original](https://github.com/liruilong940607/kplanes) | [archive](https://github.com/ankelkoss/kplanes) | NOASSERTION | 2 / 0 |
+
+### Submodules PX4
+
+| Проект | Назначение | Оригинал | Форк | Лицензия | Ветки / теги |
+|---|---|---|---|---|---:|
+| c_library_v2 | MAVLink C library v2: протокол связи автопилота; submodule PULSAR_PX4. | [original](https://github.com/mavlink/c_library_v2) | [archive](https://github.com/ankelkoss/c_library_v2) | не указана | 3 / 0 |
+| uavcan | libuavcan: UAVCAN для PX4; submodule PULSAR_PX4. | [original](https://github.com/PX4/uavcan) | [archive](https://github.com/ankelkoss/uavcan) | MIT | 5 / 0 |
+| jMAVSim | jMAVSim: симулятор мультикоптера PX4; submodule PULSAR_PX4. | [original](https://github.com/PX4/jMAVSim) | [archive](https://github.com/ankelkoss/jMAVSim) | BSD-3-Clause | 7 / 0 |
+| sitl_gazebo | sitl_gazebo: плагины Gazebo для PX4 SITL; submodule PULSAR_PX4. | [original](https://github.com/PX4/sitl_gazebo) | [archive](https://github.com/ankelkoss/sitl_gazebo) | не указана | 51 / 0 |
+| Matrix | PX4 Matrix: шаблонная библиотека линейной алгебры (архивирована upstream); submodule PULSAR_PX4. | [original](https://github.com/PX4/Matrix) | [archive](https://github.com/ankelkoss/Matrix) | BSD-3-Clause (архив upstream) | 14 / 3 |
+| ecl | PX4 ECL: библиотека оценки состояния EKF (архивирована upstream); submodule PULSAR_PX4. | [original](https://github.com/PX4/ecl) | [archive](https://github.com/ankelkoss/ecl) | BSD-3-Clause (архив upstream) | 54 / 4 |
+| cmake_hexagon | cmake_hexagon: сборка под Qualcomm Hexagon; submodule PULSAR_PX4. | [original](https://github.com/PX4/cmake_hexagon) | [archive](https://github.com/ankelkoss/cmake_hexagon) | не указана | 16 / 0 |
+| GpsDrivers | GpsDrivers: драйверы GPS PX4; submodule PULSAR_PX4. | [original](https://github.com/PX4/GpsDrivers) | [archive](https://github.com/ankelkoss/GpsDrivers) | BSD-3-Clause | 36 / 0 |
+| micro-CDR | Micro-CDR: сериализация микро-XRCE; submodule PULSAR_PX4. | [original](https://github.com/PX4/micro-CDR) | [archive](https://github.com/ankelkoss/micro-CDR) | Apache-2.0 | 3 / 4 |
+| NuttX | NuttX (форк PX4): RTOS прошивки PX4; submodule PULSAR_PX4. | [original](https://github.com/PX4/NuttX) | [archive](https://github.com/ankelkoss/NuttX) | Apache-2.0 | 136 / 149 |
+| NuttX-apps | NuttX-apps (форк PX4): приложения NuttX; submodule PULSAR_PX4. | [original](https://github.com/PX4/NuttX-apps) | [archive](https://github.com/ankelkoss/NuttX-apps) | Apache-2.0 | 45 / 79 |
+| dspal | dspal: слой абстракции DSP Qualcomm Snapdragon; submodule PULSAR_PX4. | [original](https://github.com/ATLFlight/dspal) | [archive](https://github.com/ankelkoss/dspal) | NOASSERTION | 10 / 1 |
+| PX4-FlightGear-Bridge | PX4-FlightGear-Bridge: мост симулятора FlightGear; submodule PULSAR_PX4. | [original](https://github.com/PX4/PX4-FlightGear-Bridge) | [archive](https://github.com/ankelkoss/PX4-FlightGear-Bridge) | BSD-3-Clause | 1 / 0 |
 
 ### Issues и Pull Requests
 

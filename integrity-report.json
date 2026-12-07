@@ -1790,38 +1790,44 @@
     "verification": "Every transferred file has a source URL, expected-size check, original SHA-256, per-asset SHA-256, and remote GitHub asset size/digest verification."
   },
   "additional_forks_2026_12_05": {
-    "checked_at": "2026-12-05T15:14:44.330632+00:00",
-    "forks_present": 20,
-    "forks_queued_by_rate_limit": [
-      "jianhengLiu/rviz_fps_plugin",
-      "ntu-aris/viral_eval",
-      "pitzer/SiftGPU",
-      "g-truc/glm",
-      "NVIDIA/cub",
-      "rmbrualla/pycolmap",
-      "liruilong940607/tensorf",
-      "liruilong940607/barf",
-      "liruilong940607/tineuvox",
-      "liruilong940607/kplanes",
-      "mavlink/c_library_v2",
-      "PX4/uavcan",
-      "PX4/jMAVSim",
-      "PX4/sitl_gazebo",
-      "PX4/Matrix",
-      "PX4/ecl",
-      "PX4/cmake_hexagon",
-      "PX4/GpsDrivers",
-      "PX4/micro-CDR",
-      "PX4/NuttX",
-      "PX4/NuttX-apps",
-      "ATLFlight/dspal",
-      "PX4/PX4-FlightGear-Bridge"
-    ],
+    "checked_at": "2026-12-07T08:41:09.944363+00:00",
+    "forks_present": 43,
+    "forks_queued_by_rate_limit": [],
     "parent_ok_all": true,
-    "upstream_branches_verified": 38,
-    "upstream_tags_verified": 41,
+    "upstream_branches_verified": 466,
+    "upstream_tags_verified": 435,
     "missing_refs": 0,
     "divergent_refs": 0,
+    "upstream_moved_ahead_after_archiving": [
+      {
+        "fork": "ankelkoss/c_library_v2",
+        "ref": "master",
+        "archived": "1a82fdbcbb05c6b6004056fec99c99d700e079b6",
+        "upstream_now": "6832008fc07fdb8afe0bbf882dee50e022eed00d"
+      }
+    ],
+    "upstream_renamed": [
+      {
+        "listed_as": "PX4/uavcan",
+        "current_name": "PX4/libuavcan"
+      },
+      {
+        "listed_as": "PX4/sitl_gazebo",
+        "current_name": "PX4/PX4-SITL_gazebo-classic"
+      },
+      {
+        "listed_as": "PX4/Matrix",
+        "current_name": "PX4/PX4-Matrix"
+      },
+      {
+        "listed_as": "PX4/ecl",
+        "current_name": "PX4/PX4-ECL"
+      },
+      {
+        "listed_as": "PX4/GpsDrivers",
+        "current_name": "PX4/PX4-GPSDrivers"
+      }
+    ],
     "repositories": [
       {
         "source": "Livox-SDK/livox_ros_driver",
@@ -1942,6 +1948,144 @@
         "fork": "ankelkoss/rviz_map_plugin",
         "branches": 1,
         "tags": 0
+      },
+      {
+        "source": "jianhengLiu/rviz_fps_plugin",
+        "fork": "ankelkoss/rviz_fps_plugin",
+        "branches": 4,
+        "tags": 0
+      },
+      {
+        "source": "ntu-aris/viral_eval",
+        "fork": "ankelkoss/viral_eval",
+        "branches": 1,
+        "tags": 0
+      },
+      {
+        "source": "pitzer/SiftGPU",
+        "fork": "ankelkoss/SiftGPU",
+        "branches": 1,
+        "tags": 0
+      },
+      {
+        "source": "g-truc/glm",
+        "fork": "ankelkoss/glm",
+        "branches": 17,
+        "tags": 69
+      },
+      {
+        "source": "NVIDIA/cub",
+        "fork": "ankelkoss/cub",
+        "branches": 15,
+        "tags": 85
+      },
+      {
+        "source": "rmbrualla/pycolmap",
+        "fork": "ankelkoss/pycolmap",
+        "branches": 1,
+        "tags": 0
+      },
+      {
+        "source": "liruilong940607/tensorf",
+        "fork": "ankelkoss/tensorf",
+        "branches": 2,
+        "tags": 0
+      },
+      {
+        "source": "liruilong940607/barf",
+        "fork": "ankelkoss/barf",
+        "branches": 2,
+        "tags": 0
+      },
+      {
+        "source": "liruilong940607/tineuvox",
+        "fork": "ankelkoss/tineuvox",
+        "branches": 2,
+        "tags": 0
+      },
+      {
+        "source": "liruilong940607/kplanes",
+        "fork": "ankelkoss/kplanes",
+        "branches": 2,
+        "tags": 0
+      },
+      {
+        "source": "mavlink/c_library_v2",
+        "fork": "ankelkoss/c_library_v2",
+        "branches": 3,
+        "tags": 0
+      },
+      {
+        "source": "PX4/uavcan",
+        "fork": "ankelkoss/uavcan",
+        "branches": 5,
+        "tags": 0
+      },
+      {
+        "source": "PX4/jMAVSim",
+        "fork": "ankelkoss/jMAVSim",
+        "branches": 7,
+        "tags": 0
+      },
+      {
+        "source": "PX4/sitl_gazebo",
+        "fork": "ankelkoss/sitl_gazebo",
+        "branches": 51,
+        "tags": 0
+      },
+      {
+        "source": "PX4/Matrix",
+        "fork": "ankelkoss/Matrix",
+        "branches": 14,
+        "tags": 3
+      },
+      {
+        "source": "PX4/ecl",
+        "fork": "ankelkoss/ecl",
+        "branches": 54,
+        "tags": 4
+      },
+      {
+        "source": "PX4/cmake_hexagon",
+        "fork": "ankelkoss/cmake_hexagon",
+        "branches": 16,
+        "tags": 0
+      },
+      {
+        "source": "PX4/GpsDrivers",
+        "fork": "ankelkoss/GpsDrivers",
+        "branches": 36,
+        "tags": 0
+      },
+      {
+        "source": "PX4/micro-CDR",
+        "fork": "ankelkoss/micro-CDR",
+        "branches": 3,
+        "tags": 4
+      },
+      {
+        "source": "PX4/NuttX",
+        "fork": "ankelkoss/NuttX",
+        "branches": 136,
+        "tags": 149
+      },
+      {
+        "source": "PX4/NuttX-apps",
+        "fork": "ankelkoss/NuttX-apps",
+        "branches": 45,
+        "tags": 79
+      },
+      {
+        "source": "ATLFlight/dspal",
+        "fork": "ankelkoss/dspal",
+        "branches": 10,
+        "tags": 1
+      },
+      {
+        "source": "PX4/PX4-FlightGear-Bridge",
+        "fork": "ankelkoss/PX4-FlightGear-Bridge",
+        "branches": 1,
+        "tags": 0
       }
     ],
     "note": "uzh-rpg/rpg_vikit is stored as rpg_vikit_uzh-rpg because xuankuzcr/rpg_vikit (used by FAST-LIVO) already occupies the name rpg_vikit."
@@ -1973,5 +2117,5 @@
       "reason": "compressed size 13 557 728 242 bytes exceeds available local disk and release limits; Docker Hub API metadata saved in the private registry"
     }
   ],
-  "generated_at_additions": "2026-12-05T15:14:44.330632+00:00"
+  "generated_at_additions": "2026-12-07T08:41:09.944363+00:00"
 }
