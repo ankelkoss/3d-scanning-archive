@@ -176,7 +176,32 @@ git clone -c core.autocrlf=false https://github.com/ankelkoss/3d-scanning-archiv
 git -c include.path=C:/3d/catalog/tools/archive-mirrors.gitconfig -c core.longpaths=true clone --recurse-submodules https://github.com/hku-mars/M2Mapping C:\3d\M2Mapping
 ```
 
-Проверено 8 декабря на M2Mapping: 15 из 18 submodules пришли из ваших форков, три внешних перечислены в разделе 5. Повторяйте ключ `-c include.path=...` и при последующих `git submodule update`. Глобальные настройки Git не меняются.
+Проверено 8 декабря пробным клонированием:
+
+| Проект | Submodules из ваших форков | Что пришло извне |
+|---|---|---|
+| FAST_LIO, Global-LVBA | 1 из 1 | ничего |
+| M2Mapping | 15 из 18 | cutlass, fmt, pytorch-ssim |
+| GS-SDF | 11 из 13 | cutlass, fmt |
+| PULSAR | см. ниже | |
+
+Остальные проекты с submodules так не проверялись. Повторяйте ключ `-c include.path=...` и при последующих `git submodule update`. Глобальные настройки Git не меняются.
+
+**PULSAR одной командой не клонируется.** Внутри `c_library_v2` у самих авторов есть вложенная ссылка `mavlink-generator` без адреса, и Git на ней останавливается. Берите по уровням, без `--recurse-submodules`:
+
+```powershell
+git -c include.path=C:/3d/catalog/tools/archive-mirrors.gitconfig -c core.longpaths=true clone https://github.com/hku-mars/PULSAR C:\3d\PULSAR
+```
+
+```powershell
+git -c include.path=C:/3d/catalog/tools/archive-mirrors.gitconfig -c core.longpaths=true -C C:\3d\PULSAR submodule update --init
+```
+
+```powershell
+git -c include.path=C:/3d/catalog/tools/archive-mirrors.gitconfig -c core.longpaths=true -C C:\3d\PULSAR\3-PX4_Firmware\PULSAR_PX4 submodule update --init
+```
+
+Так все 13 прямых submodules прошивки приходят из ваших форков. Более глубокие (модели симуляторов, генераторы протоколов) частично внешние.
 
 Несколько названий отличаются:
 
@@ -253,6 +278,8 @@ python tools\verify_archive.py --private C:\3d\private
 ```
 
 Скрипт только читает. Он сверяет ветки и теги всех 112 форков, файлы Releases, снимок Issues, реестр ссылок и снимки страниц, а в конце пишет `PASS` или список ошибок. 8 декабря результат был `PASS`: 1173 ветки и тега, 154 публичных файла, 110 приватных assets, 43 снимка страниц.
+
+Эталон для публичных файлов (`docs/public-assets.json`) составлен 8 декабря и сверен с контрольными суммами, опубликованными вместе с файлами при загрузке, и с отчётом прошлого аудита: все 88 файлов и частей совпали.
 
 Скрипт не проверяет Google Drive, сами скачанные байты (сверяются суммы, которые считает GitHub) и появление новых версий у авторов.
 

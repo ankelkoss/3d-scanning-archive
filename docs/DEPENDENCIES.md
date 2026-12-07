@@ -60,3 +60,5 @@
 | uavcan | `libuavcan/dsdl_compiler/pyuavcan` | https://github.com/dronecan/pydronecan | `7aed0a9705` | **нет в архиве** |
 
 В архиве есть 41 из 53. Отсутствуют 12: все они — вложенные зависимости дополнительных форков.
+
+Таблица составлена по commit-ам из `archive-index.json`. Родитель может закреплять другой commit вложенного проекта, и внутри отсутствующих зависимостей бывают свои submodules (например, `ethz-ait/klt_feature_tracker` внутри `PX4/OpticalFlow`).
