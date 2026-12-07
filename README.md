@@ -1,8 +1,10 @@
 # Архив проектов 3D-сканирования
 
+> **Начните здесь: [ARCHIVE-GUIDE.md](ARCHIVE-GUIDE.md)** — что где лежит, откуда взято, зачем нужно, как восстановить и проверить.
+
 Этот репозиторий — обзорный каталог форков и сохранённых материалов для разработки портативного 3D‑сканера зданий, промышленных объектов, тоннелей, бункеров и других сложных локаций.
 
-Период архивации и повторной проверки: 2–4 декабря 2026 года. Владелец архива: [ankelkoss](https://github.com/ankelkoss).
+Период архивации и проверок: 2–8 декабря 2026 года. Владелец архива: [ankelkoss](https://github.com/ankelkoss).
 
 ## Принципы
 
@@ -55,7 +57,7 @@
 | ImMesh_release | Авторский репозиторий демонстрационных результатов ImMesh: изображения, GIF и материалы публикации. | [original](https://github.com/ziv-lin/ImMesh_release) | [archive](https://github.com/ankelkoss/ImMesh_release) | не указана | 1 / 0 | 0 |
 | M2Mapping | Нейронная реконструкция поверхности и рендеринг для LiDAR‑visual систем. | [original](https://github.com/hku-mars/M2Mapping) | [archive](https://github.com/ankelkoss/M2Mapping) | GPL-2.0 | 1 / 0 | 0 |
 | Mesh-Learner | Обучаемое текстурирование mesh сферическими гармониками. | [original](https://github.com/hku-mars/Mesh-Learner) | [archive](https://github.com/ankelkoss/Mesh-Learner) | GPL-2.0 | 1 / 0 | 1 |
-| SpaRV | Sparse Radiance Voxels для масштабируемого LiDAR‑visual mapping и rendering. | [original](https://github.com/hku-mars/SpaRV) | [archive](https://github.com/ankelkoss/SpaRV) | GPL-3.0 | 1 / 0 | 0 |
+| SpaRV | Sparse Radiance Voxels для LiDAR‑visual mapping и rendering. Код ещё не опубликован: есть только описание. | [original](https://github.com/hku-mars/SpaRV) | [archive](https://github.com/ankelkoss/SpaRV) | GPL-3.0 | 1 / 0 | 0 |
 
 ### Аппаратные платформы
 
@@ -108,7 +110,7 @@
 
 | Проект | Назначение и ценность | Оригинал | Форк | Лицензия | Ветки / теги | Releases |
 |---|---|---|---|---|---:|---:|
-| mapping_eval | Утилиты оценки качества LiDAR-карт. | [original](https://github.com/hku-mars/mapping_eval) | [archive](https://github.com/ankelkoss/mapping_eval) | не указана | 1 / 0 | 0 |
+| mapping_eval | Дополнительные материалы статьи LVBA (PDF). Кода оценки карт в репозитории нет. | [original](https://github.com/hku-mars/mapping_eval) | [archive](https://github.com/ankelkoss/mapping_eval) | не указана | 1 / 0 | 0 |
 
 ### Калибровка
 
@@ -118,13 +120,13 @@
 | LiDAR_IMU_Init | Надёжная начальная оценка и калибровка связки LiDAR–IMU. | [original](https://github.com/hku-mars/LiDAR_IMU_Init) | [archive](https://github.com/ankelkoss/LiDAR_IMU_Init) | GPL-2.0 | 1 / 1 | 1 |
 | livox_camera_calib | Автоматическая targetless-калибровка Livox LiDAR и камеры. | [original](https://github.com/hku-mars/livox_camera_calib) | [archive](https://github.com/ankelkoss/livox_camera_calib) | GPL-2.0 | 1 / 0 | 0 |
 | mlcc | Быстрая внешняя калибровка нескольких LiDAR и камер. | [original](https://github.com/hku-mars/mlcc) | [archive](https://github.com/ankelkoss/mlcc) | GPL-2.0 | 1 / 0 | 0 |
-| multi_lidar_calib | Специализированные средства калибровки нескольких LiDAR. | [original](https://github.com/hku-mars/multi_lidar_calib) | [archive](https://github.com/ankelkoss/multi_lidar_calib) | не указана | 1 / 0 | 0 |
+| multi_lidar_calib | Заготовка репозитория по калибровке нескольких LiDAR: кроме заголовка в README ничего нет. | [original](https://github.com/hku-mars/multi_lidar_calib) | [archive](https://github.com/ankelkoss/multi_lidar_calib) | не указана | 1 / 0 | 0 |
 
 ### Картографирование
 
 | Проект | Назначение и ценность | Оригинал | Форк | Лицензия | Ветки / теги | Releases |
 |---|---|---|---|---|---:|---:|
-| BDM | Компактная boundary-карта занятости для крупномасштабных сцен. | [original](https://github.com/hku-mars/BDM) | [archive](https://github.com/ankelkoss/BDM) | GPL-3.0 | 1 / 0 | 0 |
+| BDM | Компактная boundary-карта занятости для крупномасштабных сцен. Кода в репозитории нет: выдаётся по запросу, только для академического использования. | [original](https://github.com/hku-mars/BDM) | [archive](https://github.com/ankelkoss/BDM) | GPL-3.0 | 1 / 0 | 0 |
 | D-Map | Высокодетальная карта занятости для современных LiDAR. | [original](https://github.com/hku-mars/D-Map) | [archive](https://github.com/ankelkoss/D-Map) | GPL-2.0 | 1 / 0 | 0 |
 | MultiMap | Адаптивное многомасштабное картографирование для DALIO. | [original](https://github.com/hku-mars/MultiMap) | [archive](https://github.com/ankelkoss/MultiMap) | GPL-3.0 | 1 / 0 | 0 |
 | ROG-Map | Robocentric occupancy grid для больших сцен и высокодетального LiDAR. | [original](https://github.com/hku-mars/ROG-Map) | [archive](https://github.com/ankelkoss/ROG-Map) | GPL-3.0 | 1 / 0 | 0 |
@@ -190,11 +192,11 @@
 
 | Проект | Назначение и ценность | Оригинал | Форк | Лицензия | Ветки / теги | Releases |
 |---|---|---|---|---|---:|---:|
-| DALIO | LIO с распознаванием геометрического вырождения; особенно полезен в тоннелях и коридорах. | [original](https://github.com/hku-mars/DALIO) | [archive](https://github.com/ankelkoss/DALIO) | не указана | 1 / 0 | 0 |
+| DALIO | LIO с распознаванием геометрического вырождения (тоннели, коридоры). Кода в репозитории нет: выдаётся авторами по запросу. | [original](https://github.com/hku-mars/DALIO) | [archive](https://github.com/ankelkoss/DALIO) | не указана | 1 / 0 | 0 |
 | decentralized_loam | Децентрализованные калибровка, локализация и картографирование несколькими LiDAR. | [original](https://github.com/hku-mars/decentralized_loam) | [archive](https://github.com/ankelkoss/decentralized_loam) | GPL-2.0 | 2 / 0 | 0 |
 | FAST_LIO | Быстрая и устойчивая LiDAR-inertial odometry, базовая технология семейства HKU‑MARS. | [original](https://github.com/hku-mars/FAST_LIO) | [archive](https://github.com/ankelkoss/FAST_LIO) | GPL-2.0 | 2 / 0 | 0 |
 | FAST-LIVO | Тесно связанная LiDAR–IMU–visual odometry с прямым использованием изображения. | [original](https://github.com/hku-mars/FAST-LIVO) | [archive](https://github.com/ankelkoss/FAST-LIVO) | GPL-2.0 | 1 / 0 | 0 |
-| FAST-LIVO-RS | LIVO с учётом rolling-shutter искажений камеры. | [original](https://github.com/hku-mars/FAST-LIVO-RS) | [archive](https://github.com/ankelkoss/FAST-LIVO-RS) | не указана | 1 / 0 | 0 |
+| FAST-LIVO-RS | LIVO с учётом rolling-shutter искажений камеры. Кода в репозитории нет: выдаётся авторами по запросу. | [original](https://github.com/hku-mars/FAST-LIVO-RS) | [archive](https://github.com/ankelkoss/FAST-LIVO-RS) | не указана | 1 / 0 | 0 |
 | FAST-LIVO2 | Быстрая LIVO для цветных облаков точек, mesh и нейронной реконструкции. | [original](https://github.com/hku-mars/FAST-LIVO2) | [archive](https://github.com/ankelkoss/FAST-LIVO2) | GPL-2.0 | 1 / 0 | 0 |
 | loam_livox | LOAM, адаптированный для неравномерной развёртки Livox. | [original](https://github.com/hku-mars/loam_livox) | [archive](https://github.com/ankelkoss/loam_livox) | GPL-2.0 | 1 / 1 | 1 |
 | LTAOM | Долговременная ассоциация, loop closure и многосессионное LIO-картографирование. | [original](https://github.com/hku-mars/LTAOM) | [archive](https://github.com/ankelkoss/LTAOM) | Apache-2.0 | 1 / 0 | 0 |
@@ -267,7 +269,7 @@
 |---|---|---|---|---|---:|
 | rpg_vikit | Библиотека Vikit (камеры, математика, утилиты), форк авторов FAST-LIVO/FAST-LIVO2, используемый ими как зависимость. | [original](https://github.com/xuankuzcr/rpg_vikit) | [archive](https://github.com/ankelkoss/rpg_vikit) | не указана | 2 / 0 |
 | rpg_vikit_uzh-rpg | Оригинальный uzh-rpg/rpg_vikit (Vikit: камеры, математика, утилиты); сохранён под именем rpg_vikit_uzh-rpg, чтобы не совпадать с форком авторов FAST-LIVO. | [original](https://github.com/uzh-rpg/rpg_vikit) | [archive](https://github.com/ankelkoss/rpg_vikit_uzh-rpg) | не указана | 1 / 0 |
-| rpg_svo_pro_open | SVO Pro: полуплотная визуальная одометрия (open-source версия); основа визуальной части FAST-LIVO. | [original](https://github.com/uzh-rpg/rpg_svo_pro_open) | [archive](https://github.com/ankelkoss/rpg_svo_pro_open) | GPL-3.0 | 1 / 0 |
+| rpg_svo_pro_open | SVO Pro: полупрямая визуальная одометрия (open-source версия); её идеи использованы в FAST-LIVO. | [original](https://github.com/uzh-rpg/rpg_svo_pro_open) | [archive](https://github.com/ankelkoss/rpg_svo_pro_open) | GPL-3.0 | 1 / 0 |
 | LINS---LiDAR-inertial-SLAM | LINS: LiDAR-inertial SLAM на iterated ESKF; используется как пример в IKFoM. | [original](https://github.com/ChaoqinRobotics/LINS---LiDAR-inertial-SLAM) | [archive](https://github.com/ankelkoss/LINS---LiDAR-inertial-SLAM) | не указана | 1 / 0 |
 
 ### Зависимости 3D-реконструкции

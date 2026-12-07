@@ -1,0 +1,354 @@
+# Подмена адресов оригиналов на архивные форки ankelkoss.
+# Использование (путь к этому файлу обязательно полный):
+#   git -c include.path=C:/путь/archive-mirrors.gitconfig clone --recurse-submodules https://github.com/hku-mars/M2Mapping
+# Глобальные настройки Git не меняются.
+[url "https://github.com/ankelkoss/BALM"]
+	insteadOf = https://github.com/hku-mars/BALM
+	insteadOf = https://github.com/hku-mars/BALM.git
+[url "https://github.com/ankelkoss/barf"]
+	insteadOf = https://github.com/liruilong940607/barf
+	insteadOf = https://github.com/liruilong940607/barf.git
+[url "https://github.com/ankelkoss/BDM"]
+	insteadOf = https://github.com/hku-mars/BDM
+	insteadOf = https://github.com/hku-mars/BDM.git
+[url "https://github.com/ankelkoss/btc_descriptor"]
+	insteadOf = https://github.com/hku-mars/btc_descriptor
+	insteadOf = https://github.com/hku-mars/btc_descriptor.git
+[url "https://github.com/ankelkoss/c_library_v2"]
+	insteadOf = https://github.com/mavlink/c_library_v2
+	insteadOf = https://github.com/mavlink/c_library_v2.git
+[url "https://github.com/ankelkoss/ceres-solver"]
+	insteadOf = https://github.com/ziv-lin/ceres-solver
+	insteadOf = https://github.com/ziv-lin/ceres-solver.git
+[url "https://github.com/ankelkoss/cmake_hexagon"]
+	insteadOf = https://github.com/ATLFlight/cmake_hexagon
+	insteadOf = https://github.com/ATLFlight/cmake_hexagon.git
+	insteadOf = https://github.com/PX4/cmake_hexagon
+	insteadOf = https://github.com/PX4/cmake_hexagon.git
+[url "https://github.com/ankelkoss/cub"]
+	insteadOf = https://github.com/NVIDIA/cub
+	insteadOf = https://github.com/NVIDIA/cub.git
+[url "https://github.com/ankelkoss/CuMCubes"]
+	insteadOf = https://github.com/lzhnb/CuMCubes
+	insteadOf = https://github.com/lzhnb/CuMCubes.git
+[url "https://github.com/ankelkoss/D-Map"]
+	insteadOf = https://github.com/hku-mars/D-Map
+	insteadOf = https://github.com/hku-mars/D-Map.git
+[url "https://github.com/ankelkoss/DALIO"]
+	insteadOf = https://github.com/hku-mars/DALIO
+	insteadOf = https://github.com/hku-mars/DALIO.git
+[url "https://github.com/ankelkoss/decentralized_loam"]
+	insteadOf = https://github.com/hku-mars/decentralized_loam
+	insteadOf = https://github.com/hku-mars/decentralized_loam.git
+[url "https://github.com/ankelkoss/dspal"]
+	insteadOf = https://github.com/ATLFlight/dspal
+	insteadOf = https://github.com/ATLFlight/dspal.git
+[url "https://github.com/ankelkoss/ecl"]
+	insteadOf = https://github.com/PX4/PX4-ECL
+	insteadOf = https://github.com/PX4/PX4-ECL.git
+	insteadOf = https://github.com/PX4/ecl
+	insteadOf = https://github.com/PX4/ecl.git
+[url "https://github.com/ankelkoss/FAST-Calib"]
+	insteadOf = https://github.com/hku-mars/FAST-Calib
+	insteadOf = https://github.com/hku-mars/FAST-Calib.git
+[url "https://github.com/ankelkoss/FAST-Calib2"]
+	insteadOf = https://github.com/xuankuzcr/FAST-Calib2
+	insteadOf = https://github.com/xuankuzcr/FAST-Calib2.git
+[url "https://github.com/ankelkoss/FAST-LIVO"]
+	insteadOf = https://github.com/hku-mars/FAST-LIVO
+	insteadOf = https://github.com/hku-mars/FAST-LIVO.git
+[url "https://github.com/ankelkoss/FAST-LIVO-RS"]
+	insteadOf = https://github.com/hku-mars/FAST-LIVO-RS
+	insteadOf = https://github.com/hku-mars/FAST-LIVO-RS.git
+[url "https://github.com/ankelkoss/FAST-LIVO2"]
+	insteadOf = https://github.com/hku-mars/FAST-LIVO2
+	insteadOf = https://github.com/hku-mars/FAST-LIVO2.git
+[url "https://github.com/ankelkoss/FAST-LIVO2-RTK"]
+	insteadOf = https://github.com/xuankuzcr/FAST-LIVO2-RTK
+	insteadOf = https://github.com/xuankuzcr/FAST-LIVO2-RTK.git
+[url "https://github.com/ankelkoss/FAST_LIO"]
+	insteadOf = https://github.com/hku-mars/FAST_LIO
+	insteadOf = https://github.com/hku-mars/FAST_LIO.git
+[url "https://github.com/ankelkoss/FAST_LIO_LOCALIZATION"]
+	insteadOf = https://github.com/HViktorTsoi/FAST_LIO_LOCALIZATION
+	insteadOf = https://github.com/HViktorTsoi/FAST_LIO_LOCALIZATION.git
+[url "https://github.com/ankelkoss/glm"]
+	insteadOf = https://github.com/g-truc/glm
+	insteadOf = https://github.com/g-truc/glm.git
+[url "https://github.com/ankelkoss/Global-LVBA"]
+	insteadOf = https://github.com/xuankuzcr/Global-LVBA
+	insteadOf = https://github.com/xuankuzcr/Global-LVBA.git
+[url "https://github.com/ankelkoss/GpsDrivers"]
+	insteadOf = https://github.com/PX4/GpsDrivers
+	insteadOf = https://github.com/PX4/GpsDrivers.git
+	insteadOf = https://github.com/PX4/PX4-GPSDrivers
+	insteadOf = https://github.com/PX4/PX4-GPSDrivers.git
+[url "https://github.com/ankelkoss/GS-SDF"]
+	insteadOf = https://github.com/hku-mars/GS-SDF
+	insteadOf = https://github.com/hku-mars/GS-SDF.git
+[url "https://github.com/ankelkoss/gsplat"]
+	insteadOf = https://github.com/jianhengLiu/gsplat
+	insteadOf = https://github.com/jianhengLiu/gsplat.git
+[url "https://github.com/ankelkoss/gsplat_cpp"]
+	insteadOf = https://github.com/jianhengLiu/gsplat_cpp
+	insteadOf = https://github.com/jianhengLiu/gsplat_cpp.git
+[url "https://github.com/ankelkoss/Handheld_ws"]
+	insteadOf = https://github.com/xuankuzcr/Handheld_ws
+	insteadOf = https://github.com/xuankuzcr/Handheld_ws.git
+[url "https://github.com/ankelkoss/HBA"]
+	insteadOf = https://github.com/hku-mars/HBA
+	insteadOf = https://github.com/hku-mars/HBA.git
+[url "https://github.com/ankelkoss/iBTC"]
+	insteadOf = https://github.com/hku-mars/iBTC
+	insteadOf = https://github.com/hku-mars/iBTC.git
+[url "https://github.com/ankelkoss/ikd-Tree"]
+	insteadOf = https://github.com/hku-mars/ikd-Tree
+	insteadOf = https://github.com/hku-mars/ikd-Tree.git
+[url "https://github.com/ankelkoss/IKFoM"]
+	insteadOf = https://github.com/hku-mars/IKFoM
+	insteadOf = https://github.com/hku-mars/IKFoM.git
+[url "https://github.com/ankelkoss/ImMesh"]
+	insteadOf = https://github.com/hku-mars/ImMesh
+	insteadOf = https://github.com/hku-mars/ImMesh.git
+[url "https://github.com/ankelkoss/ImMesh_release"]
+	insteadOf = https://github.com/ziv-lin/ImMesh_release
+	insteadOf = https://github.com/ziv-lin/ImMesh_release.git
+[url "https://github.com/ankelkoss/jMAVSim"]
+	insteadOf = https://github.com/PX4/jMAVSim
+	insteadOf = https://github.com/PX4/jMAVSim.git
+[url "https://github.com/ankelkoss/kaolin"]
+	insteadOf = https://github.com/jianhengLiu/kaolin
+	insteadOf = https://github.com/jianhengLiu/kaolin.git
+[url "https://github.com/ankelkoss/kaolin-wisp"]
+	insteadOf = https://github.com/NVIDIAGameWorks/kaolin-wisp
+	insteadOf = https://github.com/NVIDIAGameWorks/kaolin-wisp.git
+[url "https://github.com/ankelkoss/kaolin_wisp_cpp"]
+	insteadOf = https://github.com/jianhengLiu/kaolin_wisp_cpp
+	insteadOf = https://github.com/jianhengLiu/kaolin_wisp_cpp.git
+[url "https://github.com/ankelkoss/kplanes"]
+	insteadOf = https://github.com/liruilong940607/kplanes
+	insteadOf = https://github.com/liruilong940607/kplanes.git
+[url "https://github.com/ankelkoss/LAMM"]
+	insteadOf = https://github.com/hku-mars/LAMM
+	insteadOf = https://github.com/hku-mars/LAMM.git
+[url "https://github.com/ankelkoss/lidar_car_platfrom"]
+	insteadOf = https://github.com/hku-mars/lidar_car_platfrom
+	insteadOf = https://github.com/hku-mars/lidar_car_platfrom.git
+[url "https://github.com/ankelkoss/LiDAR_IMU_Init"]
+	insteadOf = https://github.com/hku-mars/LiDAR_IMU_Init
+	insteadOf = https://github.com/hku-mars/LiDAR_IMU_Init.git
+[url "https://github.com/ankelkoss/LINS---LiDAR-inertial-SLAM"]
+	insteadOf = https://github.com/ChaoqinRobotics/LINS---LiDAR-inertial-SLAM
+	insteadOf = https://github.com/ChaoqinRobotics/LINS---LiDAR-inertial-SLAM.git
+[url "https://github.com/ankelkoss/LIV_handhold"]
+	insteadOf = https://github.com/xuankuzcr/LIV_handhold
+	insteadOf = https://github.com/xuankuzcr/LIV_handhold.git
+[url "https://github.com/ankelkoss/LIV_handhold_2"]
+	insteadOf = https://github.com/hku-mars/LIV_handhold_2
+	insteadOf = https://github.com/hku-mars/LIV_handhold_2.git
+[url "https://github.com/ankelkoss/Livox-SDK"]
+	insteadOf = https://github.com/Livox-SDK/Livox-SDK
+	insteadOf = https://github.com/Livox-SDK/Livox-SDK.git
+[url "https://github.com/ankelkoss/Livox-SDK2"]
+	insteadOf = https://github.com/Livox-SDK/Livox-SDK2
+	insteadOf = https://github.com/Livox-SDK/Livox-SDK2.git
+[url "https://github.com/ankelkoss/livox_camera_calib"]
+	insteadOf = https://github.com/hku-mars/livox_camera_calib
+	insteadOf = https://github.com/hku-mars/livox_camera_calib.git
+[url "https://github.com/ankelkoss/Livox_handheld"]
+	insteadOf = https://github.com/hku-mars/Livox_handheld
+	insteadOf = https://github.com/hku-mars/Livox_handheld.git
+[url "https://github.com/ankelkoss/livox_mapping"]
+	insteadOf = https://github.com/Livox-SDK/livox_mapping
+	insteadOf = https://github.com/Livox-SDK/livox_mapping.git
+[url "https://github.com/ankelkoss/livox_ros_driver"]
+	insteadOf = https://github.com/Livox-SDK/livox_ros_driver
+	insteadOf = https://github.com/Livox-SDK/livox_ros_driver.git
+[url "https://github.com/ankelkoss/livox_ros_driver2"]
+	insteadOf = https://github.com/Livox-SDK/livox_ros_driver2
+	insteadOf = https://github.com/Livox-SDK/livox_ros_driver2.git
+[url "https://github.com/ankelkoss/livox_ros_driver_for_R2LIVE"]
+	insteadOf = https://github.com/ziv-lin/livox_ros_driver_for_R2LIVE
+	insteadOf = https://github.com/ziv-lin/livox_ros_driver_for_R2LIVE.git
+[url "https://github.com/ankelkoss/llog"]
+	insteadOf = https://github.com/jianhengLiu/llog
+	insteadOf = https://github.com/jianhengLiu/llog.git
+[url "https://github.com/ankelkoss/loam_livox"]
+	insteadOf = https://github.com/hku-mars/loam_livox
+	insteadOf = https://github.com/hku-mars/loam_livox.git
+[url "https://github.com/ankelkoss/LTAOM"]
+	insteadOf = https://github.com/hku-mars/LTAOM
+	insteadOf = https://github.com/hku-mars/LTAOM.git
+[url "https://github.com/ankelkoss/M-detector"]
+	insteadOf = https://github.com/hku-mars/M-detector
+	insteadOf = https://github.com/hku-mars/M-detector.git
+[url "https://github.com/ankelkoss/M2Mapping"]
+	insteadOf = https://github.com/hku-mars/M2Mapping
+	insteadOf = https://github.com/hku-mars/M2Mapping.git
+[url "https://github.com/ankelkoss/mapping_eval"]
+	insteadOf = https://github.com/hku-mars/mapping_eval
+	insteadOf = https://github.com/hku-mars/mapping_eval.git
+[url "https://github.com/ankelkoss/MARSIM"]
+	insteadOf = https://github.com/hku-mars/MARSIM
+	insteadOf = https://github.com/hku-mars/MARSIM.git
+[url "https://github.com/ankelkoss/Matrix"]
+	insteadOf = https://github.com/PX4/Matrix
+	insteadOf = https://github.com/PX4/Matrix.git
+	insteadOf = https://github.com/PX4/PX4-Matrix
+	insteadOf = https://github.com/PX4/PX4-Matrix.git
+[url "https://github.com/ankelkoss/Mesh-Learner"]
+	insteadOf = https://github.com/hku-mars/Mesh-Learner
+	insteadOf = https://github.com/hku-mars/Mesh-Learner.git
+[url "https://github.com/ankelkoss/micro-CDR"]
+	insteadOf = https://github.com/PX4/micro-CDR
+	insteadOf = https://github.com/PX4/micro-CDR.git
+[url "https://github.com/ankelkoss/mlcc"]
+	insteadOf = https://github.com/hku-mars/mlcc
+	insteadOf = https://github.com/hku-mars/mlcc.git
+[url "https://github.com/ankelkoss/multi_lidar_calib"]
+	insteadOf = https://github.com/hku-mars/multi_lidar_calib
+	insteadOf = https://github.com/hku-mars/multi_lidar_calib.git
+[url "https://github.com/ankelkoss/MultiMap"]
+	insteadOf = https://github.com/hku-mars/MultiMap
+	insteadOf = https://github.com/hku-mars/MultiMap.git
+[url "https://github.com/ankelkoss/My_solidworks"]
+	insteadOf = https://github.com/ziv-lin/My_solidworks
+	insteadOf = https://github.com/ziv-lin/My_solidworks.git
+[url "https://github.com/ankelkoss/nerfacc"]
+	insteadOf = https://github.com/jianhengLiu/nerfacc
+	insteadOf = https://github.com/jianhengLiu/nerfacc.git
+[url "https://github.com/ankelkoss/nerfacc_cpp"]
+	insteadOf = https://github.com/jianhengLiu/nerfacc_cpp
+	insteadOf = https://github.com/jianhengLiu/nerfacc_cpp.git
+[url "https://github.com/ankelkoss/NuttX"]
+	insteadOf = https://github.com/PX4/NuttX
+	insteadOf = https://github.com/PX4/NuttX.git
+[url "https://github.com/ankelkoss/NuttX-apps"]
+	insteadOf = https://github.com/PX4/NuttX-apps
+	insteadOf = https://github.com/PX4/NuttX-apps.git
+[url "https://github.com/ankelkoss/our_sensor_suit"]
+	insteadOf = https://github.com/xuankuzcr/our_sensor_suit
+	insteadOf = https://github.com/xuankuzcr/our_sensor_suit.git
+[url "https://github.com/ankelkoss/ply_utils"]
+	insteadOf = https://github.com/jianhengLiu/ply_utils
+	insteadOf = https://github.com/jianhengLiu/ply_utils.git
+[url "https://github.com/ankelkoss/Point-LIO"]
+	insteadOf = https://github.com/hku-mars/Point-LIO
+	insteadOf = https://github.com/hku-mars/Point-LIO.git
+[url "https://github.com/ankelkoss/PULSAR"]
+	insteadOf = https://github.com/hku-mars/PULSAR
+	insteadOf = https://github.com/hku-mars/PULSAR.git
+[url "https://github.com/ankelkoss/PULSAR_PX4"]
+	insteadOf = https://github.com/lawrence-cn/PULSAR_PX4
+	insteadOf = https://github.com/lawrence-cn/PULSAR_PX4.git
+[url "https://github.com/ankelkoss/PX4-FlightGear-Bridge"]
+	insteadOf = https://github.com/PX4/PX4-FlightGear-Bridge
+	insteadOf = https://github.com/PX4/PX4-FlightGear-Bridge.git
+[url "https://github.com/ankelkoss/pycolmap"]
+	insteadOf = https://github.com/rmbrualla/pycolmap
+	insteadOf = https://github.com/rmbrualla/pycolmap.git
+[url "https://github.com/ankelkoss/r2live"]
+	insteadOf = https://github.com/hku-mars/r2live
+	insteadOf = https://github.com/hku-mars/r2live.git
+[url "https://github.com/ankelkoss/r3live"]
+	insteadOf = https://github.com/hku-mars/r3live
+	insteadOf = https://github.com/hku-mars/r3live.git
+[url "https://github.com/ankelkoss/r3live_dataset"]
+	insteadOf = https://github.com/ziv-lin/r3live_dataset
+	insteadOf = https://github.com/ziv-lin/r3live_dataset.git
+[url "https://github.com/ankelkoss/r3live_preview"]
+	insteadOf = https://github.com/ziv-lin/r3live_preview
+	insteadOf = https://github.com/ziv-lin/r3live_preview.git
+[url "https://github.com/ankelkoss/ROG-Map"]
+	insteadOf = https://github.com/hku-mars/ROG-Map
+	insteadOf = https://github.com/hku-mars/ROG-Map.git
+	insteadOf = https://github.com/jianhengLiu/ROG-Map
+	insteadOf = https://github.com/jianhengLiu/ROG-Map.git
+[url "https://github.com/ankelkoss/rpg_svo_pro_open"]
+	insteadOf = https://github.com/uzh-rpg/rpg_svo_pro_open
+	insteadOf = https://github.com/uzh-rpg/rpg_svo_pro_open.git
+[url "https://github.com/ankelkoss/rpg_vikit"]
+	insteadOf = https://github.com/xuankuzcr/rpg_vikit
+	insteadOf = https://github.com/xuankuzcr/rpg_vikit.git
+[url "https://github.com/ankelkoss/rpg_vikit_uzh-rpg"]
+	insteadOf = https://github.com/uzh-rpg/rpg_vikit
+	insteadOf = https://github.com/uzh-rpg/rpg_vikit.git
+[url "https://github.com/ankelkoss/rviz_fps_plugin"]
+	insteadOf = https://github.com/jianhengLiu/rviz_fps_plugin
+	insteadOf = https://github.com/jianhengLiu/rviz_fps_plugin.git
+[url "https://github.com/ankelkoss/rviz_map_plugin"]
+	insteadOf = https://github.com/jianhengLiu/rviz_map_plugin
+	insteadOf = https://github.com/jianhengLiu/rviz_map_plugin.git
+[url "https://github.com/ankelkoss/rxlive_handheld"]
+	insteadOf = https://github.com/ziv-lin/rxlive_handheld
+	insteadOf = https://github.com/ziv-lin/rxlive_handheld.git
+[url "https://github.com/ankelkoss/SiftGPU"]
+	insteadOf = https://github.com/pitzer/SiftGPU
+	insteadOf = https://github.com/pitzer/SiftGPU.git
+[url "https://github.com/ankelkoss/simple-knn"]
+	insteadOf = https://github.com/jianhengLiu/simple-knn
+	insteadOf = https://github.com/jianhengLiu/simple-knn.git
+[url "https://github.com/ankelkoss/sitl_gazebo"]
+	insteadOf = https://github.com/PX4/PX4-SITL_gazebo-classic
+	insteadOf = https://github.com/PX4/PX4-SITL_gazebo-classic.git
+	insteadOf = https://github.com/PX4/sitl_gazebo
+	insteadOf = https://github.com/PX4/sitl_gazebo.git
+[url "https://github.com/ankelkoss/SLAM-HKU-MaRS-LAB"]
+	insteadOf = https://github.com/hku-mars/SLAM-HKU-MaRS-LAB
+	insteadOf = https://github.com/hku-mars/SLAM-HKU-MaRS-LAB.git
+[url "https://github.com/ankelkoss/slope_inspection"]
+	insteadOf = https://github.com/hku-mars/slope_inspection
+	insteadOf = https://github.com/hku-mars/slope_inspection.git
+[url "https://github.com/ankelkoss/SpaRV"]
+	insteadOf = https://github.com/hku-mars/SpaRV
+	insteadOf = https://github.com/hku-mars/SpaRV.git
+[url "https://github.com/ankelkoss/STD"]
+	insteadOf = https://github.com/hku-mars/STD
+	insteadOf = https://github.com/hku-mars/STD.git
+[url "https://github.com/ankelkoss/SUPER-Hardware"]
+	insteadOf = https://github.com/hku-mars/SUPER-Hardware
+	insteadOf = https://github.com/hku-mars/SUPER-Hardware.git
+[url "https://github.com/ankelkoss/Swarm-LIO2"]
+	insteadOf = https://github.com/hku-mars/Swarm-LIO2
+	insteadOf = https://github.com/hku-mars/Swarm-LIO2.git
+[url "https://github.com/ankelkoss/tcnn_binding"]
+	insteadOf = https://github.com/jianhengLiu/tcnn_binding
+	insteadOf = https://github.com/jianhengLiu/tcnn_binding.git
+[url "https://github.com/ankelkoss/tensorf"]
+	insteadOf = https://github.com/liruilong940607/tensorf
+	insteadOf = https://github.com/liruilong940607/tensorf.git
+[url "https://github.com/ankelkoss/tineuvox"]
+	insteadOf = https://github.com/liruilong940607/tineuvox
+	insteadOf = https://github.com/liruilong940607/tineuvox.git
+[url "https://github.com/ankelkoss/tiny-cuda-nn"]
+	insteadOf = https://github.com/NVlabs/tiny-cuda-nn
+	insteadOf = https://github.com/NVlabs/tiny-cuda-nn.git
+[url "https://github.com/ankelkoss/uavcan"]
+	insteadOf = https://github.com/PX4/libuavcan
+	insteadOf = https://github.com/PX4/libuavcan.git
+	insteadOf = https://github.com/PX4/uavcan
+	insteadOf = https://github.com/PX4/uavcan.git
+[url "https://github.com/ankelkoss/UMI-3D"]
+	insteadOf = https://github.com/hku-mars/UMI-3D
+	insteadOf = https://github.com/hku-mars/UMI-3D.git
+[url "https://github.com/ankelkoss/UMI-3D-Dataset"]
+	insteadOf = https://github.com/Physical-Intelligence-Laboratory/UMI-3D-Dataset
+	insteadOf = https://github.com/Physical-Intelligence-Laboratory/UMI-3D-Dataset.git
+[url "https://github.com/ankelkoss/UMI-3D-Hardware"]
+	insteadOf = https://github.com/Physical-Intelligence-Laboratory/UMI-3D-Hardware
+	insteadOf = https://github.com/Physical-Intelligence-Laboratory/UMI-3D-Hardware.git
+[url "https://github.com/ankelkoss/UMI-3D-Policy"]
+	insteadOf = https://github.com/Physical-Intelligence-Laboratory/UMI-3D-Policy
+	insteadOf = https://github.com/Physical-Intelligence-Laboratory/UMI-3D-Policy.git
+[url "https://github.com/ankelkoss/velo2cam_calibration"]
+	insteadOf = https://github.com/beltransen/velo2cam_calibration
+	insteadOf = https://github.com/beltransen/velo2cam_calibration.git
+[url "https://github.com/ankelkoss/viral_eval"]
+	insteadOf = https://github.com/ntu-aris/viral_eval
+	insteadOf = https://github.com/ntu-aris/viral_eval.git
+[url "https://github.com/ankelkoss/Voxel-SLAM"]
+	insteadOf = https://github.com/hku-mars/Voxel-SLAM
+	insteadOf = https://github.com/hku-mars/Voxel-SLAM.git
+[url "https://github.com/ankelkoss/VoxelMap"]
+	insteadOf = https://github.com/hku-mars/VoxelMap
+	insteadOf = https://github.com/hku-mars/VoxelMap.git
