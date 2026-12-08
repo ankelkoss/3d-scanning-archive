@@ -2148,6 +2148,7 @@
       "size": 904392,
       "sha256": "553e525d68b432a3f847fd1b60343971f6c3c64dad2a330bbc4b5c8ecd656eb1",
       "source": "https://github.com/hku-mars/IPC/releases/tag/v0.1",
+      "note": "releases.target_releases_verified and its URL list describe the 2026-12-03 audit and do not include this release",
       "content_check": "209 of 210 files identical to fmtlib/fmt 3a951a66cb; CMakeLists.txt adds set(POSITION_INDEPENDENT_CODE ON)",
       "license": "MIT"
     }
