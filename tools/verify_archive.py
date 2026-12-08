@@ -7,7 +7,8 @@
     python tools/verify_archive.py --private ПУТЬ   # плюс приватный архив (локальный клон)
 
 Что проверяется:
-  1. все ветки и теги из archive-index.json есть в форках и указывают на те же commit;
+  1. все ветки и теги из archive-index.json есть в форках и указывают на те же commit,
+     включая защитные ветки (protective_branches), добавленные в архив;
   2. файлы Releases форков совпадают с docs/public-assets.json (имя, размер, SHA-256);
   3. файлы upstream-issues совпадают с index.json;
   4. с --private: реестр ссылок, Releases приватного архива и снимки страниц.
@@ -61,7 +62,7 @@ def check_refs(rec):
     name = rec['name']
     r = subprocess.run(['git', 'ls-remote', f'https://github.com/{OWNER}/{name}'], capture_output=True)
     if r.returncode:
-        return [f'{name}: форк недоступен'], 0
+        return [f'{name}: форк недоступен'], 0, 0
     remote = {}
     for line in r.stdout.decode('utf-8', 'replace').splitlines():
         sha, ref = line.split('\t', 1)
@@ -76,20 +77,26 @@ def check_refs(rec):
                 found.append(f'{name}: нет ref {ref}')
             elif want and want not in (remote[ref], remote.get(ref + '^{}')):
                 found.append(f'{name}: {ref} ожидался {want[:10]}, сейчас {remote[ref][:10]}')
-    return found, count
+    protective = rec.get('protective_branches') or []
+    for item in protective:
+        ref = f"refs/heads/{item['name']}"
+        if remote.get(ref) != item['target']['oid']:
+            found.append(f'{name}: защитная ветка {ref} пропала или изменилась')
+    return found, count, len(protective)
 
 
 def verify_public():
     index = load(ROOT, 'archive-index.json')
     repos = index['repositories'] + index.get('additional_repositories', [])
     print(f'1. Ветки и теги: {len(repos)} форков')
-    total = 0
+    total = guards = 0
     with ThreadPoolExecutor(8) as ex:
-        for found, count in ex.map(check_refs, repos):
+        for found, count, extra in ex.map(check_refs, repos):
             total += count
+            guards += extra
             for text in found:
                 bad(text)
-    print(f'   проверено refs: {total}')
+    print(f'   проверено refs: {total}, защитных веток: {guards}')
 
     print('2. Файлы в Releases форков')
     expected = load(ROOT, 'docs', 'public-assets.json')
