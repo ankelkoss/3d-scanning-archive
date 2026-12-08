@@ -64,4 +64,4 @@
 
 Таблица показывает прямые submodules на commit-ах из `archive-index.json`. Закреплённые commit-ы вложенных проектов часто старее и ссылаются на прежние адреса; эти цепочки тоже пройдены, адреса для них есть в [tools/archive-mirrors.gitconfig](../tools/archive-mirrors.gitconfig).
 
-Три commit-а прошивки PULSAR не закреплены ветками в форках, см. раздел 5 [руководства](../ARCHIVE-GUIDE.md).
+Три commit-а прошивки PULSAR закреплены в форках ветками `pulsar-pinned`, см. раздел 5 [руководства](../ARCHIVE-GUIDE.md).

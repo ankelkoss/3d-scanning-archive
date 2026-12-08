@@ -2126,5 +2126,30 @@
     "divergent_refs": 0,
     "upstream_ahead": [],
     "note": "External build dependencies and nested submodules"
+  },
+  "additions_2026_12_09": {
+    "protective_branches": {
+      "Matrix": {
+        "branch": "pulsar-pinned",
+        "commit": "84014f10b9649876b12554e048f0e5813215c520"
+      },
+      "ecl": {
+        "branch": "pulsar-pinned",
+        "commit": "5ead6fbf4703c21b0c3c2cff58b9364b014409c0"
+      },
+      "c_library_v2": {
+        "branch": "pulsar-pinned",
+        "commit": "c9d8422aeacabb698d37b027f359f37adcb9d54f"
+      }
+    },
+    "release": {
+      "url": "https://github.com/ankelkoss/IPC/releases/tag/v0.1",
+      "asset": "fmt.zip",
+      "size": 904392,
+      "sha256": "553e525d68b432a3f847fd1b60343971f6c3c64dad2a330bbc4b5c8ecd656eb1",
+      "source": "https://github.com/hku-mars/IPC/releases/tag/v0.1",
+      "content_check": "209 of 210 files identical to fmtlib/fmt 3a951a66cb; CMakeLists.txt adds set(POSITION_INDEPENDENT_CODE ON)",
+      "license": "MIT"
+    }
   }
 }

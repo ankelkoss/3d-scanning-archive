@@ -1,6 +1,6 @@
 # Руководство по архиву: что здесь, откуда взято и зачем
 
-Написано для владельца архива, который открывает его через месяцы или годы и разбирается сам, без помощников. Состояние на 8 декабря 2026 года.
+Написано для владельца архива, который открывает его через месяцы или годы и разбирается сам, без помощников. Состояние на 9 декабря 2026 года.
 
 Дополнения к руководству:
 
@@ -21,7 +21,7 @@
 | Место | Что там | Объём | Что случится, если пропадёт |
 |---|---|---|---|
 | 134 форка в [github.com/ankelkoss](https://github.com/ankelkoss?tab=repositories) | Код, история, чертежи | около 7 ГБ | Основная часть архива |
-| Releases шести форков | Датасеты и карты | 77 ГБ, 154 файла | [Список](docs/DATA.md) |
+| Releases семи форков | Датасеты, карты и `fmt.zip` для IPC | 77 ГБ, 157 файлов | [Список](docs/DATA.md) |
 | Этот репозиторий | Каталог, инструкции, снимок Issues и PR | несколько МБ | Потеряется понимание, что откуда |
 | [3d-scanning-external-materials-private](https://github.com/ankelkoss/3d-scanning-external-materials-private) (приватный) | Файлы без разрешения на публикацию, реестр ссылок, снимки страниц | 42 ГБ, 49 файлов | Эти файлы многие уже не отдаются |
 | Папка `3d-scanning-external-materials-private` в вашем Google Drive | 7 позиций, скачанных вручную | десятки ГБ | В GitHub копий нет |
@@ -40,6 +40,7 @@
 | 7 декабря | Подтверждены все 43 дополнительных форка (GitHub ограничивал скорость их создания), исправлены две записи реестра |
 | 8 декабря | Написано это руководство, весь архив перепроверен скриптом `tools/verify_archive.py` |
 | 8 декабря, позже | Добавлены 22 форка: библиотеки из инструкций авторов и недостающие вложенные submodules. Цепочки submodules пройдены вглубь по закреплённым commit-ам |
+| 9 декабря | Тремя ветками `pulsar-pinned` закреплены commit-ы прошивки PULSAR; в Release форка IPC сохранён `fmt.zip` |
 
 Правила, по которым принимались решения:
 
@@ -101,7 +102,7 @@
 | [Sophus_bitcat-tech](https://github.com/ankelkoss/Sophus_bitcat-tech) | UMI-3D | основная ветка |
 | [gnss_comm](https://github.com/ankelkoss/gnss_comm) | FAST-LIVO2-RTK | основная ветка |
 | [gtsam](https://github.com/ankelkoss/gtsam) | FAST-LIVO2-RTK, HBA, LAMM, STD, Voxel-SLAM и другие | тег `4.0.3` (Voxel-SLAM, LAMM, LTAOM) или `4.1.1` (HBA) |
-| [IPC](https://github.com/ankelkoss/IPC) | slope_inspection | основная ветка |
+| [IPC](https://github.com/ankelkoss/IPC) | slope_inspection | основная ветка; нужный ему `fmt.zip` — в [Release форка](https://github.com/ankelkoss/IPC/releases/tag/v0.1) |
 | [osqp](https://github.com/ankelkoss/osqp) | IPC, slope_inspection | ниже 0.6.3, например тег `v0.6.2` |
 | [qdldl](https://github.com/ankelkoss/qdldl) | приходит вместе с osqp как submodule | slope_inspection просит ниже 0.1.7 |
 | [osqp-eigen](https://github.com/ankelkoss/osqp-eigen) | IPC, slope_inspection | основная ветка |
@@ -117,16 +118,19 @@ git clone https://github.com/ankelkoss/Sophus C:\3d\Sophus
 git -C C:\3d\Sophus checkout a621ff
 ```
 
-Не скопированы:
+**`fmt.zip` для IPC.** README проекта IPC просит скачать fmt готовым архивом из своего Release. Копия лежит в [Release вашего форка](https://github.com/ankelkoss/IPC/releases/tag/v0.1). Внутри fmt на commit `3a951a66cb` (декабрь 2021) с одной добавленной строкой в `CMakeLists.txt`: `set(POSITION_INDEPENDENT_CODE ON)`. Форк `fmt` этот архив не заменяет, пока вы сами не добавите эту строку. Скачать:
 
-- PCL, OpenCV, Eigen, Ceres, ROS, CUDA и обычные системные пакеты: большие известные проекты;
-- `fmt.zip` из [Release проекта IPC](https://github.com/hku-mars/IPC/releases/tag/v0.1) (около 900 КБ). README проекта IPC просит скачать именно его, а форк Releases не переносит.
+```powershell
+gh release download v0.1 -R ankelkoss/IPC -D C:\3d\ipc-fmt
+```
+
+Не скопированы PCL, OpenCV, Eigen, Ceres, ROS, CUDA и обычные системные пакеты: большие известные проекты.
 
 ### Submodules
 
 Все submodules, на которые ссылаются архивные проекты, включая вложенные, теперь есть в ваших форках. Список прямых ссылок — в [docs/DEPENDENCIES.md](docs/DEPENDENCIES.md).
 
-**Одна оговорка про прошивку PULSAR.** Три закреплённых commit-а не лежат ни на одной ветке или теге ваших форков:
+**Про прошивку PULSAR.** Три commit-а, на которые она ссылается, у авторов не лежат ни на одной ветке или теге. В ваших форках для них созданы ветки `pulsar-pinned`:
 
 | Форк | Commit | Путь внутри PULSAR_PX4 |
 |---|---|---|
@@ -134,7 +138,7 @@ git -C C:\3d\Sophus checkout a621ff
 | [ecl](https://github.com/ankelkoss/ecl) | `5ead6fbf47` | `src/lib/ecl` |
 | [c_library_v2](https://github.com/ankelkoss/c_library_v2) | `c9d8422aea` | `mavlink/include/mavlink/v2.0` |
 
-Сейчас GitHub их отдаёт, но ветками они не закреплены, и в копию `git clone --mirror` (раздел 8.5) не попадают.
+Благодаря этим веткам commit-ы попадают и в копию `git clone --mirror` (раздел 8.5). Не удаляйте их.
 
 ### Данные, которые не получены или сознательно пропущены
 
@@ -325,9 +329,9 @@ gh release list -R ankelkoss/3d-scanning-external-materials-private -L 100 --jso
 python tools\verify_archive.py --private C:\3d\private
 ```
 
-Скрипт только читает. Он сверяет ветки и теги всех 134 форков, файлы Releases, снимок Issues, реестр ссылок и снимки страниц, а в конце пишет `PASS` или список ошибок. 8 декабря результат был `PASS`: 1823 ветки и тега, 154 публичных файла, 110 приватных assets, 43 снимка страниц. Отдельно проверяется одна защитная ветка, добавленная в архив.
+Скрипт только читает. Он сверяет ветки и теги всех 134 форков, файлы Releases, снимок Issues, реестр ссылок и снимки страниц, а в конце пишет `PASS` или список ошибок. 9 декабря результат был `PASS`: 1823 ветки и тега, 157 публичных файлов, 110 приватных assets, 43 снимка страниц. Отдельно проверяются четыре защитные ветки, добавленные в архив.
 
-Эталон для публичных файлов (`docs/public-assets.json`) составлен 8 декабря и сверен с контрольными суммами, опубликованными вместе с файлами при загрузке, и с отчётом прошлого аудита: все 88 файлов и частей совпали.
+Эталон для публичных файлов (`docs/public-assets.json`) составлен 8 декабря и сверен с контрольными суммами, опубликованными вместе с файлами при загрузке, и с отчётом прошлого аудита: все 88 файлов и частей совпали. 9 декабря в эталон добавлены три файла из Release форка IPC.
 
 Скрипт не проверяет Google Drive, сами скачанные байты (сверяются суммы, которые считает GitHub) и появление новых версий у авторов.
 
@@ -337,7 +341,7 @@ python tools\verify_archive.py --private C:\3d\private
 
 - Не нажимать «Sync fork» → «Discard commits» и не делать force push в форки: пропадёт зафиксированное состояние.
 - Не удалять форки и Releases, пока нет своей копии.
-- Не удалять ветку `pr-cmake` в `klt_feature_tracker`: только она удерживает commit, нужный OpticalFlow.
+- Не удалять защитные ветки: `pr-cmake` в `klt_feature_tracker` и `pulsar-pinned` в `Matrix`, `ecl`, `c_library_v2`. Только они удерживают нужные commit-ы.
 - Не делать приватный репозиторий публичным.
 - При клонировании приватного репозитория оставлять `core.autocrlf=false`, иначе суммы снимков не сойдутся.
 
@@ -364,8 +368,6 @@ python tools\verify_archive.py --private C:\3d\private
 - [ ] Скопировать 19 записей FAST-LIVO2-Dataset в свой Drive («Создать копию»), пока ссылка жива.
 - [ ] Сделать копию архива на диск (раздел 8.5).
 - [ ] Решить, нужны ли вам файлы, которые есть только в Drive, и сделать им вторую копию.
-- [ ] Закрепить ветками три commit-а прошивки PULSAR (раздел 5).
-- [ ] Сохранить `fmt.zip` из Release проекта IPC (раздел 5).
 - [ ] Запросить код DALIO, FAST-LIVO-RS или BDM, если он понадобится.
 - [ ] Собрать выбранный стек и сохранить готовое окружение.
 

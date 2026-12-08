@@ -131,7 +131,7 @@
 | [gtsam](https://github.com/ankelkoss/gtsam) | Факторные графы; версии 4.0.3 и 4.1.1 в тегах | HBA, Voxel-SLAM, LAMM, STD, LTAOM и другие | ядро |
 | [gnss_comm](https://github.com/ankelkoss/gnss_comm) | Сырые измерения GNSS | FAST-LIVO2-RTK | по задаче (улица) |
 | [geometry2](https://github.com/ankelkoss/geometry2) | tf2 с доработкой против спама в логе | Point-LIO | по задаче |
-| [IPC](https://github.com/ankelkoss/IPC) | Планирование и управление квадрокоптером | slope_inspection | справка |
+| [IPC](https://github.com/ankelkoss/IPC) | Планирование и управление квадрокоптером; в Release лежит нужный ему `fmt.zip` | slope_inspection | справка |
 | [osqp](https://github.com/ankelkoss/osqp), [qdldl](https://github.com/ankelkoss/qdldl), [osqp-eigen](https://github.com/ankelkoss/osqp-eigen) | Решатель квадратичных задач и обёртка для Eigen | IPC, slope_inspection | справка |
 
 ## Симуляция, применения, инструменты

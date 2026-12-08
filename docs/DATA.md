@@ -1,9 +1,22 @@
 # Файлы данных в Releases форков
 
-Это большие файлы, которых нет в Git-истории. Полный список с SHA-256: [public-assets.json](public-assets.json).
+Это файлы, которых нет в Git-истории. Полный список с SHA-256: [public-assets.json](public-assets.json).
 Как скачать и проверить: [раздел «Восстановление»](../ARCHIVE-GUIDE.md#8-как-восстановить).
 
 Приватные файлы здесь не перечислены: их опись лежит в приватном репозитории, `docs/FILES.md`.
+
+## IPC
+
+- **Что это:** Архив библиотеки fmt (commit 3a951a66cb с одной добавленной строкой в CMakeLists.txt).
+- **Зачем:** README проекта IPC просит ставить fmt именно из него.
+- **Откуда взято:** Release оригинала hku-mars/IPC.
+- **Условия:** MIT (fmt).
+
+- **Releases:** [v0.1](https://github.com/ankelkoss/IPC/releases/tag/v0.1)
+
+| Файл | Размер | Частей |
+|---|---:|---:|
+| `fmt.zip` | 904,4 КБ | 1 |
 
 ## LiDAR_IMU_Init
 

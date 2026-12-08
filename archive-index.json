@@ -6230,7 +6230,16 @@
       ],
       "upstream_tags": [],
       "source_current_name": null,
-      "releases": []
+      "releases": [],
+      "protective_branches": [
+        {
+          "name": "pulsar-pinned",
+          "target": {
+            "oid": "c9d8422aeacabb698d37b027f359f37adcb9d54f"
+          },
+          "reason": "commit pinned by PULSAR_PX4/mavlink/include/mavlink/v2.0, on no branch or tag before"
+        }
+      ]
     },
     {
       "name": "uavcan",
@@ -6783,7 +6792,16 @@
         }
       ],
       "source_current_name": "PX4/PX4-Matrix",
-      "releases": []
+      "releases": [],
+      "protective_branches": [
+        {
+          "name": "pulsar-pinned",
+          "target": {
+            "oid": "84014f10b9649876b12554e048f0e5813215c520"
+          },
+          "reason": "commit pinned by PULSAR_PX4/src/lib/matrix, on no branch or tag before"
+        }
+      ]
     },
     {
       "name": "ecl",
@@ -7150,7 +7168,16 @@
         }
       ],
       "source_current_name": "PX4/PX4-ECL",
-      "releases": []
+      "releases": [],
+      "protective_branches": [
+        {
+          "name": "pulsar-pinned",
+          "target": {
+            "oid": "5ead6fbf4703c21b0c3c2cff58b9364b014409c0"
+          },
+          "reason": "commit pinned by PULSAR_PX4/src/lib/ecl, on no branch or tag before"
+        }
+      ]
     },
     {
       "name": "cmake_hexagon",
@@ -11543,7 +11570,21 @@
         }
       ],
       "source_current_name": null,
-      "releases": []
+      "releases": [
+        {
+          "tag": "v0.1",
+          "name": "Third Party Files: fmt.zip (копия из hku-mars/IPC)",
+          "url": "https://github.com/ankelkoss/IPC/releases/tag/v0.1",
+          "assets": [
+            {
+              "name": "fmt.zip",
+              "size": 904392,
+              "url": "https://github.com/ankelkoss/IPC/releases/download/v0.1/fmt.zip",
+              "digest": "sha256:553e525d68b432a3f847fd1b60343971f6c3c64dad2a330bbc4b5c8ecd656eb1"
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "osqp",

@@ -934,5 +934,25 @@
    "size": 958,
    "digest": "sha256:419d133cb26d7f94e4f67b8b85252c672743822ae0e7313e7dd4c43460d4d6ce"
   }
+ ],
+ "IPC": [
+  {
+   "tag": "v0.1",
+   "name": "fmt.zip",
+   "size": 904392,
+   "digest": "sha256:553e525d68b432a3f847fd1b60343971f6c3c64dad2a330bbc4b5c8ecd656eb1"
+  },
+  {
+   "tag": "v0.1",
+   "name": "fmt.zip.LICENSE.txt",
+   "size": 1408,
+   "digest": "sha256:825c9324e70f8c839c8ba910543dd4a7daee243b86ef960594c11381a19980b8"
+  },
+  {
+   "tag": "v0.1",
+   "name": "fmt.zip.sha256",
+   "size": 74,
+   "digest": "sha256:0f2000e0ee2d5b7b3accbe16b689dc74fecb7bf47d5a82ae4779e8dbb9bbe43e"
+  }
  ]
 }
