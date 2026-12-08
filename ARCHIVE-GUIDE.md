@@ -4,7 +4,7 @@
 
 Дополнения к руководству:
 
-- [docs/PROJECTS.md](docs/PROJECTS.md): все 112 репозиториев, что каждый даёт и что ему нужно;
+- [docs/PROJECTS.md](docs/PROJECTS.md): все 134 репозитория, что каждый даёт и что ему нужно;
 - [docs/DATA.md](docs/DATA.md): файлы данных в публичных Releases;
 - [docs/DEPENDENCIES.md](docs/DEPENDENCIES.md): submodules и откуда их брать;
 - [tools/](tools/): скрипты восстановления и проверки;
@@ -20,7 +20,7 @@
 
 | Место | Что там | Объём | Что случится, если пропадёт |
 |---|---|---|---|
-| 112 форков в [github.com/ankelkoss](https://github.com/ankelkoss?tab=repositories) | Код, история, чертежи | около 6 ГБ | Основная часть архива |
+| 134 форка в [github.com/ankelkoss](https://github.com/ankelkoss?tab=repositories) | Код, история, чертежи | около 7 ГБ | Основная часть архива |
 | Releases шести форков | Датасеты и карты | 77 ГБ, 154 файла | [Список](docs/DATA.md) |
 | Этот репозиторий | Каталог, инструкции, снимок Issues и PR | несколько МБ | Потеряется понимание, что откуда |
 | [3d-scanning-external-materials-private](https://github.com/ankelkoss/3d-scanning-external-materials-private) (приватный) | Файлы без разрешения на публикацию, реестр ссылок, снимки страниц | 42 ГБ, 49 файлов | Эти файлы многие уже не отдаются |
@@ -39,16 +39,17 @@
 | 5 декабря | Часть файлов скачана вами вручную в Drive. Повторный аудит нашёл пробелы: драйверы Livox, зависимости, submodules, ссылки во вложенной документации. Добавлены ещё форки, снимок Issues, Docker-образ FAST_LIO |
 | 7 декабря | Подтверждены все 43 дополнительных форка (GitHub ограничивал скорость их создания), исправлены две записи реестра |
 | 8 декабря | Написано это руководство, весь архив перепроверен скриптом `tools/verify_archive.py` |
+| 8 декабря, позже | Добавлены 22 форка: библиотеки из инструкций авторов и недостающие вложенные submodules. Цепочки submodules пройдены вглубь по закреплённым commit-ам |
 
 Правила, по которым принимались решения:
 
 - ветки и теги авторов не переписывались;
 - большие уникальные файлы кладутся в Releases;
 - публично выкладывалось только то, что разрешает лицензия, остальное ушло в приватный репозиторий;
-- неизменённые общедоступные датасеты (KITTI, NCLT, Hilti, Replica) и крупные библиотеки (PCL, OpenCV, Eigen, Ceres, GTSAM, CUDA) не копировались;
+- неизменённые общедоступные датасеты (KITTI, NCLT, Hilti, Replica) и крупные библиотеки (PCL, OpenCV, Eigen, Ceres, CUDA) не копировались; GTSAM позже всё же скопирован форком;
 - изменённые авторами версии библиотек копировались (`ceres-solver`, `kaolin`, `gsplat`, `nerfacc`).
 
-Первые 69 репозиториев перечислены в `repositories` файла [archive-index.json](archive-index.json), добавленные позже 43 — в `additional_repositories`.
+Первые 69 репозиториев перечислены в `repositories` файла [archive-index.json](archive-index.json), добавленные позже 65 (43 от 5 декабря и 22 от 8 декабря) — в `additional_repositories`.
 
 ## 4. Как из этого получается сканер
 
@@ -90,21 +91,50 @@
 
 `MultiMap`, модуль карты из DALIO, опубликован открыто и лежит в архиве.
 
-### Внешние зависимости, которые не копировались
+### Библиотеки из инструкций авторов
 
-Инструкции авторов предлагают скачать их из чужих репозиториев:
+Эти библиотеки авторы предлагают скачать из чужих репозиториев. С 8 декабря у вас есть их форки со всеми ветками и тегами:
 
-| Что | Кому нужно | Замечание |
+| Форк | Кому нужен | Какую версию брать |
 |---|---|---|
-| [strasdat/Sophus](https://github.com/strasdat/Sophus), commit `a621ff` | FAST-LIVO, FAST-LIVO2, FAST-LIVO2-RTK | Нужна старая версия именно с этого commit |
-| [bitcat-tech/Sophus](https://github.com/bitcat-tech/Sophus) | UMI-3D | Небольшой сторонний репозиторий |
-| [HKUST-Aerial-Robotics/gnss_comm](https://github.com/HKUST-Aerial-Robotics/gnss_comm) | FAST-LIVO2-RTK | Обмен данными GNSS |
-| [borglab/gtsam](https://github.com/borglab/gtsam) | FAST-LIVO2-RTK, HBA, LAMM, STD, Voxel-SLAM и другие | Версии различаются, см. раздел 6 |
-| [hku-mars/IPC](https://github.com/hku-mars/IPC), [osqp](https://github.com/osqp/osqp), [osqp-eigen](https://github.com/robotology/osqp-eigen) | slope_inspection | |
-| [BadgerTechnologies/geometry2](https://github.com/BadgerTechnologies/geometry2) | Point-LIO | |
-| PCL, OpenCV, Eigen, Ceres, ROS, CUDA | почти все | Большие известные проекты |
+| [Sophus](https://github.com/ankelkoss/Sophus) | FAST-LIVO, FAST-LIVO2, FAST-LIVO2-RTK | commit `a621ff` |
+| [Sophus_bitcat-tech](https://github.com/ankelkoss/Sophus_bitcat-tech) | UMI-3D | основная ветка |
+| [gnss_comm](https://github.com/ankelkoss/gnss_comm) | FAST-LIVO2-RTK | основная ветка |
+| [gtsam](https://github.com/ankelkoss/gtsam) | FAST-LIVO2-RTK, HBA, LAMM, STD, Voxel-SLAM и другие | тег `4.0.3` (Voxel-SLAM, LAMM, LTAOM) или `4.1.1` (HBA) |
+| [IPC](https://github.com/ankelkoss/IPC) | slope_inspection | основная ветка |
+| [osqp](https://github.com/ankelkoss/osqp) | IPC, slope_inspection | ниже 0.6.3, например тег `v0.6.2` |
+| [qdldl](https://github.com/ankelkoss/qdldl) | приходит вместе с osqp как submodule | slope_inspection просит ниже 0.1.7 |
+| [osqp-eigen](https://github.com/ankelkoss/osqp-eigen) | IPC, slope_inspection | основная ветка |
+| [geometry2](https://github.com/ankelkoss/geometry2) | Point-LIO | ветка `throttle-tf-repeated-data-error` |
 
-Ещё 12 вложенных submodules внутри дополнительных форков не заархивированы, список в [docs/DEPENDENCIES.md](docs/DEPENDENCIES.md). Для M2Mapping это три репозитория: `NVIDIA/cutlass`, `fmtlib/fmt` и `Po-Hsun-Su/pytorch-ssim`.
+Например, нужный Sophus:
+
+```powershell
+git clone https://github.com/ankelkoss/Sophus C:\3d\Sophus
+```
+
+```powershell
+git -C C:\3d\Sophus checkout a621ff
+```
+
+Не скопированы:
+
+- PCL, OpenCV, Eigen, Ceres, ROS, CUDA и обычные системные пакеты: большие известные проекты;
+- `fmt.zip` из [Release проекта IPC](https://github.com/hku-mars/IPC/releases/tag/v0.1) (около 900 КБ). README проекта IPC просит скачать именно его, а форк Releases не переносит.
+
+### Submodules
+
+Все submodules, на которые ссылаются архивные проекты, включая вложенные, теперь есть в ваших форках. Список прямых ссылок — в [docs/DEPENDENCIES.md](docs/DEPENDENCIES.md).
+
+**Одна оговорка про прошивку PULSAR.** Три закреплённых commit-а не лежат ни на одной ветке или теге ваших форков:
+
+| Форк | Commit | Путь внутри PULSAR_PX4 |
+|---|---|---|
+| [Matrix](https://github.com/ankelkoss/Matrix) | `84014f10b9` | `src/lib/matrix` |
+| [ecl](https://github.com/ankelkoss/ecl) | `5ead6fbf47` | `src/lib/ecl` |
+| [c_library_v2](https://github.com/ankelkoss/c_library_v2) | `c9d8422aea` | `mavlink/include/mavlink/v2.0` |
+
+Сейчас GitHub их отдаёт, но ветками они не закреплены, и в копию `git clone --mirror` (раздел 8.5) не попадают.
 
 ### Данные, которые не получены или сознательно пропущены
 
@@ -150,11 +180,11 @@
 |---|---|---|
 | Только некоммерческое использование | датасет R3LIVE (CC BY-NC-SA 4.0), датасет Mesh-Learner (CC BY-NC 4.0), `simple-knn` (лицензия Gaussian Splatting), `kaolin-wisp` (лицензия NVIDIA), часть `kaolin` в папке `kaolin/non_commercial` | В коммерческом продукте использовать нельзя |
 | Авторы пишут «только академическое» или «личное и академическое» | FAST-LIVO, M-detector, r3live, ImMesh, STD, код BDM | За коммерческой лицензией обращаются к авторам, адреса в README |
-| GPL-2.0 или GPL-3.0 | большинство SLAM, калибровки и железа HKU-MaRS | Распространяя продукт с этим кодом, придётся открыть исходники |
+| GPL-2.0 или GPL-3.0 | большинство SLAM, калибровки и железа HKU-MaRS; `gnss_comm`, модели `FlightGear-*` | Распространяя продукт с этим кодом, придётся открыть исходники |
 | Лицензии в LICENSE нет, но README называет GPLv2 | ImMesh, VoxelMap, lidar_car_platfrom, rxlive_handheld | Уточнить у авторов |
 | Противоречие | LTAOM: файл LICENSE — Apache-2.0, README — GPLv2 | Уточнить у авторов |
-| Лицензия не указана | btc_descriptor, LAMM, DALIO, FAST-LIVO-RS, My_solidworks (кроме подпапки livox_handhold), gsplat_cpp, kaolin_wisp_cpp, nerfacc_cpp, tcnn_binding, ply_utils, llog и другие | По умолчанию все права у автора |
-| Разрешительные | Global-LVBA (MIT), SUPER-Hardware (MIT), UMI-3D-Hardware (Apache-2.0), датасеты UMI-3D (MIT), драйверы и SDK Livox (MIT), nerfacc (MIT), gsplat (Apache-2.0) | Можно использовать с сохранением уведомлений |
+| Лицензия не указана | btc_descriptor, LAMM, DALIO, FAST-LIVO-RS, My_solidworks (кроме подпапки livox_handhold), gsplat_cpp, kaolin_wisp_cpp, nerfacc_cpp, tcnn_binding, ply_utils, llog, `IPC`, `Sophus_bitcat-tech` и другие | По умолчанию все права у автора |
+| Разрешительные | Global-LVBA (MIT), SUPER-Hardware (MIT), UMI-3D-Hardware (Apache-2.0), датасеты UMI-3D (MIT), драйверы и SDK Livox (MIT), nerfacc (MIT), gsplat (Apache-2.0), Sophus (MIT), GTSAM (BSD, внутри есть сторонний код со своими условиями), osqp и qdldl (Apache-2.0), osqp-eigen (BSD-3) | Можно использовать с сохранением уведомлений |
 
 Лицензия каждого репозитория по данным GitHub есть в [README.md](README.md). GitHub видит только файл LICENSE, поэтому README проекта проверяйте тоже.
 
@@ -181,8 +211,12 @@ git -c include.path=C:/3d/catalog/tools/archive-mirrors.gitconfig -c core.longpa
 | Проект | Submodules из ваших форков | Что пришло извне |
 |---|---|---|
 | FAST_LIO, Global-LVBA | 1 из 1 | ничего |
-| M2Mapping | 15 из 18 | cutlass, fmt, pytorch-ssim |
-| GS-SDF | 11 из 13 | cutlass, fmt |
+| M2Mapping | 18 из 18 | ничего |
+| GS-SDF | 13 из 13 | ничего |
+| osqp, тег `v0.6.2` | 1 из 1 | ничего |
+| OpticalFlow | 1 из 1 | ничего |
+| PX4-FlightGear-Bridge | 4 из 4 | ничего |
+| libuavcan, версия из PULSAR | 3 из 3 | ничего |
 | PULSAR | см. ниже | |
 
 Остальные проекты с submodules так не проверялись. Повторяйте ключ `-c include.path=...` и при последующих `git submodule update`. Глобальные настройки Git не меняются.
@@ -201,7 +235,13 @@ git -c include.path=C:/3d/catalog/tools/archive-mirrors.gitconfig -c core.longpa
 git -c include.path=C:/3d/catalog/tools/archive-mirrors.gitconfig -c core.longpaths=true -C C:\3d\PULSAR\3-PX4_Firmware\PULSAR_PX4 submodule update --init
 ```
 
-Так все 13 прямых submodules прошивки приходят из ваших форков. Более глубокие (модели симуляторов, генераторы протоколов) частично внешние.
+Так все 13 прямых submodules прошивки приходят из ваших форков. Вложенные в них берутся ещё одной командой. Из прямых submodules в ней нет только `c_library_v2`, на котором Git останавливается:
+
+```powershell
+git -c include.path=C:/3d/catalog/tools/archive-mirrors.gitconfig -c core.longpaths=true -C C:\3d\PULSAR\3-PX4_Firmware\PULSAR_PX4 submodule update --init --recursive -- src/drivers/uavcan/libuavcan Tools/jMAVSim Tools/sitl_gazebo src/lib/matrix src/lib/ecl boards/atlflight/cmake_hexagon src/drivers/gps/devices src/modules/micrortps_bridge/micro-CDR platforms/nuttx/NuttX/nuttx platforms/nuttx/NuttX/apps platforms/qurt/dspal Tools/flightgear_bridge
+```
+
+При проверке 8 декабря так получены 22 submodule прошивки, все на нужных commit-ах и только из ваших форков. Не получить лишь `mavlink-generator` внутри `c_library_v2`: у него нет адреса.
 
 Несколько названий отличаются:
 
@@ -212,6 +252,14 @@ git -c include.path=C:/3d/catalog/tools/archive-mirrors.gitconfig -c core.longpa
 | `PX4/uavcan` | `uavcan` (у авторов теперь `PX4/libuavcan`) |
 | `PX4/sitl_gazebo` | `sitl_gazebo` (теперь `PX4/PX4-SITL_gazebo-classic`) |
 | `PX4/Matrix`, `PX4/ecl`, `PX4/GpsDrivers` | `Matrix`, `ecl`, `GpsDrivers` (теперь с префиксом `PX4-`) |
+| `bitcat-tech/Sophus` | `Sophus_bitcat-tech` (имя `Sophus` занято версией strasdat) |
+| `PX4/OpticalFlow`, `PX4/PX4-OpticalFlow` | `OpticalFlow` |
+| `robotology/osqp-eigen`, `gbionics/osqp-eigen` | `osqp-eigen` |
+| `oxfordcontrol/qdldl` (старые версии osqp) | `qdldl` |
+| `UAVCAN/dsdl`, `UAVCAN/pyuavcan` (старый libuavcan) | `DSDL`, `pydronecan` |
+| `PX4/klt_feature_tracker` | `klt_feature_tracker`, ветка `pr-cmake` (добавлена из копии PX4) |
+
+Git подменяет адрес по его началу. Если чужой репозиторий называется похоже на архивный и не клонируется с этим файлом, уберите ключ `-c include.path=...` или допишите исключение, как в конце файла.
 
 ### 8.2. Файлы из Releases
 
@@ -251,7 +299,7 @@ python -X utf8 -c "import gzip,json; d=json.load(gzip.open('upstream-issues/FAST
 
 ### 8.5. Копия всего на свой диск
 
-Нужно примерно 130 ГБ: около 6 ГБ кода, 77 ГБ публичных и 42 ГБ приватных файлов. Все репозитории с историей (запускать из `C:\3d\catalog`):
+Нужно примерно 130 ГБ: около 7 ГБ кода, 77 ГБ публичных и 42 ГБ приватных файлов. Все репозитории с историей (запускать из `C:\3d\catalog`):
 
 ```powershell
 $i = Get-Content -Raw -Encoding UTF8 archive-index.json | ConvertFrom-Json; @($i.repositories) + @($i.additional_repositories) | ForEach-Object { git clone --mirror $_.fork_url "C:\3d\mirrors\$($_.name).git" }
@@ -277,7 +325,7 @@ gh release list -R ankelkoss/3d-scanning-external-materials-private -L 100 --jso
 python tools\verify_archive.py --private C:\3d\private
 ```
 
-Скрипт только читает. Он сверяет ветки и теги всех 112 форков, файлы Releases, снимок Issues, реестр ссылок и снимки страниц, а в конце пишет `PASS` или список ошибок. 8 декабря результат был `PASS`: 1173 ветки и тега, 154 публичных файла, 110 приватных assets, 43 снимка страниц.
+Скрипт только читает. Он сверяет ветки и теги всех 134 форков, файлы Releases, снимок Issues, реестр ссылок и снимки страниц, а в конце пишет `PASS` или список ошибок. 8 декабря результат был `PASS`: 1823 ветки и тега, 154 публичных файла, 110 приватных assets, 43 снимка страниц.
 
 Эталон для публичных файлов (`docs/public-assets.json`) составлен 8 декабря и сверен с контрольными суммами, опубликованными вместе с файлами при загрузке, и с отчётом прошлого аудита: все 88 файлов и частей совпали.
 
@@ -315,7 +363,8 @@ python tools\verify_archive.py --private C:\3d\private
 - [ ] Скопировать 19 записей FAST-LIVO2-Dataset в свой Drive («Создать копию»), пока ссылка жива.
 - [ ] Сделать копию архива на диск (раздел 8.5).
 - [ ] Решить, нужны ли вам файлы, которые есть только в Drive, и сделать им вторую копию.
-- [ ] Заархивировать внешние зависимости из раздела 5, прежде всего Sophus и gnss_comm.
+- [ ] Закрепить ветками три commit-а прошивки PULSAR (раздел 5).
+- [ ] Сохранить `fmt.zip` из Release проекта IPC (раздел 5).
 - [ ] Запросить код DALIO, FAST-LIVO-RS или BDM, если он понадобится.
 - [ ] Собрать выбранный стек и сохранить готовое окружение.
 

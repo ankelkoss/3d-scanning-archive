@@ -120,6 +120,20 @@
 | [rpg_vikit](https://github.com/ankelkoss/rpg_vikit) | Модели камер и математика, версия xuankuzcr | FAST-LIVO2, FAST-LIVO2-RTK | ядро |
 | [rpg_vikit_uzh-rpg](https://github.com/ankelkoss/rpg_vikit_uzh-rpg) | Оригинальный Vikit | FAST-LIVO | по задаче |
 
+## Внешние библиотеки из инструкций авторов
+
+Это чужие библиотеки, скопированные, чтобы сборка не зависела от их адресов.
+
+| Проект | Что это | Кому нужен | Значимость |
+|---|---|---|---|
+| [Sophus](https://github.com/ankelkoss/Sophus) | Группы Ли для C++; брать commit `a621ff` | FAST-LIVO, FAST-LIVO2, FAST-LIVO2-RTK | ядро |
+| [Sophus_bitcat-tech](https://github.com/ankelkoss/Sophus_bitcat-tech) | Другая версия Sophus | UMI-3D | по задаче |
+| [gtsam](https://github.com/ankelkoss/gtsam) | Факторные графы; версии 4.0.3 и 4.1.1 в тегах | HBA, Voxel-SLAM, LAMM, STD, LTAOM и другие | ядро |
+| [gnss_comm](https://github.com/ankelkoss/gnss_comm) | Сырые измерения GNSS | FAST-LIVO2-RTK | по задаче (улица) |
+| [geometry2](https://github.com/ankelkoss/geometry2) | tf2 с доработкой против спама в логе | Point-LIO | по задаче |
+| [IPC](https://github.com/ankelkoss/IPC) | Планирование и управление квадрокоптером | slope_inspection | справка |
+| [osqp](https://github.com/ankelkoss/osqp), [qdldl](https://github.com/ankelkoss/qdldl), [osqp-eigen](https://github.com/ankelkoss/osqp-eigen) | Решатель квадратичных задач и обёртка для Eigen | IPC, slope_inspection | справка |
+
 ## Симуляция, применения, инструменты
 
 | Проект | Что это | Значимость |
@@ -156,6 +170,8 @@
 | [cub](https://github.com/ankelkoss/cub), [glm](https://github.com/ankelkoss/glm) | Библиотеки внутри kaolin и gsplat |
 | [pycolmap](https://github.com/ankelkoss/pycolmap), [tensorf](https://github.com/ankelkoss/tensorf), [barf](https://github.com/ankelkoss/barf), [tineuvox](https://github.com/ankelkoss/tineuvox), [kplanes](https://github.com/ankelkoss/kplanes) | Примеры и тесты скорости внутри nerfacc |
 | [SiftGPU](https://github.com/ankelkoss/SiftGPU) | Поиск особых точек на GPU, submodule Global-LVBA |
+| [cutlass](https://github.com/ankelkoss/cutlass), [fmt](https://github.com/ankelkoss/fmt), [cmrc](https://github.com/ankelkoss/cmrc) | Вложенные части tiny-cuda-nn |
+| [pytorch-ssim](https://github.com/ankelkoss/pytorch-ssim) | Метрика качества картинки внутри barf |
 | [ceres-solver](https://github.com/ankelkoss/ceres-solver) | Версия Ceres автора R3LIVE под Windows и Visual Studio 2017 |
 
 ## Части прошивки PULSAR_PX4
@@ -170,3 +186,7 @@
 | [GpsDrivers](https://github.com/ankelkoss/GpsDrivers) | Драйверы GPS |
 | [jMAVSim](https://github.com/ankelkoss/jMAVSim), [sitl_gazebo](https://github.com/ankelkoss/sitl_gazebo), [PX4-FlightGear-Bridge](https://github.com/ankelkoss/PX4-FlightGear-Bridge) | Симуляторы |
 | [cmake_hexagon](https://github.com/ankelkoss/cmake_hexagon), [dspal](https://github.com/ankelkoss/dspal) | Сборка под процессоры Qualcomm |
+| [DSDL](https://github.com/ankelkoss/DSDL), [pydronecan](https://github.com/ankelkoss/pydronecan) | Описания сообщений и Python-инструменты внутри uavcan |
+| [jMAVlib](https://github.com/ankelkoss/jMAVlib) | Библиотека MAVLink внутри jMAVSim |
+| [OpticalFlow](https://github.com/ankelkoss/OpticalFlow), [klt_feature_tracker](https://github.com/ankelkoss/klt_feature_tracker) | Оптический поток внутри sitl_gazebo |
+| [FlightGear-Rascal](https://github.com/ankelkoss/FlightGear-Rascal), [FlightGear-TF-G1](https://github.com/ankelkoss/FlightGear-TF-G1), [FlightGear-TF-R1](https://github.com/ankelkoss/FlightGear-TF-R1), [FlightGear-TF-G2](https://github.com/ankelkoss/FlightGear-TF-G2) | Модели аппаратов внутри PX4-FlightGear-Bridge |

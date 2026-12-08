@@ -233,7 +233,7 @@
 
 - Неизменённые upstream-библиотеки и стандартные пакеты не дублируются; их авторские модификации и project-specific repack архивируются.
 - KITTI, NCLT, Hilti, Replica и другие независимо доступные публичные датасеты.
-- Научные статьи, arXiv, ROS, CUDA, PCL, OpenCV, Eigen, Ceres, GTSAM и стандартные драйверы.
+- Научные статьи, arXiv, ROS, CUDA, PCL, OpenCV, Eigen, Ceres и стандартные драйверы.
 
 ### Приватный архив внешних ссылок
 
@@ -350,6 +350,42 @@
 
 Найдено 29 ссылок на датасеты и образы во вложенной документации, которых не было в реестре; решения по ним — в разделе «Дополнительно найденные ссылки» файла [external-materials.md](external-materials.md). Из них получены и сохранены в приватном архиве `lidar_imu_dataset.zip` (IKFoM), `calibration.yaml` и `Bright_Screen_Wall.bag` (Global-LVBA / FAST-LIVO2-Dataset). Остальные 19 файлов папки FAST-LIVO2-Dataset Google Drive не отдаёт (Quota exceeded): для них нужна ручная копия «Создать копию» в Drive.
 <!-- extra:end -->
+
+## Дополнение 2026-12-08
+
+Добавлено 22 форка: библиотеки, которые инструкции авторов предлагают скачать из чужих репозиториев, и недостающие вложенные submodules. Ветки (324) и теги (326) сверены: пропусков 0, расхождений 0. В `klt_feature_tracker` дополнительно создана ветка `pr-cmake` из копии PX4: без неё нужный commit не был закреплён в форке.
+
+### Внешние зависимости сборки
+
+| Проект | Назначение | Оригинал | Форк | Лицензия | Ветки / теги |
+|---|---|---|---|---|---:|
+| Sophus | Группы Ли для C++. FAST-LIVO, FAST-LIVO2 и FAST-LIVO2-RTK требуют старый commit a621ff. | [original](https://github.com/strasdat/Sophus) | [archive](https://github.com/ankelkoss/Sophus) | NOASSERTION | 14 / 7 |
+| Sophus_bitcat-tech | Версия Sophus, которую просит инструкция UMI-3D. | [original](https://github.com/bitcat-tech/Sophus) | [archive](https://github.com/ankelkoss/Sophus_bitcat-tech) | не указана | 1 / 0 |
+| gnss_comm | Определения и функции для сырых измерений GNSS; нужен FAST-LIVO2-RTK. | [original](https://github.com/HKUST-Aerial-Robotics/gnss_comm) | [archive](https://github.com/ankelkoss/gnss_comm) | GPL-3.0 | 1 / 0 |
+| gtsam | Библиотека факторных графов; нужна HBA, LAMM, STD, Voxel-SLAM, FAST-LIVO2-RTK и другим. | [original](https://github.com/borglab/gtsam) | [archive](https://github.com/ankelkoss/gtsam) | NOASSERTION | 136 / 54 |
+| IPC | Планирование и управление квадрокоптером HKU-MaRS; нужен slope_inspection. | [original](https://github.com/hku-mars/IPC) | [archive](https://github.com/ankelkoss/IPC) | не указана | 1 / 1 |
+| osqp | Решатель квадратичных задач; IPC просит версию ниже 0.6.3. | [original](https://github.com/osqp/osqp) | [archive](https://github.com/ankelkoss/osqp) | Apache-2.0 | 52 / 19 |
+| osqp-eigen | Обёртка OSQP для Eigen; нужна IPC и slope_inspection. | [original](https://github.com/robotology/osqp-eigen) | [archive](https://github.com/ankelkoss/osqp-eigen) | BSD-3-Clause | 9 / 18 |
+| geometry2 | tf2 с ветками BadgerTechnologies; Point-LIO предлагает его против потока сообщений в логе. | [original](https://github.com/BadgerTechnologies/geometry2) | [archive](https://github.com/ankelkoss/geometry2) | не указана | 17 / 57 |
+
+### Вложенные submodules зависимостей
+
+| Проект | Назначение | Оригинал | Форк | Лицензия | Ветки / теги |
+|---|---|---|---|---|---:|
+| qdldl | LDL-разложение; submodule osqp версий 0.6.x, slope_inspection просит версию ниже 0.1.7. | [original](https://github.com/osqp/qdldl) | [archive](https://github.com/ankelkoss/qdldl) | Apache-2.0 | 18 / 10 |
+| cutlass | Матричные операции CUDA; submodule tiny-cuda-nn. | [original](https://github.com/NVIDIA/cutlass) | [archive](https://github.com/ankelkoss/cutlass) | NOASSERTION | 33 / 70 |
+| fmt | Форматирование строк C++; submodule tiny-cuda-nn. | [original](https://github.com/fmtlib/fmt) | [archive](https://github.com/ankelkoss/fmt) | MIT | 7 / 59 |
+| cmrc | Встраивание ресурсов в CMake; submodule tiny-cuda-nn. | [original](https://github.com/vector-of-bool/cmrc) | [archive](https://github.com/ankelkoss/cmrc) | MIT | 1 / 2 |
+| pytorch-ssim | Метрика SSIM для PyTorch; submodule barf. | [original](https://github.com/Po-Hsun-Su/pytorch-ssim) | [archive](https://github.com/ankelkoss/pytorch-ssim) | NOASSERTION | 1 / 1 |
+| DSDL | Описания сообщений DroneCAN; submodule uavcan. | [original](https://github.com/dronecan/DSDL) | [archive](https://github.com/ankelkoss/DSDL) | MIT | 8 / 0 |
+| pydronecan | DroneCAN на Python; submodule uavcan. | [original](https://github.com/dronecan/pydronecan) | [archive](https://github.com/ankelkoss/pydronecan) | MIT | 2 / 28 |
+| jMAVlib | Java-библиотека MAVLink; submodule jMAVSim. | [original](https://github.com/PX4/jMAVlib) | [archive](https://github.com/ankelkoss/jMAVlib) | не указана | 4 / 0 |
+| OpticalFlow | Расчёт оптического потока PX4; submodule sitl_gazebo. | [original](https://github.com/PX4/OpticalFlow) | [archive](https://github.com/ankelkoss/OpticalFlow) | BSD-3-Clause | 9 / 0 |
+| klt_feature_tracker | Отслеживание особых точек; submodule OpticalFlow. | [original](https://github.com/ethz-ait/klt_feature_tracker) | [archive](https://github.com/ankelkoss/klt_feature_tracker) | BSD-3-Clause | 1 / 0 |
+| FlightGear-Rascal | Модель самолёта для FlightGear; submodule PX4-FlightGear-Bridge. | [original](https://github.com/ThunderFly-aerospace/FlightGear-Rascal) | [archive](https://github.com/ankelkoss/FlightGear-Rascal) | GPL-3.0 | 2 / 0 |
+| FlightGear-TF-G1 | Модель автожира TF-G1; submodule PX4-FlightGear-Bridge. | [original](https://github.com/ThunderFly-aerospace/FlightGear-TF-G1) | [archive](https://github.com/ankelkoss/FlightGear-TF-G1) | GPL-3.0 | 3 / 0 |
+| FlightGear-TF-R1 | Модель аппарата TF-R1; submodule PX4-FlightGear-Bridge. | [original](https://github.com/ThunderFly-aerospace/FlightGear-TF-R1) | [archive](https://github.com/ankelkoss/FlightGear-TF-R1) | GPL-3.0 | 2 / 0 |
+| FlightGear-TF-G2 | Модель автожира TF-G2; submodule PX4-FlightGear-Bridge. | [original](https://github.com/ThunderFly-aerospace/FlightGear-TF-G2) | [archive](https://github.com/ankelkoss/FlightGear-TF-G2) | GPL-3.0 | 2 / 0 |
 
 ## Проверка целостности
 

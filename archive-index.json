@@ -10161,8 +10161,4326 @@
       "upstream_tags": [],
       "source_current_name": null,
       "releases": []
+    },
+    {
+      "name": "Sophus",
+      "source": "strasdat/Sophus",
+      "source_url": "https://github.com/strasdat/Sophus",
+      "fork": "ankelkoss/Sophus",
+      "fork_url": "https://github.com/ankelkoss/Sophus",
+      "category": "Внешние зависимости сборки",
+      "description_ru": "Группы Ли для C++. FAST-LIVO, FAST-LIVO2 и FAST-LIVO2-RTK требуют старый commit a621ff.",
+      "license": "NOASSERTION",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "d0b7315a0d90fc6143defa54596a3a95d9fa10ec",
+      "upstream_branches": [
+        {
+          "name": "cuda-ci",
+          "target": {
+            "oid": "9317f0c0185e6a38ac6df0a4705d604e9a505d93"
+          }
+        },
+        {
+          "name": "docs",
+          "target": {
+            "oid": "da328db3551f378ad7cd96b3b071495db9847175"
+          }
+        },
+        {
+          "name": "docs_main",
+          "target": {
+            "oid": "593bd30db55ee3e9ea7a783459af32ee2f04f58b"
+          }
+        },
+        {
+          "name": "feat-average-iterable",
+          "target": {
+            "oid": "33bbca3e99dffacfd686b48d0af123be31210572"
+          }
+        },
+        {
+          "name": "feat-average-iterable-rebased",
+          "target": {
+            "oid": "47b84920c612166fc1052065a56347b818624896"
+          }
+        },
+        {
+          "name": "feat-constexpr-change",
+          "target": {
+            "oid": "605e2033b18f8b44c62d26d827cb9be828ff8ad2"
+          }
+        },
+        {
+          "name": "feat-interval-tests",
+          "target": {
+            "oid": "b00fe95f2f89febcf8b79d45dc19e0d10dc47291"
+          }
+        },
+        {
+          "name": "feat-subgroup-assignment",
+          "target": {
+            "oid": "d8e833139d3e1193a23e0a077cdf17c24b0fa2c2"
+          }
+        },
+        {
+          "name": "fix-compile-issue",
+          "target": {
+            "oid": "1c8fd6ac0b56e48d2bdcd6f1cf4c7cce52597188"
+          }
+        },
+        {
+          "name": "fix-unbounded",
+          "target": {
+            "oid": "c3d7fb0e11adb496a5a8fa7fb79e9d78072e7e20"
+          }
+        },
+        {
+          "name": "gh_pages_beta",
+          "target": {
+            "oid": "f5fa7ddf00e87546de9b2fa69b3f8f3a991852c4"
+          }
+        },
+        {
+          "name": "main",
+          "target": {
+            "oid": "d0b7315a0d90fc6143defa54596a3a95d9fa10ec"
+          }
+        },
+        {
+          "name": "se2-protos",
+          "target": {
+            "oid": "ed85b14a159702ccf373e0020f35ab4c40520dc6"
+          }
+        },
+        {
+          "name": "sophus2",
+          "target": {
+            "oid": "27056f4e8aca3d36ffe6796149df5388c28767fc"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "1.22.10",
+          "target": {
+            "oid": "de0f8d3d92bf776271e16de56d1803940ebccab9"
+          }
+        },
+        {
+          "name": "1.22.4",
+          "target": {
+            "oid": "f01f91d3cdedcde475c345c4d537845096164de9"
+          }
+        },
+        {
+          "name": "1.24.6",
+          "target": {
+            "oid": "d0b7315a0d90fc6143defa54596a3a95d9fa10ec"
+          }
+        },
+        {
+          "name": "1.24.6-rc1",
+          "target": {
+            "oid": "d3953307b8e9b673072d21a4ddab07c2b024a5a7"
+          }
+        },
+        {
+          "name": "v0.9.5",
+          "target": {
+            "oid": "b3335810700374af74dbb05fa7d584baa9580596"
+          }
+        },
+        {
+          "name": "v1.0.0",
+          "target": {
+            "oid": "db218a249202fe63ac13248b5f565b0d385f6640"
+          }
+        },
+        {
+          "name": "v1.0.0-rc0",
+          "target": {
+            "oid": "7ee4ed806e8d14d370e201c77b5b5c14987591e6"
+          }
+        }
+      ],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "Sophus_bitcat-tech",
+      "source": "bitcat-tech/Sophus",
+      "source_url": "https://github.com/bitcat-tech/Sophus",
+      "fork": "ankelkoss/Sophus_bitcat-tech",
+      "fork_url": "https://github.com/ankelkoss/Sophus_bitcat-tech",
+      "category": "Внешние зависимости сборки",
+      "description_ru": "Версия Sophus, которую просит инструкция UMI-3D.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "dc5df5c876e8a37d84e98ad515c41c2323f9e5c8",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "dc5df5c876e8a37d84e98ad515c41c2323f9e5c8"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "gnss_comm",
+      "source": "HKUST-Aerial-Robotics/gnss_comm",
+      "source_url": "https://github.com/HKUST-Aerial-Robotics/gnss_comm",
+      "fork": "ankelkoss/gnss_comm",
+      "fork_url": "https://github.com/ankelkoss/gnss_comm",
+      "category": "Внешние зависимости сборки",
+      "description_ru": "Определения и функции для сырых измерений GNSS; нужен FAST-LIVO2-RTK.",
+      "license": "GPL-3.0",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "a2035fec1cc427bba184d25ff1fde8dcf23c9ce1",
+      "upstream_branches": [
+        {
+          "name": "main",
+          "target": {
+            "oid": "a2035fec1cc427bba184d25ff1fde8dcf23c9ce1"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "gtsam",
+      "source": "borglab/gtsam",
+      "source_url": "https://github.com/borglab/gtsam",
+      "fork": "ankelkoss/gtsam",
+      "fork_url": "https://github.com/ankelkoss/gtsam",
+      "category": "Внешние зависимости сборки",
+      "description_ru": "Библиотека факторных графов; нужна HBA, LAMM, STD, Voxel-SLAM, FAST-LIVO2-RTK и другим.",
+      "license": "NOASSERTION",
+      "archived_upstream": false,
+      "default_branch": "develop",
+      "default_commit": "ea29c3220fa152f50957340b203e6d9744ecc7ab",
+      "upstream_branches": [
+        {
+          "name": "4.1",
+          "target": {
+            "oid": "69a3a75195b65356d6e56669e5199d325c7962c9"
+          }
+        },
+        {
+          "name": "CayleyDerivative",
+          "target": {
+            "oid": "24c5cabf6f94bef2dbc7a7ca2d5e13fcac40ca27"
+          }
+        },
+        {
+          "name": "DecisionTree-cardinalities",
+          "target": {
+            "oid": "d72d3a05a21242a51a5bf72331ff3a65e1f1d607"
+          }
+        },
+        {
+          "name": "HessianSolverErrorReproduction",
+          "target": {
+            "oid": "56c1abfc936043a0391f01b934357f54f1f509ec"
+          }
+        },
+        {
+          "name": "ParallelCtest",
+          "target": {
+            "oid": "4eb6593aa00fb36fbeb7ded74c6d384c70712c77"
+          }
+        },
+        {
+          "name": "VIO_tmp_commit",
+          "target": {
+            "oid": "7216d785834283b89e2bda576dbfe10574d87d74"
+          }
+        },
+        {
+          "name": "analytical_gal",
+          "target": {
+            "oid": "18538dc292263c573a04539f01ed182de7581b94"
+          }
+        },
+        {
+          "name": "angle-triangulation-factor",
+          "target": {
+            "oid": "f5e15f63d2acf58ba6a7e32ca941e4c4fae34dca"
+          }
+        },
+        {
+          "name": "archive/aspn-imu_factors",
+          "target": {
+            "oid": "f1d7b39c76e90fea706d952109cb54274e4fb855"
+          }
+        },
+        {
+          "name": "archive/cholesky-consistency-before-split",
+          "target": {
+            "oid": "9012db85cd11b3368361baf7c3fade3928e981ac"
+          }
+        },
+        {
+          "name": "bug-negative-sigmas",
+          "target": {
+            "oid": "a472e7162b958b8031d7df3e8d43446a7b40e6ca"
+          }
+        },
+        {
+          "name": "bugfix/Huber",
+          "target": {
+            "oid": "4307cc85b9cb271a501799a1ea36bfad1da48714"
+          }
+        },
+        {
+          "name": "bugfix/gerry/python_jacobianfactor_rtti",
+          "target": {
+            "oid": "bb393460d936eb69a1bf6d4eb3c2531416df4717"
+          }
+        },
+        {
+          "name": "codex/between-jacobian-experiment",
+          "target": {
+            "oid": "141360be9a6c5d4e007bcfd686a56cad2b8fe59a"
+          }
+        },
+        {
+          "name": "codex/cholesky-consistency",
+          "target": {
+            "oid": "b86100a956f06fb1ca84a2bd3b79b03043522e77"
+          }
+        },
+        {
+          "name": "codex/cholesky-consistency-hybrid",
+          "target": {
+            "oid": "cfacbb38bfedfb802124c96acf3c0c772997a19f"
+          }
+        },
+        {
+          "name": "codex/cholesky-consistency-isam2",
+          "target": {
+            "oid": "add3d64cb107df09b3a7f7cbde03d30e29f0868b"
+          }
+        },
+        {
+          "name": "codex/cholesky-consistency-reusable",
+          "target": {
+            "oid": "3f462b8a09bbdbe0887c931f8253f2f76cc2408b"
+          }
+        },
+        {
+          "name": "codex/cholesky-consistency-sfm",
+          "target": {
+            "oid": "0878a67a492953b510cc996c3b0db909a04e27a4"
+          }
+        },
+        {
+          "name": "codex/cholesky-cuda",
+          "target": {
+            "oid": "8889c81c1f359b87075cc8e82dd1977292607e7e"
+          }
+        },
+        {
+          "name": "codex/conda-package-probes",
+          "target": {
+            "oid": "6c68e7318efbcc89edae3d3c3a6dbbb3956f0b9a"
+          }
+        },
+        {
+          "name": "codex/experiment-dense-dual-whitening",
+          "target": {
+            "oid": "442ae3a86fac58b6106e83c8bdb299a1ca208fae"
+          }
+        },
+        {
+          "name": "codex/fix-2950-manifold-ekf-covariance",
+          "target": {
+            "oid": "94df55c7e65f41a98ff28ddee3f3d7a44a387f76"
+          }
+        },
+        {
+          "name": "codex/fix-nightly-smart-pcg",
+          "target": {
+            "oid": "280393f34633a944dfd18f15cf7a53c2265e9a67"
+          }
+        },
+        {
+          "name": "codex/non-conda-compiler-cache",
+          "target": {
+            "oid": "2e239962f85366c2316804ff53c6afeaceb4f4b2"
+          }
+        },
+        {
+          "name": "codex/planning-learned-policies",
+          "target": {
+            "oid": "58f41d483801f5befb792d4e9ba04e8657afd914"
+          }
+        },
+        {
+          "name": "conjugate-gradient",
+          "target": {
+            "oid": "e2a00139ee2d6e0ffc757f0af6303de9860ac2b8"
+          }
+        },
+        {
+          "name": "copilot/fix-joint-marginal-ordering",
+          "target": {
+            "oid": "a18aa3c59d0b0a3b7ab388a1dc632fd6cd67f51c"
+          }
+        },
+        {
+          "name": "copilot/fix-windows-2022-cl-debug",
+          "target": {
+            "oid": "63fd7d886e68586a664e92afadf6a2c367c5e455"
+          }
+        },
+        {
+          "name": "copilot/sub-pr-2454",
+          "target": {
+            "oid": "53b268d33d7139d92d0ec8e2038e634eaefff32b"
+          }
+        },
+        {
+          "name": "dependabot/pip/wrap/pybind11/docs/certifi-2026.10.18",
+          "target": {
+            "oid": "98b9f9327bd3ead4c2c34f72bd09e76e4744403a"
+          }
+        },
+        {
+          "name": "develop",
+          "target": {
+            "oid": "ea29c3220fa152f50957340b203e6d9744ecc7ab"
+          }
+        },
+        {
+          "name": "develop-4.3",
+          "target": {
+            "oid": "7f19e3f43d5d38808b4f30617a187b253eb92b91"
+          }
+        },
+        {
+          "name": "discrete-eliminate-bug",
+          "target": {
+            "oid": "c96b9a999b08af92f1d3029f0c55dd3d92c17cfd"
+          }
+        },
+        {
+          "name": "doc/linear",
+          "target": {
+            "oid": "589216509e4d074e513671515616a035aa8d1f7c"
+          }
+        },
+        {
+          "name": "docs/ImuFactor",
+          "target": {
+            "oid": "d3cc0495af767907fddfbfa55959dc58c04c8593"
+          }
+        },
+        {
+          "name": "experimental/export-to-ppa-scripts",
+          "target": {
+            "oid": "213e87b7254cd60adeaf26383d3d7dbbb02ce04c"
+          }
+        },
+        {
+          "name": "factor-serialization",
+          "target": {
+            "oid": "e8e83303b4efca752869a1dae89a28015b62214f"
+          }
+        },
+        {
+          "name": "fan/add_range_factor_with_bias",
+          "target": {
+            "oid": "2c638b57ad1c75bcd2a032fe91c6e06f5f66f91a"
+          }
+        },
+        {
+          "name": "fan/fast_nm_factor",
+          "target": {
+            "oid": "374632c6484de75ad0db0ebd8281391c534dd19e"
+          }
+        },
+        {
+          "name": "fan/fix-32-bit-python",
+          "target": {
+            "oid": "f91aec7f8e6cd6b2e26869542d83b07552005cc9"
+          }
+        },
+        {
+          "name": "fan/remove_boost",
+          "target": {
+            "oid": "05e84650f5477f8616a568de9d11f0ede847e203"
+          }
+        },
+        {
+          "name": "fan/test_bench",
+          "target": {
+            "oid": "26abb9fc4360b59c0d2b268fed65a4d199f8d214"
+          }
+        },
+        {
+          "name": "fan/test_solver_sparse",
+          "target": {
+            "oid": "09038e8caaea6ada85cbff34130d9dcb5dbdfb94"
+          }
+        },
+        {
+          "name": "feature/1dsfm_param_change",
+          "target": {
+            "oid": "7d0f854bff89b64cbfa9ea1bd49c5c6b3080d52f"
+          }
+        },
+        {
+          "name": "feature/AHRSFix",
+          "target": {
+            "oid": "e170d18bdb82b2e72573554e884e6540ebf3e9e5"
+          }
+        },
+        {
+          "name": "feature/AdjointDerivatives",
+          "target": {
+            "oid": "2d75063ef2c05417dc8dda6ad7a852a04d3a92b0"
+          }
+        },
+        {
+          "name": "feature/BAD_ChartValue",
+          "target": {
+            "oid": "e972a9f4c518fb200540ac260b743bb523839fb4"
+          }
+        },
+        {
+          "name": "feature/BAD_local_coordinates_issue",
+          "target": {
+            "oid": "14466723115905bd7c1a34c7dd74eec12825f20f"
+          }
+        },
+        {
+          "name": "feature/BatchInPlace_intel_profiling",
+          "target": {
+            "oid": "e11f1b352764d47b3dbf61c1a7d28405d6ef0943"
+          }
+        },
+        {
+          "name": "feature/BetterExpMap",
+          "target": {
+            "oid": "6cab9459d945ac9bc8bf69857259294f093085b8"
+          }
+        },
+        {
+          "name": "feature/Eigen",
+          "target": {
+            "oid": "e4d75b190d37a420e4ae05fb5f39fa2ed9b39b01"
+          }
+        },
+        {
+          "name": "feature/GpsExpression",
+          "target": {
+            "oid": "c4ecf8b7b982a586aac3daa66cf696f12a44fed7"
+          }
+        },
+        {
+          "name": "feature/ManifoldTwoJacobians",
+          "target": {
+            "oid": "6e7317f0d23824daef1e0bcd3ddcc5e93f265f60"
+          }
+        },
+        {
+          "name": "feature/ModelFitting",
+          "target": {
+            "oid": "09b561c3b78072377f1b5af9d240831841a76422"
+          }
+        },
+        {
+          "name": "feature/SQP",
+          "target": {
+            "oid": "bc0febd371c582db5189df086f2f456ebbfff902"
+          }
+        },
+        {
+          "name": "feature/Sim3func",
+          "target": {
+            "oid": "30e6896bae2216a32a0dead1099b5064a7c35dbc"
+          }
+        },
+        {
+          "name": "feature/SimilarityStrasdat",
+          "target": {
+            "oid": "dbda6ca5c5b3c22ffd5d29fc40160b05621efce7"
+          }
+        },
+        {
+          "name": "feature/add_jacobians",
+          "target": {
+            "oid": "22fc20db7bd0f31ed158527a476c35c027472420"
+          }
+        },
+        {
+          "name": "feature/add_shuffle",
+          "target": {
+            "oid": "8bd6830ff6573e552241e318a329a83a276c9730"
+          }
+        },
+        {
+          "name": "feature/approximate_discrete",
+          "target": {
+            "oid": "34f9ab9e385bd3aef3dde764b4f1125633ae3f7f"
+          }
+        },
+        {
+          "name": "feature/biasedBetweenFactor",
+          "target": {
+            "oid": "fadebbb782594404718c48d1a020c0e6f1edd888"
+          }
+        },
+        {
+          "name": "feature/constrained_optimizer",
+          "target": {
+            "oid": "b01eda7887e68215805356dbee3d97d5658b5edd"
+          }
+        },
+        {
+          "name": "feature/coriolis",
+          "target": {
+            "oid": "549693db6b9efa65098df4f12875eb5622c4177c"
+          }
+        },
+        {
+          "name": "feature/dynamicExpressions",
+          "target": {
+            "oid": "7f6bf1c7f1417267d9aef2ec3ccb71d8620e2d59"
+          }
+        },
+        {
+          "name": "feature/easySLAM",
+          "target": {
+            "oid": "a677131da2715be81742a68fe660bc0dc21ad765"
+          }
+        },
+        {
+          "name": "feature/fast_containers",
+          "target": {
+            "oid": "b211e9506c014c0d6d4383388bff894b74b71b7d"
+          }
+        },
+        {
+          "name": "feature/fixlagsmoother_stable",
+          "target": {
+            "oid": "5d005b892f6ae8afd11c8e019fb407139b39101d"
+          }
+        },
+        {
+          "name": "feature/gal3-navigation",
+          "target": {
+            "oid": "b0ab57ceeaa0e2ce848e3eec4226b9747d5fd955"
+          }
+        },
+        {
+          "name": "feature/github_actions_ci",
+          "target": {
+            "oid": "299a28c6cb9e3dba8eef1548cd9bae51100ef7d3"
+          }
+        },
+        {
+          "name": "feature/global-constraint-solver",
+          "target": {
+            "oid": "c05b8a0e5f6e20d462b4485532f0d205935ba755"
+          }
+        },
+        {
+          "name": "feature/gncLogging",
+          "target": {
+            "oid": "d4cac2840856eb5729c5480fdc695b111532d711"
+          }
+        },
+        {
+          "name": "feature/hybrid_linearize",
+          "target": {
+            "oid": "cd4abfe23b3f832dc78beef57df003fccb5c091e"
+          }
+        },
+        {
+          "name": "feature/improve_qp",
+          "target": {
+            "oid": "08a40dc8c43c49a5baaa01012322d868f1eb4fd5"
+          }
+        },
+        {
+          "name": "feature/ipopt",
+          "target": {
+            "oid": "0667deff1361c4e755c9512a1df9b6decb72197a"
+          }
+        },
+        {
+          "name": "feature/lastOne",
+          "target": {
+            "oid": "3276367a4717c5be05a81860a51e0107af82e6e6"
+          }
+        },
+        {
+          "name": "feature/line3_example",
+          "target": {
+            "oid": "04d13e061a9780a58c1c95c9edeafeeb16c0635b"
+          }
+        },
+        {
+          "name": "feature/matlab_html",
+          "target": {
+            "oid": "6da2aba4de2c9d834f41c79af6b13474191035c0"
+          }
+        },
+        {
+          "name": "feature/matlab_unit_test",
+          "target": {
+            "oid": "95230f695315e3660975afbf0070e2ddbc57764a"
+          }
+        },
+        {
+          "name": "feature/matlab_wrapper",
+          "target": {
+            "oid": "ba24c29bfa695c1f41fb7d20d2dd53cc60a1e503"
+          }
+        },
+        {
+          "name": "feature/numericalHessian",
+          "target": {
+            "oid": "bf3830eefd1d958f8c081561c084fb00436bd5e7"
+          }
+        },
+        {
+          "name": "feature/py_wrapper_boost_shared_ptr",
+          "target": {
+            "oid": "959c8cf88aa6706214ecc19ee414740583efb8c2"
+          }
+        },
+        {
+          "name": "feature/refactor-clone",
+          "target": {
+            "oid": "d1f46ac851798120c16e8f4078576c8f473cfc01"
+          }
+        },
+        {
+          "name": "feature/removeRawMemoryAccess",
+          "target": {
+            "oid": "086e401920af92f1c6316f919cdbfed7b3710e09"
+          }
+        },
+        {
+          "name": "feature/resectioning",
+          "target": {
+            "oid": "779d2f76610ddc64cb84060b1525ca6428215125"
+          }
+        },
+        {
+          "name": "feature/scalelessBetween",
+          "target": {
+            "oid": "9ba5cf32dcd318a344a46ec1e82729ab61a34ded"
+          }
+        },
+        {
+          "name": "feature/serializeExpressions",
+          "target": {
+            "oid": "0e2fab1534ae9f22d4617db9981d15a18ddba1e8"
+          }
+        },
+        {
+          "name": "feature/switching",
+          "target": {
+            "oid": "b7a11462b827879dfcfc6845ac611f631fa2b2e0"
+          }
+        },
+        {
+          "name": "feature/symmetry-example",
+          "target": {
+            "oid": "9b2fb4f2d8fb8d02d536c985fd67ca933ed8db75"
+          }
+        },
+        {
+          "name": "feature/tbb_migration",
+          "target": {
+            "oid": "51b99b1e20d4adb0b24210edb90791b3d59ae6b3"
+          }
+        },
+        {
+          "name": "feature/tcmalloc",
+          "target": {
+            "oid": "0553df02f74dfeb400abaf08da288da5a9fdddae"
+          }
+        },
+        {
+          "name": "feature/threeview",
+          "target": {
+            "oid": "ecc0663ac9ab2c1a034592705b6fcb8d572e4bc6"
+          }
+        },
+        {
+          "name": "feature/timeEnormous",
+          "target": {
+            "oid": "64ad033aef3d2eaeb6ee90f950d2c848cc15ff77"
+          }
+        },
+        {
+          "name": "feature/unique_keys",
+          "target": {
+            "oid": "8d1345370089c6976e521945ac5a3e5f1c7c0f53"
+          }
+        },
+        {
+          "name": "feature/use-system-libraries",
+          "target": {
+            "oid": "a29b4dbd7418b6be4748023fd381648b59872314"
+          }
+        },
+        {
+          "name": "fix/786",
+          "target": {
+            "oid": "05e4c373692a11bb000d90fce1447f158f67a6d0"
+          }
+        },
+        {
+          "name": "fix/MarginalsInExistingSlots",
+          "target": {
+            "oid": "70e3610bc7870a81ae63fc2dbc6116b1793f9d91"
+          }
+        },
+        {
+          "name": "fix/Point2-alignment",
+          "target": {
+            "oid": "f8d7a96dbb5cc86b46369f6a5d47b34a877dece1"
+          }
+        },
+        {
+          "name": "fix/benchmark",
+          "target": {
+            "oid": "482704e0efd1caeb6edfa7c8d5f52a1e65fc65b8"
+          }
+        },
+        {
+          "name": "fix/cal3bundler-jacobian",
+          "target": {
+            "oid": "fca1a769c5ccd87c3639be5ecf156f6171be5384"
+          }
+        },
+        {
+          "name": "fix/cal3bundler-jacobian-test",
+          "target": {
+            "oid": "69ffa4ea6b3efb854e3af474ac46a0e0ad7d84f9"
+          }
+        },
+        {
+          "name": "fix/ekf",
+          "target": {
+            "oid": "7d4c2a1be12b4a0094c87f7a2ca865b561b93ac6"
+          }
+        },
+        {
+          "name": "fix/emplace",
+          "target": {
+            "oid": "071661503d7cce4284b359762bde535955485a09"
+          }
+        },
+        {
+          "name": "fix/exampleHowToFixIssue165",
+          "target": {
+            "oid": "0f51fc160a0a766a0c68b4fba71006242b80f9da"
+          }
+        },
+        {
+          "name": "fix/isam2-refactor",
+          "target": {
+            "oid": "e414ad4b04fba035714874841255d6cc27cadba8"
+          }
+        },
+        {
+          "name": "fix/linux_CI",
+          "target": {
+            "oid": "89da70b5604ab343d0c2d32a8a3befb37e7d3f4d"
+          }
+        },
+        {
+          "name": "fix/lm",
+          "target": {
+            "oid": "5356d22de622e3114b2d09c3bf2490397fe72206"
+          }
+        },
+        {
+          "name": "fix/matlab-shared-pointer-codegen",
+          "target": {
+            "oid": "1bf85a1e7036981d0374bfc45e5c52db59fa1575"
+          }
+        },
+        {
+          "name": "fix/matlab_examples",
+          "target": {
+            "oid": "1a27eb657eb87b543e7095fd0a8259a2fcf89261"
+          }
+        },
+        {
+          "name": "fix/nightly-eigen5",
+          "target": {
+            "oid": "597ef81fa9bc764ee279defdf2fdeca6bbeb2fd4"
+          }
+        },
+        {
+          "name": "fix/partial_prior",
+          "target": {
+            "oid": "38e650c744ecb3c5b1ce69f37eb5a5f5738baea0"
+          }
+        },
+        {
+          "name": "fix/pip-install",
+          "target": {
+            "oid": "6a5795aadf13d336a29a3ce9d11f44c3174ff0d1"
+          }
+        },
+        {
+          "name": "fix/tbb_regression",
+          "target": {
+            "oid": "4e8ba263c65986d2042350822fc582c18ff36262"
+          }
+        },
+        {
+          "name": "fix/unit-test-tolerances",
+          "target": {
+            "oid": "80ccc6036265da31ed5340504cfc07cdfe5d5f29"
+          }
+        },
+        {
+          "name": "fix/unsafe_static_identity_matrices_in_lago",
+          "target": {
+            "oid": "e2ce9cfc0ee2b41f347b561dd9f87bd691afc3a0"
+          }
+        },
+        {
+          "name": "fix/windows_warnings",
+          "target": {
+            "oid": "ca26a872ca54d37f854fbf0e32107c126b188cc1"
+          }
+        },
+        {
+          "name": "gchenfc/notebook/tv-lqr",
+          "target": {
+            "oid": "19edf729e84971112d44a431f1aa4a3047b9e03f"
+          }
+        },
+        {
+          "name": "hybrid-profiling",
+          "target": {
+            "oid": "6cc33ec860ef49a319e943d30bef92b4ff8e4645"
+          }
+        },
+        {
+          "name": "hybrid-smoother-fixed-modes",
+          "target": {
+            "oid": "726cebd64b73833e8d44009e8d67410858dae584"
+          }
+        },
+        {
+          "name": "hybrid-victoria-park",
+          "target": {
+            "oid": "5fef0c5b976fd13851cf6e6c6824718212cc5f55"
+          }
+        },
+        {
+          "name": "jing_timing",
+          "target": {
+            "oid": "9da73c1423cd39a20cb5c2208465c2560eeb46db"
+          }
+        },
+        {
+          "name": "master",
+          "target": {
+            "oid": "71a25ca36c084cbad1f872e812d6d97fbadfdb05"
+          }
+        },
+        {
+          "name": "matthew/dev/wrapper",
+          "target": {
+            "oid": "f6217b9beebfb7541f9d0c4f9eb9c2f9351f48b6"
+          }
+        },
+        {
+          "name": "more-wrapping",
+          "target": {
+            "oid": "1405ca4d35f9a0e9462fee0badefdce97558fe58"
+          }
+        },
+        {
+          "name": "no-info-factor",
+          "target": {
+            "oid": "9ed0f24224276e7ab2dad513406e186518fe2409"
+          }
+        },
+        {
+          "name": "not-implemented-exception",
+          "target": {
+            "oid": "a21091072609d0fd1489c0125e70263cce669b42"
+          }
+        },
+        {
+          "name": "pcg-functional",
+          "target": {
+            "oid": "c2b46fe85164c4e0b78786052338719790be4ccf"
+          }
+        },
+        {
+          "name": "release/4.2",
+          "target": {
+            "oid": "3985b08a8237b072ae977028867a5f2fb9994384"
+          }
+        },
+        {
+          "name": "release/4.3.0",
+          "target": {
+            "oid": "4abacaf2c35b91312cf3c577b2730b4712d735f7"
+          }
+        },
+        {
+          "name": "release/4.3a0",
+          "target": {
+            "oid": "af5d85ae5f49c03c4df8eb5316423eec844b8904"
+          }
+        },
+        {
+          "name": "release/4.3a1",
+          "target": {
+            "oid": "821bcbc47ee51acad900e7f786e69ba6aac748f7"
+          }
+        },
+        {
+          "name": "release/4.3a2",
+          "target": {
+            "oid": "ac57b44e4d3638b4abb6895a25f733a1a30d3c8f"
+          }
+        },
+        {
+          "name": "rtd-docs",
+          "target": {
+            "oid": "ebfc4309df4ccfb2849d35b669c34b9bc68e3736"
+          }
+        },
+        {
+          "name": "test/enormousHessians",
+          "target": {
+            "oid": "3255a8fe4f3a505e27ab7b996d7f13f65c749ecd"
+          }
+        },
+        {
+          "name": "update-pixi",
+          "target": {
+            "oid": "c035bbda04e225da51e6edd8262b5cabe80be2a9"
+          }
+        },
+        {
+          "name": "v3.2.4",
+          "target": {
+            "oid": "3d5c8f6d40bb8f6a0d64a8596c2fe968494578e9"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "0.9.1-r4448",
+          "target": {
+            "oid": "13897491e70ea2e7f2c8b6592d655b9d9195dfe2"
+          }
+        },
+        {
+          "name": "0.9.2",
+          "target": {
+            "oid": "789620b5fd391698d2e8f488d71b832d652b2d16"
+          }
+        },
+        {
+          "name": "2.0-r11536",
+          "target": {
+            "oid": "bddad6129f1ab59dc792534ec46524eeaf78ec06"
+          }
+        },
+        {
+          "name": "2.0-r11560",
+          "target": {
+            "oid": "e91eb2bb6071018a6667d8023f89768339faf368"
+          }
+        },
+        {
+          "name": "2.0.0",
+          "target": {
+            "oid": "0d36a0f9dc6f0afb7ff96b1fbd1b1b6222507a85"
+          }
+        },
+        {
+          "name": "2.0.0-2",
+          "target": {
+            "oid": "ae00225a569e88cf2d12521c38e64bb3c0c13db2"
+          }
+        },
+        {
+          "name": "2.1.0",
+          "target": {
+            "oid": "e39dd5901ce34c9c4a31a178fc4848ec6036ff15"
+          }
+        },
+        {
+          "name": "2.1.0-pre1",
+          "target": {
+            "oid": "56417ce945d54c273eec8973f3dd71d64abba5f0"
+          }
+        },
+        {
+          "name": "2.1.0-rc1",
+          "target": {
+            "oid": "4accf28b484c70e64ca3f92a7a2ef7f8e18b6d2f"
+          }
+        },
+        {
+          "name": "2.1.0-rc2",
+          "target": {
+            "oid": "a87870b6c1873cd18c3895db2048204b5a9ee3b6"
+          }
+        },
+        {
+          "name": "2.1.0-rc3",
+          "target": {
+            "oid": "354c26edff16001d59fd393ccdc30b680b7a0e5c"
+          }
+        },
+        {
+          "name": "2.2.0",
+          "target": {
+            "oid": "d58891d0fe690b3df0968d0e19885c7d7bf284ff"
+          }
+        },
+        {
+          "name": "2.3.0",
+          "target": {
+            "oid": "e1bbf972ff776da177c1b7c33d165705c105d644"
+          }
+        },
+        {
+          "name": "2.3.1",
+          "target": {
+            "oid": "e6a2d86948603734647b2c6ea372c34a3f6c3cae"
+          }
+        },
+        {
+          "name": "2.4.0",
+          "target": {
+            "oid": "69f2dcce608ff87f313bd6a0e1bdb9c704a41cf3"
+          }
+        },
+        {
+          "name": "3.0.0",
+          "target": {
+            "oid": "ff95ea3f6a9b46b41ad2d7534fe7e53f5ddf763a"
+          }
+        },
+        {
+          "name": "3.1.0",
+          "target": {
+            "oid": "0ed343723f81509a90d2259699e9614fd1d7c669"
+          }
+        },
+        {
+          "name": "3.2.0",
+          "target": {
+            "oid": "870fcf1d168ab909a71de60bacd90a8725d7956a"
+          }
+        },
+        {
+          "name": "3.2.1",
+          "target": {
+            "oid": "3c1d2746a80e4ddbb4f234794831a887ff070ca7"
+          }
+        },
+        {
+          "name": "3.2.2",
+          "target": {
+            "oid": "03f518eadb35bdd038a7c9a529d0445907b37d97"
+          }
+        },
+        {
+          "name": "3.2.3",
+          "target": {
+            "oid": "be74732a091ca3ed8a95bb6f98331b7a52b19161"
+          }
+        },
+        {
+          "name": "4.0.0",
+          "target": {
+            "oid": "52e8db60ddc9a34652de30ee05adc6ef6219f940"
+          }
+        },
+        {
+          "name": "4.0.0-alpha1",
+          "target": {
+            "oid": "c21186c6212798e665da6b5015296713ddfe8c1d"
+          }
+        },
+        {
+          "name": "4.0.0-alpha2",
+          "target": {
+            "oid": "c82fe1fde2fc988b6bde5e4798b66129bbb5da19"
+          }
+        },
+        {
+          "name": "4.0.1",
+          "target": {
+            "oid": "467edd053e92e1e46ca0c27d624c37e6c72f44fe"
+          }
+        },
+        {
+          "name": "4.0.2",
+          "target": {
+            "oid": "342f30d148fae84c92ff71705c9e50e0a3683bda"
+          }
+        },
+        {
+          "name": "4.0.3",
+          "target": {
+            "oid": "6425000775da29c93719f37dce3f2de38a0064ec"
+          }
+        },
+        {
+          "name": "4.1.0",
+          "target": {
+            "oid": "4c0e87be78053cbe26af4e18a4edea292d0bfb77"
+          }
+        },
+        {
+          "name": "4.1.0-1",
+          "target": {
+            "oid": "e11f564c7d42c42060c3a715ae015f1b4943c329"
+          }
+        },
+        {
+          "name": "4.1.1",
+          "target": {
+            "oid": "69a3a75195b65356d6e56669e5199d325c7962c9"
+          }
+        },
+        {
+          "name": "4.1rc",
+          "target": {
+            "oid": "4c0e87be78053cbe26af4e18a4edea292d0bfb77"
+          }
+        },
+        {
+          "name": "4.2",
+          "target": {
+            "oid": "4f66a491ffc83cf092d0d818b11dc35135521612"
+          }
+        },
+        {
+          "name": "4.2.0",
+          "target": {
+            "oid": "4f66a491ffc83cf092d0d818b11dc35135521612"
+          }
+        },
+        {
+          "name": "4.2.0-ros",
+          "target": {
+            "oid": "f64f094babc62a081a64c27c229816978c61b40f"
+          }
+        },
+        {
+          "name": "4.2.1",
+          "target": {
+            "oid": "0a070c2700fcf6fc7b960da8d734bbd02043c89a"
+          }
+        },
+        {
+          "name": "4.2.2",
+          "target": {
+            "oid": "35dd70360fb39c81081b8f420a4d72e0b896a96e"
+          }
+        },
+        {
+          "name": "4.2a0",
+          "target": {
+            "oid": "811369d883c5dbfa6e6ffd01c7a0ba7d4d23204e"
+          }
+        },
+        {
+          "name": "4.2a1",
+          "target": {
+            "oid": "18b40367c7b258476042e73e0dd6dd5fa95af9c9"
+          }
+        },
+        {
+          "name": "4.2a2",
+          "target": {
+            "oid": "f1f3c04c2e8ac19648066819e97082f129588500"
+          }
+        },
+        {
+          "name": "4.2a3",
+          "target": {
+            "oid": "91de3cb6ba333e9e874e3e3fcd92673e018ae0c3"
+          }
+        },
+        {
+          "name": "4.2a4",
+          "target": {
+            "oid": "d6edcea4c44dcb36f77fba996621e5f125918899"
+          }
+        },
+        {
+          "name": "4.2a5",
+          "target": {
+            "oid": "46f3a48a5b1e6b57bc5da5374c74a8f5248b6fec"
+          }
+        },
+        {
+          "name": "4.2a6",
+          "target": {
+            "oid": "fb3f42f7f67cfc7420b1f89bc361037fd7f57bd6"
+          }
+        },
+        {
+          "name": "4.2a7",
+          "target": {
+            "oid": "30412b8110f4b5479f3a4665f8f1fdd6ec91b910"
+          }
+        },
+        {
+          "name": "4.2a8",
+          "target": {
+            "oid": "9902ccc0a4f62123e91f057babe3612a95c15c20"
+          }
+        },
+        {
+          "name": "4.2a9",
+          "target": {
+            "oid": "c57988fe554e7213c77fe379c1d7c483de26ad33"
+          }
+        },
+        {
+          "name": "4.3.0",
+          "target": {
+            "oid": "71a25ca36c084cbad1f872e812d6d97fbadfdb05"
+          }
+        },
+        {
+          "name": "4.3.0-ros",
+          "target": {
+            "oid": "dab928fddc5b01bf1ff185dfaa72cbb65bae0917"
+          }
+        },
+        {
+          "name": "4.3a0",
+          "target": {
+            "oid": "3ad4b4c3cb28394c9597f48fa02dad361c8450e3"
+          }
+        },
+        {
+          "name": "4.3a0-ros",
+          "target": {
+            "oid": "af5d85ae5f49c03c4df8eb5316423eec844b8904"
+          }
+        },
+        {
+          "name": "4.3a1",
+          "target": {
+            "oid": "2f3e56c0ddbd3a1aa54ed043643b553d26a069f6"
+          }
+        },
+        {
+          "name": "4.3a1-conda",
+          "target": {
+            "oid": "18fe968b0393df5b94bf2e4c2473c872a8b5eeff"
+          }
+        },
+        {
+          "name": "4.3a2",
+          "target": {
+            "oid": "835f791f72dc7710dac5a453e2d60ec60d705659"
+          }
+        },
+        {
+          "name": "wrap-export",
+          "target": {
+            "oid": "a47e3bc02d44533cca4f0c6c55c1a6ad182c3a12"
+          }
+        }
+      ],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "IPC",
+      "source": "hku-mars/IPC",
+      "source_url": "https://github.com/hku-mars/IPC",
+      "fork": "ankelkoss/IPC",
+      "fork_url": "https://github.com/ankelkoss/IPC",
+      "category": "Внешние зависимости сборки",
+      "description_ru": "Планирование и управление квадрокоптером HKU-MaRS; нужен slope_inspection.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "0f959ca7995e71a1fcc4942bd4a86869ab6ee975",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "0f959ca7995e71a1fcc4942bd4a86869ab6ee975"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "v0.1",
+          "target": {
+            "oid": "a8702239907dd88ea075023e164cb8abfaf50653"
+          }
+        }
+      ],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "osqp",
+      "source": "osqp/osqp",
+      "source_url": "https://github.com/osqp/osqp",
+      "fork": "ankelkoss/osqp",
+      "fork_url": "https://github.com/ankelkoss/osqp",
+      "category": "Внешние зависимости сборки",
+      "description_ru": "Решатель квадратичных задач; IPC просит версию ниже 0.6.3.",
+      "license": "Apache-2.0",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "1572ae068e9ce9ca723cf8223548ade1ff7acc29",
+      "upstream_branches": [
+        {
+          "name": "as/migration",
+          "target": {
+            "oid": "1c3cd6607955b32784f1be05a83c85e993c83bb3"
+          }
+        },
+        {
+          "name": "b/cudss_interface",
+          "target": {
+            "oid": "e57c077181026ff1b6062d121ac8fd30d75e24c8"
+          }
+        },
+        {
+          "name": "bs/arm_binaries",
+          "target": {
+            "oid": "52d1290a1c20f0e56c172452d4d547ddf615c411"
+          }
+        },
+        {
+          "name": "bs/cudss",
+          "target": {
+            "oid": "3bd1d7ff80f0d42429139da0b6d663f00d85a53e"
+          }
+        },
+        {
+          "name": "bs/dev_release_deploy",
+          "target": {
+            "oid": "b118ce4fab89adc0f8311a82848a89fb0000cedb"
+          }
+        },
+        {
+          "name": "bs/fix_docs_breathe",
+          "target": {
+            "oid": "d3aa5e38ea5d92d7b24afcf39f0d0c902032ffdf"
+          }
+        },
+        {
+          "name": "bs/fix_segfault_multithread",
+          "target": {
+            "oid": "027d4d696e0d65ad8bb6e1a41efdd17e391ef134"
+          }
+        },
+        {
+          "name": "bs/update_docs_condaforge",
+          "target": {
+            "oid": "2de869744be588111567c43eb5497ee0af944357"
+          }
+        },
+        {
+          "name": "bs/website_interfaces",
+          "target": {
+            "oid": "2b08b0a1d61abff717a9e8c1fe26355a63e35335"
+          }
+        },
+        {
+          "name": "cran",
+          "target": {
+            "oid": "26ce409bf87c635d61c7cbb1f7fce2d9d68641b0"
+          }
+        },
+        {
+          "name": "cuda-1.0",
+          "target": {
+            "oid": "ad0322ed8df429b73ecd0b516287bc68586319c7"
+          }
+        },
+        {
+          "name": "cuda_11_dev",
+          "target": {
+            "oid": "f2fe1cf4ba5984975e56daa71ac3a08f3c700cb9"
+          }
+        },
+        {
+          "name": "dependabot/github_actions/JamesIves/github-pages-deploy-action-4.8.0",
+          "target": {
+            "oid": "982c199058c44533e5b1c9c29405e08c01508981"
+          }
+        },
+        {
+          "name": "dependabot/github_actions/actions/checkout-6",
+          "target": {
+            "oid": "f367fb73cdf4584ea5084888ff1fd8d8b361daa1"
+          }
+        },
+        {
+          "name": "develop",
+          "target": {
+            "oid": "8c53911e80e3172f4988ca97d9ca69337c88d3e1"
+          }
+        },
+        {
+          "name": "develop-0.x",
+          "target": {
+            "oid": "745ab54d619951ddd35220ca39f8b103c1ec389d"
+          }
+        },
+        {
+          "name": "develop-1.0",
+          "target": {
+            "oid": "2aa6b71b6222c661b537c861f7d5b428773baa33"
+          }
+        },
+        {
+          "name": "diff_osqp",
+          "target": {
+            "oid": "86db05e7e6db42d2db763fcc33fae700edaa9fc2"
+          }
+        },
+        {
+          "name": "gb/KKT_system_interface",
+          "target": {
+            "oid": "f1ec68286ce600eec588e443c63036884e4b2f6f"
+          }
+        },
+        {
+          "name": "gb/check_malloc",
+          "target": {
+            "oid": "035ee269052908d3f783c1325a59c04515ad260d"
+          }
+        },
+        {
+          "name": "gb/coverage",
+          "target": {
+            "oid": "dfa7d1dbbd1e48e7293803c8a329193134389a6b"
+          }
+        },
+        {
+          "name": "gb/cuda",
+          "target": {
+            "oid": "d33a1de2c3a88b48893fc7499cd716f1c00c5df5"
+          }
+        },
+        {
+          "name": "gb/docs",
+          "target": {
+            "oid": "46ba5ab763a458bfae0f75a827f2ec00b1272e82"
+          }
+        },
+        {
+          "name": "gb/infeas",
+          "target": {
+            "oid": "e027df05bc350673fda15b9307a8d92eb1aaed0d"
+          }
+        },
+        {
+          "name": "gb/interface",
+          "target": {
+            "oid": "06fc4ddb7ee2907b2b3122ab751239b6ebba1596"
+          }
+        },
+        {
+          "name": "gb/prim_infeas_check",
+          "target": {
+            "oid": "b8c7c67235d24e21165810214d9c458be7042a7b"
+          }
+        },
+        {
+          "name": "gh-pages",
+          "target": {
+            "oid": "c1c0c887db43c28fdd147d6820175c2f7f167221"
+          }
+        },
+        {
+          "name": "im/1.0",
+          "target": {
+            "oid": "d1382021e7d5f2500c8acf95e24c37b69f57a43a"
+          }
+        },
+        {
+          "name": "im/cudafixes",
+          "target": {
+            "oid": "1958c09faef6468c60a9be9c68926b52f0a55a52"
+          }
+        },
+        {
+          "name": "im/cudss",
+          "target": {
+            "oid": "6ac03dccd7f14cba1da1111c9a5739a998ebd04b"
+          }
+        },
+        {
+          "name": "im/customfunctions",
+          "target": {
+            "oid": "5bbb355cdddf700ed3cf838d5cd53560fedaffab"
+          }
+        },
+        {
+          "name": "im/dualitygap",
+          "target": {
+            "oid": "27a2d51fa9aea19e25a3b3f90b7026c5109b5bf5"
+          }
+        },
+        {
+          "name": "im/graphblas",
+          "target": {
+            "oid": "ef1fe05a04fa7c65a096b26629fa34b04a920df0"
+          }
+        },
+        {
+          "name": "im/largeqp",
+          "target": {
+            "oid": "73ff764e2875da1fe909ab3b86acc39a281bcf6e"
+          }
+        },
+        {
+          "name": "im/linsys",
+          "target": {
+            "oid": "ce994ac8191aa2155b0be32ef2b1a9e3941ebe5f"
+          }
+        },
+        {
+          "name": "im/qdldlv0.1.8",
+          "target": {
+            "oid": "f4a492ad7eac0bd3307296e4bb36495670ef2447"
+          }
+        },
+        {
+          "name": "im/rhoupdate",
+          "target": {
+            "oid": "10a982f5d8dc65b9cbe8b1dbb360bd70c0d62113"
+          }
+        },
+        {
+          "name": "im/sif",
+          "target": {
+            "oid": "6c8418407a8c2df34f1800a2902454bafcaad882"
+          }
+        },
+        {
+          "name": "im/sparsevecupdate",
+          "target": {
+            "oid": "b5113f393c4ff8a2b271f26037da5e6b4245dc87"
+          }
+        },
+        {
+          "name": "ln/mklblas",
+          "target": {
+            "oid": "483540f0aa3c67af7e9d422417927faec8b4dd88"
+          }
+        },
+        {
+          "name": "master",
+          "target": {
+            "oid": "1572ae068e9ce9ca723cf8223548ade1ff7acc29"
+          }
+        },
+        {
+          "name": "osqp_cpp_interface_docs",
+          "target": {
+            "oid": "76b65166f407204e987770105041014dbb09f869"
+          }
+        },
+        {
+          "name": "pg/Rdev_build_patch",
+          "target": {
+            "oid": "4f4c16aa199fa162fd4ea475a06b70b9fc41af61"
+          }
+        },
+        {
+          "name": "pg/cmake_ctrlc_status",
+          "target": {
+            "oid": "016950dafc171c3ebd9f3ac339b39550dc23b6fa"
+          }
+        },
+        {
+          "name": "pg/kkt_partial_update",
+          "target": {
+            "oid": "9dd35759fbe7d3ab3d58c54ec5cee285c110fedc"
+          }
+        },
+        {
+          "name": "pg/mklcg",
+          "target": {
+            "oid": "0b1b440c90bd892d7fc0e6f2a48b4752b4b81eda"
+          }
+        },
+        {
+          "name": "release-0.5.0",
+          "target": {
+            "oid": "97050184aa2cbebe446ae02d1f8b811243e180d6"
+          }
+        },
+        {
+          "name": "release-0.6.0",
+          "target": {
+            "oid": "5a493d58bd071f1ad24fff37408b3353e8d1d5e6"
+          }
+        },
+        {
+          "name": "release-0.6.2",
+          "target": {
+            "oid": "f9fc23d3436e4b17dd2cb95f70cfa1f37d122c24"
+          }
+        },
+        {
+          "name": "release-0.6.3",
+          "target": {
+            "oid": "3c8daf48d036bbe0209ea7a88827d980121a8abd"
+          }
+        },
+        {
+          "name": "vb/git_submods",
+          "target": {
+            "oid": "df8e1023c2c91cb449112e70ec963263770467b5"
+          }
+        },
+        {
+          "name": "vb/linkswap",
+          "target": {
+            "oid": "0c9f7b33ce5f49a3c9e5331971e67437a554d3b7"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "v0.1.0",
+          "target": {
+            "oid": "46fc7bc10dc38d86df15a9c1abfcd870f0375a3d"
+          }
+        },
+        {
+          "name": "v0.1.1",
+          "target": {
+            "oid": "4ecb6147fa20aaeeac942ae3fdd2135c8ef41f88"
+          }
+        },
+        {
+          "name": "v0.1.2",
+          "target": {
+            "oid": "f5106db65a2b5c254131b32a71c88a09ed500a70"
+          }
+        },
+        {
+          "name": "v0.1.3",
+          "target": {
+            "oid": "d06cc8cfbfab9f36aec49052202b56338f9257d3"
+          }
+        },
+        {
+          "name": "v0.2.0",
+          "target": {
+            "oid": "515ceba7c72c47ea73f01b136cb729d62ae27dc0"
+          }
+        },
+        {
+          "name": "v0.2.1",
+          "target": {
+            "oid": "8327a2eec83ded3426cb7d7e7ee3468497616ba4"
+          }
+        },
+        {
+          "name": "v0.3.0",
+          "target": {
+            "oid": "cb161f504bdf256123748ec299a74546d1b51b7c"
+          }
+        },
+        {
+          "name": "v0.3.1",
+          "target": {
+            "oid": "db9cc4c0e736b5ad3412c64a2313a87ed0f88eaa"
+          }
+        },
+        {
+          "name": "v0.4.0",
+          "target": {
+            "oid": "bcf62057f490e83ed77c1a90b73c3efd5b89fd33"
+          }
+        },
+        {
+          "name": "v0.4.1",
+          "target": {
+            "oid": "e2b6fdbe9df743a790db774fe33a921c0804da91"
+          }
+        },
+        {
+          "name": "v0.5.0",
+          "target": {
+            "oid": "97050184aa2cbebe446ae02d1f8b811243e180d6"
+          }
+        },
+        {
+          "name": "v0.6.0",
+          "target": {
+            "oid": "0baddd36bd57ec1cace0a52c6dd9663e8f16df0a"
+          }
+        },
+        {
+          "name": "v0.6.2",
+          "target": {
+            "oid": "f9fc23d3436e4b17dd2cb95f70cfa1f37d122c24"
+          }
+        },
+        {
+          "name": "v0.6.2.dev0",
+          "target": {
+            "oid": "93e9e575e40c51c58823333d409fc371fd586905"
+          }
+        },
+        {
+          "name": "v0.6.3",
+          "target": {
+            "oid": "0dd00a578cf1c2691c5c379965d504c75bf6cfad"
+          }
+        },
+        {
+          "name": "v1.0.0",
+          "target": {
+            "oid": "236713ce9a56c182ac3230d52108f952afce1523"
+          }
+        },
+        {
+          "name": "v1.0.0.beta0",
+          "target": {
+            "oid": "3b3d1628f9f9d9b8f857deeee33e5417f76788a4"
+          }
+        },
+        {
+          "name": "v1.0.0.beta1",
+          "target": {
+            "oid": "e5f1e5017c82341ea201247d3bd1fd6254c2665d"
+          }
+        },
+        {
+          "name": "v1.0.0.beta2",
+          "target": {
+            "oid": "112684fa954f3203aeb88056719497cefa073297"
+          }
+        }
+      ],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "qdldl",
+      "source": "osqp/qdldl",
+      "source_url": "https://github.com/osqp/qdldl",
+      "fork": "ankelkoss/qdldl",
+      "fork_url": "https://github.com/ankelkoss/qdldl",
+      "category": "Вложенные submodules зависимостей",
+      "description_ru": "LDL-разложение; submodule osqp версий 0.6.x, slope_inspection просит версию ниже 0.1.7.",
+      "license": "Apache-2.0",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "af62a6f2c62725b9bc09811177006de037a1e800",
+      "upstream_branches": [
+        {
+          "name": "bs/qdldlpy",
+          "target": {
+            "oid": "0c15477ffb0ba9d11d88a57de0eb3c87a6d3f7fc"
+          }
+        },
+        {
+          "name": "dependabot/github_actions/actions/checkout-6",
+          "target": {
+            "oid": "d797fb16b97425ee4ed9ffb856930112427b1caa"
+          }
+        },
+        {
+          "name": "dependabot/github_actions/github/codeql-action-4",
+          "target": {
+            "oid": "0e3fafe3fefbc48adbafaf14b4c721d2213a4f50"
+          }
+        },
+        {
+          "name": "dependabot/github_actions/microsoft/sarif-actions-0.2",
+          "target": {
+            "oid": "ecb295a467d573f0120680188dfcf3886b0cf608"
+          }
+        },
+        {
+          "name": "fix_llong_max",
+          "target": {
+            "oid": "b6f363d9dd79f7815af991fe20619e8ed0849268"
+          }
+        },
+        {
+          "name": "im/builddir",
+          "target": {
+            "oid": "db2ecf3f9a3c31161621836900230d9a9ec0de6b"
+          }
+        },
+        {
+          "name": "im/ci",
+          "target": {
+            "oid": "6f2bf750140e9cd3596ea5f92f0255754329cbb6"
+          }
+        },
+        {
+          "name": "im/cleanup",
+          "target": {
+            "oid": "67804217e877f28a949b6e8dc8ef8828c319fbe6"
+          }
+        },
+        {
+          "name": "im/cmakever",
+          "target": {
+            "oid": "9a85d4bfe341c8c8fb7c8348ca655e5688f2e3db"
+          }
+        },
+        {
+          "name": "im/simd",
+          "target": {
+            "oid": "cc0c3c5b0b5851eab762eb9fd630c58dfa845303"
+          }
+        },
+        {
+          "name": "im/spdx",
+          "target": {
+            "oid": "6d38a0c81332dd8f7b741d055dab0dd2680386c5"
+          }
+        },
+        {
+          "name": "im/v0.1.8",
+          "target": {
+            "oid": "75ea14bc950ba7fb107f4b63e4b561277ea2c4b7"
+          }
+        },
+        {
+          "name": "master",
+          "target": {
+            "oid": "af62a6f2c62725b9bc09811177006de037a1e800"
+          }
+        },
+        {
+          "name": "pg/etree_overflow",
+          "target": {
+            "oid": "e05425f61ff487d0657c76d64075a833f70fcaf6"
+          }
+        },
+        {
+          "name": "ptn/symbolic-factorization",
+          "target": {
+            "oid": "8c47410613b65f53d70431a8568dc73b3a02efe7"
+          }
+        },
+        {
+          "name": "release-0.1.3",
+          "target": {
+            "oid": "7ab0fca4777e5bd8203d7b36baef6c59523b0036"
+          }
+        },
+        {
+          "name": "release-0.1.4",
+          "target": {
+            "oid": "8cc936f94aec14fd95a456d48296a49ac49eb08a"
+          }
+        },
+        {
+          "name": "update_readme",
+          "target": {
+            "oid": "1f26f6c52c1887b970650555160844f987ba838c"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "v0.1.0",
+          "target": {
+            "oid": "cbbb2cb24af1d78b5263c9778339a4f7ad615f7e"
+          }
+        },
+        {
+          "name": "v0.1.1",
+          "target": {
+            "oid": "2f1447f01daea767fd1f31662d1ea5a8e510f98a"
+          }
+        },
+        {
+          "name": "v0.1.2",
+          "target": {
+            "oid": "07ff30a3eedee4857bbbeb0778f54a86b1ea78f9"
+          }
+        },
+        {
+          "name": "v0.1.3",
+          "target": {
+            "oid": "b145d782e88cc2308c54bf0c9f221d9f6597082c"
+          }
+        },
+        {
+          "name": "v0.1.4",
+          "target": {
+            "oid": "12d56ee6b9494efee1da1e1dc6e7ac9c226f9ccf"
+          }
+        },
+        {
+          "name": "v0.1.5",
+          "target": {
+            "oid": "7d16b70a10a152682204d745d814b6eb63dc5cd2"
+          }
+        },
+        {
+          "name": "v0.1.6",
+          "target": {
+            "oid": "29d140419a3bec20d860052d73ba2be927faf5a1"
+          }
+        },
+        {
+          "name": "v0.1.7",
+          "target": {
+            "oid": "df481005111f2864770a3eccb05ed4120727eff6"
+          }
+        },
+        {
+          "name": "v0.1.8",
+          "target": {
+            "oid": "138fdac58b9cd1c4137ff1b99152c8108a6cff5b"
+          }
+        },
+        {
+          "name": "v0.1.9",
+          "target": {
+            "oid": "af62a6f2c62725b9bc09811177006de037a1e800"
+          }
+        }
+      ],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "osqp-eigen",
+      "source": "robotology/osqp-eigen",
+      "source_url": "https://github.com/robotology/osqp-eigen",
+      "fork": "ankelkoss/osqp-eigen",
+      "fork_url": "https://github.com/ankelkoss/osqp-eigen",
+      "category": "Внешние зависимости сборки",
+      "description_ru": "Обёртка OSQP для Eigen; нужна IPC и slope_inspection.",
+      "license": "BSD-3-Clause",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "7587e6994dc194cf22511d909bf4cc5d5e0e4eb2",
+      "upstream_branches": [
+        {
+          "name": "bump0112",
+          "target": {
+            "oid": "af770cc77418bfd9b41c6cba1d7b349a5d1e8919"
+          }
+        },
+        {
+          "name": "bumpver",
+          "target": {
+            "oid": "ffb191cd926efc9b4f0270b16b639a7225079ce8"
+          }
+        },
+        {
+          "name": "fix141",
+          "target": {
+            "oid": "bf3632b7defff3d751e62bff4fa14c2cc5a2e7fd"
+          }
+        },
+        {
+          "name": "fixversioning",
+          "target": {
+            "oid": "70768ed34eb4bc354d4540236997e20f82e5cab4"
+          }
+        },
+        {
+          "name": "gh-pages",
+          "target": {
+            "oid": "069f6ecd9456ebae4f7590d9df650d14d6cfaedb"
+          }
+        },
+        {
+          "name": "master",
+          "target": {
+            "oid": "7587e6994dc194cf22511d909bf4cc5d5e0e4eb2"
+          }
+        },
+        {
+          "name": "refreshci",
+          "target": {
+            "oid": "c85cead908cf49a93fdef07ff7379bef504857f3"
+          }
+        },
+        {
+          "name": "refreshpixi",
+          "target": {
+            "oid": "12d3ef9275636bf8f46ee732f74dd07f3aedf527"
+          }
+        },
+        {
+          "name": "traversaro-patch-1",
+          "target": {
+            "oid": "b978e8c3d0069168c8e29fb9b27fb6327612c8b4"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "v0.10.0",
+          "target": {
+            "oid": "743b419fd4390ebc950bb167bba13155a06b6de2"
+          }
+        },
+        {
+          "name": "v0.10.1",
+          "target": {
+            "oid": "1f8703200e891f43633144d84ac7d8500b0113e9"
+          }
+        },
+        {
+          "name": "v0.10.2",
+          "target": {
+            "oid": "8fb04c820b8cc3724c9f719c01ecb2fab081a9ad"
+          }
+        },
+        {
+          "name": "v0.10.3",
+          "target": {
+            "oid": "727ffb4f88eb035035e9262e12d785c32418f317"
+          }
+        },
+        {
+          "name": "v0.11.0",
+          "target": {
+            "oid": "b79df5019192550215db28874ec6efa405671918"
+          }
+        },
+        {
+          "name": "v0.11.1",
+          "target": {
+            "oid": "6e4a4ae046c129db76d89f61e058601b03652386"
+          }
+        },
+        {
+          "name": "v0.11.2",
+          "target": {
+            "oid": "7587e6994dc194cf22511d909bf4cc5d5e0e4eb2"
+          }
+        },
+        {
+          "name": "v0.3.0",
+          "target": {
+            "oid": "ebd3205a87d32cf3bc183f2c87a853161cfeaaf6"
+          }
+        },
+        {
+          "name": "v0.3.1",
+          "target": {
+            "oid": "dec7b7db056a56a3322f8f84607a933ef401c62a"
+          }
+        },
+        {
+          "name": "v0.4.1",
+          "target": {
+            "oid": "c006659f228ae9dac6264c1b812937af45181095"
+          }
+        },
+        {
+          "name": "v0.5.2",
+          "target": {
+            "oid": "dbca9427e89b9dd2cf54d388d397e5c21b442965"
+          }
+        },
+        {
+          "name": "v0.6.2",
+          "target": {
+            "oid": "bba25ca59be224546abbd6470944e19a41ab455c"
+          }
+        },
+        {
+          "name": "v0.6.3",
+          "target": {
+            "oid": "0f3f8c7271931333b70f77a4db7039d764834ffe"
+          }
+        },
+        {
+          "name": "v0.6.4",
+          "target": {
+            "oid": "52b6b0ce3d44fe13880e06ca70c84fa9453237a6"
+          }
+        },
+        {
+          "name": "v0.7.0",
+          "target": {
+            "oid": "83812bd0a56bbb656cac7016b307845e4a0ed11e"
+          }
+        },
+        {
+          "name": "v0.8.0",
+          "target": {
+            "oid": "fe34491d419227d0db74741a549d7e6e9e38971a"
+          }
+        },
+        {
+          "name": "v0.8.1",
+          "target": {
+            "oid": "85c37623774c682db396505f0d4ea677040c2557"
+          }
+        },
+        {
+          "name": "v0.9.0",
+          "target": {
+            "oid": "4c457eaa131ebab98211fd0a4902d801a6fada3e"
+          }
+        }
+      ],
+      "source_current_name": "gbionics/osqp-eigen",
+      "releases": []
+    },
+    {
+      "name": "geometry2",
+      "source": "BadgerTechnologies/geometry2",
+      "source_url": "https://github.com/BadgerTechnologies/geometry2",
+      "fork": "ankelkoss/geometry2",
+      "fork_url": "https://github.com/ankelkoss/geometry2",
+      "category": "Внешние зависимости сборки",
+      "description_ru": "tf2 с ветками BadgerTechnologies; Point-LIO предлагает его против потока сообщений в логе.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "badger-noetic-devel",
+      "default_commit": "3b0f20b77cf215d9bb570f58c8a6c1e4494550ba",
+      "upstream_branches": [
+        {
+          "name": "badger-noetic-devel",
+          "target": {
+            "oid": "3b0f20b77cf215d9bb570f58c8a6c1e4494550ba"
+          }
+        },
+        {
+          "name": "can_transform_python_debug_improvement",
+          "target": {
+            "oid": "79380febf10ed2f193027a5b796b73c132846d59"
+          }
+        },
+        {
+          "name": "catkin-devel",
+          "target": {
+            "oid": "97054a16b61bc37fb0216df792245e522af79da2"
+          }
+        },
+        {
+          "name": "forward_port_444",
+          "target": {
+            "oid": "74eeb82c289672b83ab557a8f49e3c244daf86f5"
+          }
+        },
+        {
+          "name": "fuerte-devel",
+          "target": {
+            "oid": "0f4e2ff59ea32243d979df1302d247c34e109f91"
+          }
+        },
+        {
+          "name": "groovy-devel",
+          "target": {
+            "oid": "80d1f3b33203f7053398f320258ed6f58f78c59e"
+          }
+        },
+        {
+          "name": "hydro-devel",
+          "target": {
+            "oid": "b0e1fc0e23d28d2d5337998a1e1c30c1a5d02403"
+          }
+        },
+        {
+          "name": "indigo-devel",
+          "target": {
+            "oid": "3c51d5936805512888bd8ee2893f1de22b287829"
+          }
+        },
+        {
+          "name": "melodic-devel",
+          "target": {
+            "oid": "fe0457fe0d761a1dcc9182f9cc09912b3a4a8e2d"
+          }
+        },
+        {
+          "name": "noetic-devel",
+          "target": {
+            "oid": "c73b5939723db078c9bbe18523230ad54f859682"
+          }
+        },
+        {
+          "name": "pAIgn10-indigo-devel",
+          "target": {
+            "oid": "b2a39b6d5a2acc1290e5077375b593bcaa3afa85"
+          }
+        },
+        {
+          "name": "remove-asyncspinner-workaround",
+          "target": {
+            "oid": "6083a7f28a2b6911fff4599e64494d0b84831951"
+          }
+        },
+        {
+          "name": "ros1_shim",
+          "target": {
+            "oid": "2207f78774c97b3f971087264420bf2f91936eb2"
+          }
+        },
+        {
+          "name": "signals2",
+          "target": {
+            "oid": "31c7b83a7d445216240e707bb7b30c16c473881f"
+          }
+        },
+        {
+          "name": "tf-no-warn-on-duplicates",
+          "target": {
+            "oid": "3b0f20b77cf215d9bb570f58c8a6c1e4494550ba"
+          }
+        },
+        {
+          "name": "throttle-tf-repeated-data-error",
+          "target": {
+            "oid": "5dabdd5d8a47eee152b046806f4f60ce7c7789b9"
+          }
+        },
+        {
+          "name": "wip-wombat",
+          "target": {
+            "oid": "7f02651e98b4eff3478dee9dd0f20454807096b5"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "0.3.0",
+          "target": {
+            "oid": "3f494b439eb90020ba73ce2f44d21b94c0a6ed91"
+          }
+        },
+        {
+          "name": "0.3.1",
+          "target": {
+            "oid": "a47bce39039ffb8b7015c6919d0bdf22083b4da7"
+          }
+        },
+        {
+          "name": "0.3.2",
+          "target": {
+            "oid": "01281bd599bd7fcbc4d3759d945a70456f53f65b"
+          }
+        },
+        {
+          "name": "0.3.3",
+          "target": {
+            "oid": "4c88fea367218598357c87ae29627cc94e26c57d"
+          }
+        },
+        {
+          "name": "0.3.4",
+          "target": {
+            "oid": "71cb885bdc0c8b0a2d520c6e10ce5461bda2bfc4"
+          }
+        },
+        {
+          "name": "0.3.5",
+          "target": {
+            "oid": "d05c48101fbfa4eeb86de9fb2a370405e2133fda"
+          }
+        },
+        {
+          "name": "0.3.6",
+          "target": {
+            "oid": "007b0f36e0efdf2d6f07181d4feeb2a0c5d9e54f"
+          }
+        },
+        {
+          "name": "0.3.7",
+          "target": {
+            "oid": "80d1f3b33203f7053398f320258ed6f58f78c59e"
+          }
+        },
+        {
+          "name": "0.4.0",
+          "target": {
+            "oid": "763b1ec5e6734685accadd8c1328669503645ae7"
+          }
+        },
+        {
+          "name": "0.4.1",
+          "target": {
+            "oid": "8f680b05b25ddb16933868416579dc7169a0824b"
+          }
+        },
+        {
+          "name": "0.4.10",
+          "target": {
+            "oid": "ec3a4c035f44492abfa1f2d11b0cb08a26e22a27"
+          }
+        },
+        {
+          "name": "0.4.11",
+          "target": {
+            "oid": "8dd93f4c2b2224e91eea52b510371f374b32e1d3"
+          }
+        },
+        {
+          "name": "0.4.12",
+          "target": {
+            "oid": "5d8e5efdf707d35345dcf64ea2d5a6cf9ef32d86"
+          }
+        },
+        {
+          "name": "0.4.2",
+          "target": {
+            "oid": "e759014f408b5985c7772c399801ad56cfc36bef"
+          }
+        },
+        {
+          "name": "0.4.3",
+          "target": {
+            "oid": "1da04fadf19f99fa35cb95b518c2b3f43ff1fe26"
+          }
+        },
+        {
+          "name": "0.4.4",
+          "target": {
+            "oid": "0050adeb60ddfff5c7c556692e3710112a57f06a"
+          }
+        },
+        {
+          "name": "0.4.5",
+          "target": {
+            "oid": "c317a247dbfd7035c0190190ac52c429ad449fe5"
+          }
+        },
+        {
+          "name": "0.4.6",
+          "target": {
+            "oid": "981bf058a82a99e8a6f16c56ad566cab7d0f8d41"
+          }
+        },
+        {
+          "name": "0.4.7",
+          "target": {
+            "oid": "28ad7d973408464ea3c34fc57174dc4b05ae3eb9"
+          }
+        },
+        {
+          "name": "0.4.8",
+          "target": {
+            "oid": "e546946d8be7d5990ba0170919d717678de1f2a4"
+          }
+        },
+        {
+          "name": "0.4.9",
+          "target": {
+            "oid": "e237c1c93211615ad2435dee76f8f23ba6fd6ce0"
+          }
+        },
+        {
+          "name": "0.5.0",
+          "target": {
+            "oid": "0c1abbb4ea51e8dbb17d7317a1d30bf814534344"
+          }
+        },
+        {
+          "name": "0.5.1",
+          "target": {
+            "oid": "e73f5ed6806c60ff6396937d49978564fd0df543"
+          }
+        },
+        {
+          "name": "0.5.10",
+          "target": {
+            "oid": "388a839baa45a764582f298961e6db83d89633dc"
+          }
+        },
+        {
+          "name": "0.5.11",
+          "target": {
+            "oid": "80a44da753d7db073fbd84d82b7b7c891edb32f5"
+          }
+        },
+        {
+          "name": "0.5.12",
+          "target": {
+            "oid": "5d34903e1f13aa2ab69e5964db38b58810f00a63"
+          }
+        },
+        {
+          "name": "0.5.13",
+          "target": {
+            "oid": "c0f1905bfca22695a387c59ceffdd8c8a99498af"
+          }
+        },
+        {
+          "name": "0.5.14",
+          "target": {
+            "oid": "0f585250d610d87926bc3aee049d4a45102a5843"
+          }
+        },
+        {
+          "name": "0.5.15",
+          "target": {
+            "oid": "bd490515b1434caeff521ea14901dfe04063ca27"
+          }
+        },
+        {
+          "name": "0.5.16",
+          "target": {
+            "oid": "4061d10cf29cfda52e079ba14e459e92838c01f1"
+          }
+        },
+        {
+          "name": "0.5.17",
+          "target": {
+            "oid": "89b88f2daeeba224573812991ec518d4213d826e"
+          }
+        },
+        {
+          "name": "0.5.18",
+          "target": {
+            "oid": "5353660269437ffd214dd845272bfa817062be77"
+          }
+        },
+        {
+          "name": "0.5.19",
+          "target": {
+            "oid": "6475673a9e6cfd24cb268a2bcbea0b7de81448d3"
+          }
+        },
+        {
+          "name": "0.5.2",
+          "target": {
+            "oid": "b83d0fd98d36415b82523b7ddd25c9c65480d7b8"
+          }
+        },
+        {
+          "name": "0.5.20",
+          "target": {
+            "oid": "3c51d5936805512888bd8ee2893f1de22b287829"
+          }
+        },
+        {
+          "name": "0.5.3",
+          "target": {
+            "oid": "63e55dbb248d04717e48858fcb3da20476c36f05"
+          }
+        },
+        {
+          "name": "0.5.4",
+          "target": {
+            "oid": "5c9e20916af6b88af7e61b297170ab724a4e059f"
+          }
+        },
+        {
+          "name": "0.5.5",
+          "target": {
+            "oid": "5a2b08bfe326d6f94c77d1b7a1cd1577f11c06e6"
+          }
+        },
+        {
+          "name": "0.5.6",
+          "target": {
+            "oid": "59f82ba1ca6c929bbe97179ec5ae1f3f19e93f5a"
+          }
+        },
+        {
+          "name": "0.5.7",
+          "target": {
+            "oid": "d9d810eaa265ae70f046077fc3837eb3de5e3562"
+          }
+        },
+        {
+          "name": "0.5.8",
+          "target": {
+            "oid": "1bbf910815aa83f7476cd4c8d6370f3a1feec643"
+          }
+        },
+        {
+          "name": "0.5.9",
+          "target": {
+            "oid": "dfb2c9e213646acf4993ebffefa83aefee88705c"
+          }
+        },
+        {
+          "name": "0.6.0",
+          "target": {
+            "oid": "5722773de7d688bcaf8dfe68a0f2a55ff49dc9d3"
+          }
+        },
+        {
+          "name": "0.6.1",
+          "target": {
+            "oid": "acb62b82726d3368549c6b519dda5d535557506c"
+          }
+        },
+        {
+          "name": "0.6.2",
+          "target": {
+            "oid": "9aa34bf83a9dbcd5bff4c8e1dda2690ae9900eff"
+          }
+        },
+        {
+          "name": "0.6.3",
+          "target": {
+            "oid": "0761810d5bb3ffc4b6f2c832fa335f292dcce6ce"
+          }
+        },
+        {
+          "name": "0.6.4",
+          "target": {
+            "oid": "764804d8f489730c110e7d28dde682e8d1be3375"
+          }
+        },
+        {
+          "name": "0.6.5",
+          "target": {
+            "oid": "d0338cd4c43498a2d868058f10259efeeb1de744"
+          }
+        },
+        {
+          "name": "0.6.6",
+          "target": {
+            "oid": "739da8720b63fb99b9f73cdafe585a26528939de"
+          }
+        },
+        {
+          "name": "0.6.7",
+          "target": {
+            "oid": "ce75a9f1ee748eddfe33d694a4a42d3767052d17"
+          }
+        },
+        {
+          "name": "0.7.0",
+          "target": {
+            "oid": "9918b5382ff17d75c4f945cdcfc3ab11b9731bf2"
+          }
+        },
+        {
+          "name": "0.7.1",
+          "target": {
+            "oid": "3f49c20b6b318820a86667d95070dabb06da0aef"
+          }
+        },
+        {
+          "name": "0.7.2",
+          "target": {
+            "oid": "035522926403613d6f04f148cb18cc64d2544c19"
+          }
+        },
+        {
+          "name": "0.7.3",
+          "target": {
+            "oid": "6afd735afc3d641ec6afa762dd0922ed8b2f6e96"
+          }
+        },
+        {
+          "name": "0.7.4",
+          "target": {
+            "oid": "6beaf44cd138d765a62eb14dc8beb92a8934cc8f"
+          }
+        },
+        {
+          "name": "0.7.5",
+          "target": {
+            "oid": "dae26a225e6c14a5aabd25a8b08c3031e6563535"
+          }
+        },
+        {
+          "name": "release-beta1",
+          "target": {
+            "oid": "3a820ee7238e406282c901991186adc6558cdb5e"
+          }
+        }
+      ],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "cutlass",
+      "source": "NVIDIA/cutlass",
+      "source_url": "https://github.com/NVIDIA/cutlass",
+      "fork": "ankelkoss/cutlass",
+      "fork_url": "https://github.com/ankelkoss/cutlass",
+      "category": "Вложенные submodules зависимостей",
+      "description_ru": "Матричные операции CUDA; submodule tiny-cuda-nn.",
+      "license": "NOASSERTION",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "53cf432ba9159479f80a175964ba06265c1e41a7",
+      "upstream_branches": [
+        {
+          "name": "2.11",
+          "target": {
+            "oid": "66d9cddc832c1cdc2b30a8755274f7f74640cfe6"
+          }
+        },
+        {
+          "name": "4.6_update",
+          "target": {
+            "oid": "cc720152d3258e2cd1ae45b7357331e9a9501389"
+          }
+        },
+        {
+          "name": "Deepseek",
+          "target": {
+            "oid": "e9a75581fe43dee610bbf948ccac51a522119f63"
+          }
+        },
+        {
+          "name": "cutlass-3.5.0",
+          "target": {
+            "oid": "95888705cd94f16252fe560de43fac0d3814b58d"
+          }
+        },
+        {
+          "name": "cutlass_api",
+          "target": {
+            "oid": "e594def95e1c73ad9d5517ab28b80d691127dd1c"
+          }
+        },
+        {
+          "name": "dependabot/pip/cutlass_cicd/cutedsl/pytest-9.0.3",
+          "target": {
+            "oid": "1f06ddd9a18a78c3514ed781778295657d9eed71"
+          }
+        },
+        {
+          "name": "feature/2.10/updates_before_tagging",
+          "target": {
+            "oid": "54a6e8988e1c8d52023f06b65c55340871cc8222"
+          }
+        },
+        {
+          "name": "feature/3.0.0",
+          "target": {
+            "oid": "e132adab640f1819a1f01e14303dce6e26bb9355"
+          }
+        },
+        {
+          "name": "feature/cutlass_compiler",
+          "target": {
+            "oid": "3664fe2a6279634ba845ed987fc65994ebd07727"
+          }
+        },
+        {
+          "name": "feature/enable-mxfp-group-gemm-sm120",
+          "target": {
+            "oid": "6aa18940935138753deefd71dae40e5fbb5c6f0a"
+          }
+        },
+        {
+          "name": "fix/4.5_update",
+          "target": {
+            "oid": "46fcd7eb1821083ac936e48656b7a39c2f0db416"
+          }
+        },
+        {
+          "name": "gemm_profile_methods",
+          "target": {
+            "oid": "6f1b3733197348503cb891f49192ee351f03e587"
+          }
+        },
+        {
+          "name": "hwu36-patch-1",
+          "target": {
+            "oid": "6d4cf6d9157e8c013c45afd40cd8aee74ec1f484"
+          }
+        },
+        {
+          "name": "hwu36-patch-2",
+          "target": {
+            "oid": "ae5ed7361b99a710a9c94e4d9a4f103dc432a4d3"
+          }
+        },
+        {
+          "name": "main",
+          "target": {
+            "oid": "53cf432ba9159479f80a175964ba06265c1e41a7"
+          }
+        },
+        {
+          "name": "oss_ci",
+          "target": {
+            "oid": "97e682e651a11f0daf08a0d1fa47b4b7619c94fa"
+          }
+        },
+        {
+          "name": "redirect",
+          "target": {
+            "oid": "dc9876eeb2ad418d235147ad28530e6c987d3d4c"
+          }
+        },
+        {
+          "name": "release/3.2.x",
+          "target": {
+            "oid": "44c704eae85da352d277d6f092f41412772f70e4"
+          }
+        },
+        {
+          "name": "release/4.2",
+          "target": {
+            "oid": "2b426e90652b018622436a927c1e931d3c0e53f8"
+          }
+        },
+        {
+          "name": "release/4.3",
+          "target": {
+            "oid": "1afc6d355b8cb992398f17beb4425702f1d57ddd"
+          }
+        },
+        {
+          "name": "release/4.4",
+          "target": {
+            "oid": "b18df7d206c53394bcdbd71dca917fed0842e684"
+          }
+        },
+        {
+          "name": "release/4.5",
+          "target": {
+            "oid": "4552152794e8bd3bcfd63cf9b44369e590420dba"
+          }
+        },
+        {
+          "name": "release/4.6",
+          "target": {
+            "oid": "93d689c525b629c904715ab12977ac64370ed72c"
+          }
+        },
+        {
+          "name": "release/4.7",
+          "target": {
+            "oid": "cb4247394dd82148787aed73e5dc7cef33cbf862"
+          }
+        },
+        {
+          "name": "release/4.8",
+          "target": {
+            "oid": "2c85f497547eb441f0fe80bfb0fb2e6f9add1719"
+          }
+        },
+        {
+          "name": "release/4.9",
+          "target": {
+            "oid": "0383f97e16189dd5872503395e2f9be7dcf26c3f"
+          }
+        },
+        {
+          "name": "strided_output_conv",
+          "target": {
+            "oid": "4d9a56768a364829cb5845db6ad1a6ac62b853ab"
+          }
+        },
+        {
+          "name": "thakkarV-patch-1",
+          "target": {
+            "oid": "650bac8b3511b565ab73cffaa010705e7f17a64b"
+          }
+        },
+        {
+          "name": "thakkarv/4.0-changelog",
+          "target": {
+            "oid": "58a5197b9df00689df86977cb75517928e2c96b0"
+          }
+        },
+        {
+          "name": "v4",
+          "target": {
+            "oid": "57e3cfb47a2d9e0d46eb6335c3dc411498efa198"
+          }
+        },
+        {
+          "name": "xiaos/nvda/distributed/distributed_gemm_comm_fix",
+          "target": {
+            "oid": "a8ad19e21ab4412845a204d464aa466ef4c7aa79"
+          }
+        },
+        {
+          "name": "xiaos/nvda/distributed/fix_100a_bsgemm_ar",
+          "target": {
+            "oid": "843a3a1d6ab8436f664a1f79a3ab37bfdd98d500"
+          }
+        },
+        {
+          "name": "xiaos/nvda/distributed/sm100_syrk",
+          "target": {
+            "oid": "eea3363d1ff89be1aea9465003206e5f131a80e7"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "v0.1.0",
+          "target": {
+            "oid": "4276e46e6151bad4b28f982a965cec3f11e68ee8"
+          }
+        },
+        {
+          "name": "v0.1.1",
+          "target": {
+            "oid": "84377249a151d88ec49d966579a57c2b009f4c23"
+          }
+        },
+        {
+          "name": "v1.0.0",
+          "target": {
+            "oid": "6f0d271d8dbe89588bc6ac517598eab58917adeb"
+          }
+        },
+        {
+          "name": "v1.0.1",
+          "target": {
+            "oid": "cf0301e00f0825ce46e6c18fb9dda5497c2215a6"
+          }
+        },
+        {
+          "name": "v1.1.0",
+          "target": {
+            "oid": "6877595a5e6477dd2e1b9d756d1dec0f896decce"
+          }
+        },
+        {
+          "name": "v1.2.0",
+          "target": {
+            "oid": "ed2ed4d667ce95e1371bd62db32b6a114e774336"
+          }
+        },
+        {
+          "name": "v1.3.0",
+          "target": {
+            "oid": "877bdcace6d765359833101f6eabd5036d607a33"
+          }
+        },
+        {
+          "name": "v1.3.2",
+          "target": {
+            "oid": "b5cab177a9e8f7c803f60d1ad4124f2c094142af"
+          }
+        },
+        {
+          "name": "v1.3.3",
+          "target": {
+            "oid": "b5cab177a9e8f7c803f60d1ad4124f2c094142af"
+          }
+        },
+        {
+          "name": "v2.0.0",
+          "target": {
+            "oid": "7c0cd26d13e0e0c41a5b6874f06976575e613e72"
+          }
+        },
+        {
+          "name": "v2.1.0",
+          "target": {
+            "oid": "e33d90b36109f67915a80c532ebbb978b72c7bd2"
+          }
+        },
+        {
+          "name": "v2.10.0",
+          "target": {
+            "oid": "fc9ebc645b63f3a6bc80aaefde5c063fb72110d6"
+          }
+        },
+        {
+          "name": "v2.11.0",
+          "target": {
+            "oid": "66d9cddc832c1cdc2b30a8755274f7f74640cfe6"
+          }
+        },
+        {
+          "name": "v2.2.0",
+          "target": {
+            "oid": "1ab1027954bafc513cef2d3ca673d0e2c1eebb24"
+          }
+        },
+        {
+          "name": "v2.3.0",
+          "target": {
+            "oid": "c2b80ad4e4f8b60a65500bd04c8fecddff2ba355"
+          }
+        },
+        {
+          "name": "v2.4.0",
+          "target": {
+            "oid": "ccb697bac77fcc898e9c897b2c90aa5b60ac72fb"
+          }
+        },
+        {
+          "name": "v2.5.0",
+          "target": {
+            "oid": "0f1056390d30f840f35f882a73c2a7b20ce424a3"
+          }
+        },
+        {
+          "name": "v2.6.0",
+          "target": {
+            "oid": "a01feb93d9ea1d081e39f0fae3710288c325e3c1"
+          }
+        },
+        {
+          "name": "v2.6.1",
+          "target": {
+            "oid": "6c2f8f2fb877415685f06f53b9c6d82105a6c5e9"
+          }
+        },
+        {
+          "name": "v2.7.0",
+          "target": {
+            "oid": "2e07c4cc2fc94f4cd396ecf1e9132caf1efba50e"
+          }
+        },
+        {
+          "name": "v2.8.0",
+          "target": {
+            "oid": "5fe09c2d67574e7a3a4303fb9ca35d0ee9a82443"
+          }
+        },
+        {
+          "name": "v2.9.0",
+          "target": {
+            "oid": "319a389f42b776fae5701afcb943fc03be5b5c25"
+          }
+        },
+        {
+          "name": "v2.9.1",
+          "target": {
+            "oid": "e45e77343693e261f9285ee05be4f0498848e5a5"
+          }
+        },
+        {
+          "name": "v3.0.0",
+          "target": {
+            "oid": "c4f6b8c6bc94ff69048492fb34df0dfaf1983933"
+          }
+        },
+        {
+          "name": "v3.1.0",
+          "target": {
+            "oid": "6f47420213f757831fae65c686aa471749fa8d60"
+          }
+        },
+        {
+          "name": "v3.2.0",
+          "target": {
+            "oid": "3a8f57a3c89cfff7aa686e95f13d9ad850f61898"
+          }
+        },
+        {
+          "name": "v3.2.1",
+          "target": {
+            "oid": "5cd735c48ec194039edb647aa7b37f4ff470738e"
+          }
+        },
+        {
+          "name": "v3.2.2",
+          "target": {
+            "oid": "44c704eae85da352d277d6f092f41412772f70e4"
+          }
+        },
+        {
+          "name": "v3.3.0",
+          "target": {
+            "oid": "a75b4ac483166189a45290783cb0a18af5ff0ea5"
+          }
+        },
+        {
+          "name": "v3.4.0",
+          "target": {
+            "oid": "751eb9a8859ac36bfc77551f9e4a957c31a5a8b1"
+          }
+        },
+        {
+          "name": "v3.4.1",
+          "target": {
+            "oid": "bbe579a9e3beb6ea6626d9227ec32d0dae119a49"
+          }
+        },
+        {
+          "name": "v3.5.0",
+          "target": {
+            "oid": "7d49e6c7e2f8896c47f586706e67e1fb215529dc"
+          }
+        },
+        {
+          "name": "v3.5.1",
+          "target": {
+            "oid": "f7b19de32c5d1f3cedfc735c2849f12b537522ee"
+          }
+        },
+        {
+          "name": "v3.6.0",
+          "target": {
+            "oid": "bf9da7b76c766d7ee7d536afc77880a4ef1f1156"
+          }
+        },
+        {
+          "name": "v3.7.0",
+          "target": {
+            "oid": "b78588d1630aa6643bf021613717bafb705df4ef"
+          }
+        },
+        {
+          "name": "v3.8.0",
+          "target": {
+            "oid": "afa1772203677c5118fcd82537a9c8fefbcc7008"
+          }
+        },
+        {
+          "name": "v3.9.0",
+          "target": {
+            "oid": "e94e888df3551224738bfa505787b515eae8352f"
+          }
+        },
+        {
+          "name": "v3.9.1",
+          "target": {
+            "oid": "f535c33634b640a4c0bee131f2f6e9f81877a18c"
+          }
+        },
+        {
+          "name": "v3.9.2",
+          "target": {
+            "oid": "ad7b2f5e84fcfa124cb02b91d5bd26d238c0459e"
+          }
+        },
+        {
+          "name": "v4.0.0",
+          "target": {
+            "oid": "b995f933179c22d3fe0d871c3a53d11e4681950f"
+          }
+        },
+        {
+          "name": "v4.1.0",
+          "target": {
+            "oid": "e51efbfe18fe4f4cbb66ab814c55bf4aa0185491"
+          }
+        },
+        {
+          "name": "v4.2.0",
+          "target": {
+            "oid": "59b61c606fe7aa4d33e60d3e6352cbfde98361c3"
+          }
+        },
+        {
+          "name": "v4.2.1",
+          "target": {
+            "oid": "f3fde58372d33e9a5650ba7b80fc48b3b49d40c8"
+          }
+        },
+        {
+          "name": "v4.2.2",
+          "target": {
+            "oid": "2b426e90652b018622436a927c1e931d3c0e53f8"
+          }
+        },
+        {
+          "name": "v4.3.0",
+          "target": {
+            "oid": "e67e63c331d6e4b729047c95cf6b92c8454cba89"
+          }
+        },
+        {
+          "name": "v4.3.1",
+          "target": {
+            "oid": "f88806b1e31dfa579842638740216dd41fc6c588"
+          }
+        },
+        {
+          "name": "v4.3.2",
+          "target": {
+            "oid": "5c149f52a436782210263fb2f19b354443a61c6a"
+          }
+        },
+        {
+          "name": "v4.3.3",
+          "target": {
+            "oid": "d55f6beeebb6df501a250dc82827db97660f06e0"
+          }
+        },
+        {
+          "name": "v4.3.4",
+          "target": {
+            "oid": "1810164f27f2c7a499fcfc86681392662375327d"
+          }
+        },
+        {
+          "name": "v4.3.5",
+          "target": {
+            "oid": "4faf1a1568cf1e4ad8ff71846a13e16f2a6a6f6b"
+          }
+        },
+        {
+          "name": "v4.3.6",
+          "target": {
+            "oid": "1afc6d355b8cb992398f17beb4425702f1d57ddd"
+          }
+        },
+        {
+          "name": "v4.4.0",
+          "target": {
+            "oid": "c213bfdfc1f4ffb156c69d51d07efcf7f367f2fb"
+          }
+        },
+        {
+          "name": "v4.4.1",
+          "target": {
+            "oid": "4370102f9dacab813282e1d67722fceb0b90a019"
+          }
+        },
+        {
+          "name": "v4.4.2",
+          "target": {
+            "oid": "da5e086dab31d63815acafdac9a9c5893b1c69e2"
+          }
+        },
+        {
+          "name": "v4.4.3",
+          "target": {
+            "oid": "b18df7d206c53394bcdbd71dca917fed0842e684"
+          }
+        },
+        {
+          "name": "v4.5.0",
+          "target": {
+            "oid": "e406c186f510a15091cce01f782020ceb7ba8eb5"
+          }
+        },
+        {
+          "name": "v4.5.1",
+          "target": {
+            "oid": "2e602843e75100d0e03934efb386b3e1e35d7907"
+          }
+        },
+        {
+          "name": "v4.5.2",
+          "target": {
+            "oid": "db1c288993354c88e551c40c19a8fb93a774a241"
+          }
+        },
+        {
+          "name": "v4.5.3",
+          "target": {
+            "oid": "4552152794e8bd3bcfd63cf9b44369e590420dba"
+          }
+        },
+        {
+          "name": "v4.6.0",
+          "target": {
+            "oid": "e6233cbac5d7c7a865c19c91cd684ceece19513c"
+          }
+        },
+        {
+          "name": "v4.6.1",
+          "target": {
+            "oid": "e05f953a5b3d38adc240df2ff928e0421c2abba3"
+          }
+        },
+        {
+          "name": "v4.6.2",
+          "target": {
+            "oid": "6c65a175668952f09bcbf66cb97a8de1b734b4a0"
+          }
+        },
+        {
+          "name": "v4.6.3",
+          "target": {
+            "oid": "93d689c525b629c904715ab12977ac64370ed72c"
+          }
+        },
+        {
+          "name": "v4.7.0",
+          "target": {
+            "oid": "dcf215af68a2d08d305076c152a06f201728cd53"
+          }
+        },
+        {
+          "name": "v4.7.1",
+          "target": {
+            "oid": "cb4247394dd82148787aed73e5dc7cef33cbf862"
+          }
+        },
+        {
+          "name": "v4.8.0",
+          "target": {
+            "oid": "098de2a652cf8f00fd70b2df54051c7eccbb855a"
+          }
+        },
+        {
+          "name": "v4.8.0dev",
+          "target": {
+            "oid": "cdcf8d86daa9b417840fd99875a1b1af685d389d"
+          }
+        },
+        {
+          "name": "v4.8.1",
+          "target": {
+            "oid": "2c85f497547eb441f0fe80bfb0fb2e6f9add1719"
+          }
+        },
+        {
+          "name": "v4.9.0",
+          "target": {
+            "oid": "0383f97e16189dd5872503395e2f9be7dcf26c3f"
+          }
+        },
+        {
+          "name": "v4.9.0dev",
+          "target": {
+            "oid": "f8acf1aa78f96ff2f1ba7662fe495e5535c461bf"
+          }
+        }
+      ],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "fmt",
+      "source": "fmtlib/fmt",
+      "source_url": "https://github.com/fmtlib/fmt",
+      "fork": "ankelkoss/fmt",
+      "fork_url": "https://github.com/ankelkoss/fmt",
+      "category": "Вложенные submodules зависимостей",
+      "description_ru": "Форматирование строк C++; submodule tiny-cuda-nn.",
+      "license": "MIT",
+      "archived_upstream": false,
+      "default_branch": "main",
+      "default_commit": "5d9b06707e213d1000b3bca8c94e49572b33e00a",
+      "upstream_branches": [
+        {
+          "name": "10.x",
+          "target": {
+            "oid": "e69e5f977d458f2650bb346dadf2ad30c5320281"
+          }
+        },
+        {
+          "name": "12.x",
+          "target": {
+            "oid": "923cd94becd38b3c6b8e4f697ce47691901c99f0"
+          }
+        },
+        {
+          "name": "4.x",
+          "target": {
+            "oid": "8f5e07656e25ec64ec7c843f0529107df8588671"
+          }
+        },
+        {
+          "name": "dependabot/github_actions/github/codeql-action/analyze-4.39.5",
+          "target": {
+            "oid": "6e72f0b6025b3d51bcdf37dae60a46add3ce1c82"
+          }
+        },
+        {
+          "name": "main",
+          "target": {
+            "oid": "5d9b06707e213d1000b3bca8c94e49572b33e00a"
+          }
+        },
+        {
+          "name": "text",
+          "target": {
+            "oid": "48f76dbb5211e9731b7f8aa19209ba86a1b8df23"
+          }
+        },
+        {
+          "name": "zmij-leftovers",
+          "target": {
+            "oid": "44410a2830a3bd933c4c3da96341b2ab0e64c3e4"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "0.10.0",
+          "target": {
+            "oid": "ccf1dbb139c2666a6fd7a39e52b5042c17f5c922"
+          }
+        },
+        {
+          "name": "0.12.0",
+          "target": {
+            "oid": "d5a6316d5c9b5512d0d1e1c0882c952115b67c39"
+          }
+        },
+        {
+          "name": "0.8.0",
+          "target": {
+            "oid": "581947558a42fea8a4a83fe68ae63b79244199b6"
+          }
+        },
+        {
+          "name": "0.9.0",
+          "target": {
+            "oid": "cb389f9a09d4cf4d75be97fa060829d78a07c3e0"
+          }
+        },
+        {
+          "name": "1.0.0",
+          "target": {
+            "oid": "58683f53769ce38cec4a3194adc4c71cf3909914"
+          }
+        },
+        {
+          "name": "1.1.0",
+          "target": {
+            "oid": "0b097da31eae1642dd8132f2996e74f7fe354e46"
+          }
+        },
+        {
+          "name": "10.0.0",
+          "target": {
+            "oid": "a0b8a92e3d1532361c2f7feb63babc5c18d00ef2"
+          }
+        },
+        {
+          "name": "10.1.0",
+          "target": {
+            "oid": "e57ca2e3685b160617d3d95fcd9e789c4e06ca88"
+          }
+        },
+        {
+          "name": "10.1.1",
+          "target": {
+            "oid": "f5e54359df4c26b6230fc61d38aa294581393084"
+          }
+        },
+        {
+          "name": "10.2.0",
+          "target": {
+            "oid": "67c0c0c09cf74d407d71a29c194761981614df3e"
+          }
+        },
+        {
+          "name": "10.2.1",
+          "target": {
+            "oid": "e69e5f977d458f2650bb346dadf2ad30c5320281"
+          }
+        },
+        {
+          "name": "11.0.0",
+          "target": {
+            "oid": "0041a40c1350ba702d475b9c4ad62da77caea164"
+          }
+        },
+        {
+          "name": "11.0.1",
+          "target": {
+            "oid": "b50e685db996c167e6c831dcef582aba6e14276a"
+          }
+        },
+        {
+          "name": "11.0.2",
+          "target": {
+            "oid": "0c9fce2ffefecfdce794e1859584e25877b7b592"
+          }
+        },
+        {
+          "name": "11.1.0",
+          "target": {
+            "oid": "0e8aad961d66904cfda8d7cc894f6f6eee2d9f30"
+          }
+        },
+        {
+          "name": "11.1.1",
+          "target": {
+            "oid": "e3ddede6c4ee818825c4e5a6dfa1d384860c27d9"
+          }
+        },
+        {
+          "name": "11.1.2",
+          "target": {
+            "oid": "8303d140a1a11f19b982a9f664bbe59a1ccda3f4"
+          }
+        },
+        {
+          "name": "11.1.3",
+          "target": {
+            "oid": "9cf9f38eded63e5e0fb95cd536ba51be601d7fa2"
+          }
+        },
+        {
+          "name": "11.1.4",
+          "target": {
+            "oid": "123913715afeb8a437e6388b4473fcc4753e1c9a"
+          }
+        },
+        {
+          "name": "11.2.0",
+          "target": {
+            "oid": "40626af88bd7df9a5fb80be7b25ac85b122d6c21"
+          }
+        },
+        {
+          "name": "12.0.0",
+          "target": {
+            "oid": "e424e3f2e607da02742f73db84873b8084fc714c"
+          }
+        },
+        {
+          "name": "12.1.0",
+          "target": {
+            "oid": "407c905e45ad75fc29bf0f9bb7c5c2fd3475976f"
+          }
+        },
+        {
+          "name": "12.2.0",
+          "target": {
+            "oid": "1be298e1bd68957e4cd352e1f676f00e07dcfb57"
+          }
+        },
+        {
+          "name": "12.2.1",
+          "target": {
+            "oid": "208219daff58f2a7438f6931cc2ddc358acf33ef"
+          }
+        },
+        {
+          "name": "2.0.0",
+          "target": {
+            "oid": "5f8af5ef1d73398f9affd487b5fb89b45fd34f51"
+          }
+        },
+        {
+          "name": "2.0.1",
+          "target": {
+            "oid": "8c16747a80d03afe11cac71e56c44fe749802f48"
+          }
+        },
+        {
+          "name": "2.1.0",
+          "target": {
+            "oid": "ab772254cef153f2f7274baeb7b6778a1fe35e84"
+          }
+        },
+        {
+          "name": "2.1.1",
+          "target": {
+            "oid": "ed5a862375e2f7244d4b6f78f67d53d8621525e6"
+          }
+        },
+        {
+          "name": "3.0.0",
+          "target": {
+            "oid": "e5e4fb370ccf327bbdcdcd782eb3e53580e11094"
+          }
+        },
+        {
+          "name": "3.0.1",
+          "target": {
+            "oid": "7fa8f8fa48b0903deab5bb42e6760477173ac485"
+          }
+        },
+        {
+          "name": "3.0.2",
+          "target": {
+            "oid": "5708bf8fcc1bc2f26b73335dae49a601ecb8882d"
+          }
+        },
+        {
+          "name": "4.0.0",
+          "target": {
+            "oid": "398343897f98b88ade80bbebdcbe82a36c65a980"
+          }
+        },
+        {
+          "name": "4.1.0",
+          "target": {
+            "oid": "135ab5cf71ed731fc9fa0653051e7d4884a3652f"
+          }
+        },
+        {
+          "name": "5.0.0",
+          "target": {
+            "oid": "5386f1df20392a08844f5034e8436c6ec7ce0b03"
+          }
+        },
+        {
+          "name": "5.1.0",
+          "target": {
+            "oid": "c2ce7e4f07f7b34b2c7bbd0a4d0798b1d7007f4f"
+          }
+        },
+        {
+          "name": "5.2.0",
+          "target": {
+            "oid": "295a0d84d947be5cd623daa240b0ce038c560063"
+          }
+        },
+        {
+          "name": "5.2.1",
+          "target": {
+            "oid": "3e75ad9822980e41bc591938f26548f24eb88907"
+          }
+        },
+        {
+          "name": "5.3.0",
+          "target": {
+            "oid": "9e554999ce02cf86fcdfe74fe740c4fe3f5a56d5"
+          }
+        },
+        {
+          "name": "6.0.0",
+          "target": {
+            "oid": "7512a55aa3ae309587ca89668ef9ec4074a51a1f"
+          }
+        },
+        {
+          "name": "6.1.0",
+          "target": {
+            "oid": "4ca6821e8f26c96f815064f77dff0a74f562bffb"
+          }
+        },
+        {
+          "name": "6.1.1",
+          "target": {
+            "oid": "071794ec654a7c503b6214de4032c8ec8a07440b"
+          }
+        },
+        {
+          "name": "6.1.2",
+          "target": {
+            "oid": "f94b7364b9409f05207c3af3fa4666730e11a854"
+          }
+        },
+        {
+          "name": "6.2.0",
+          "target": {
+            "oid": "9bdd1596cef1b57b9556f8bef32dc4a32322ef3e"
+          }
+        },
+        {
+          "name": "6.2.1",
+          "target": {
+            "oid": "19bd751020a1f3c3363b2eb67a039852f139a8d3"
+          }
+        },
+        {
+          "name": "7.0.0",
+          "target": {
+            "oid": "5173a76ba49936d252a85ee49b7eb96e3dff4033"
+          }
+        },
+        {
+          "name": "7.0.1",
+          "target": {
+            "oid": "f19b1a521ee8b606dedcadfda69fd10ddf882753"
+          }
+        },
+        {
+          "name": "7.0.2",
+          "target": {
+            "oid": "b9d749095e3397f154e2938f96dd11912f2d9300"
+          }
+        },
+        {
+          "name": "7.0.3",
+          "target": {
+            "oid": "cd4af11efc9c622896a3e4cb599fa28668ca3d05"
+          }
+        },
+        {
+          "name": "7.1.0",
+          "target": {
+            "oid": "4fe0b11195b7cd71f39253c44db2c9dddf6b82d4"
+          }
+        },
+        {
+          "name": "7.1.1",
+          "target": {
+            "oid": "5f7f7b954d0e958f3d94f3d906177c6a1090f079"
+          }
+        },
+        {
+          "name": "7.1.2",
+          "target": {
+            "oid": "cc09f1a6798c085c325569ef466bcdcffdc266d4"
+          }
+        },
+        {
+          "name": "7.1.3",
+          "target": {
+            "oid": "7bdf0628b1276379886c7f6dda2cef2b3b374f0b"
+          }
+        },
+        {
+          "name": "8.0.0",
+          "target": {
+            "oid": "9e8b86fd2d9806672cc73133d21780dd182bfd24"
+          }
+        },
+        {
+          "name": "8.0.1",
+          "target": {
+            "oid": "d141cdbeb0fb422a3fb7173b285fd38e0d1772dc"
+          }
+        },
+        {
+          "name": "8.1.0",
+          "target": {
+            "oid": "64dc8fbada9898fccddce0dda3cb0c9695712a3d"
+          }
+        },
+        {
+          "name": "8.1.1",
+          "target": {
+            "oid": "b6f4ceaed0a0a24ccf575fab6c56dd50ccf6f1a9"
+          }
+        },
+        {
+          "name": "9.0.0",
+          "target": {
+            "oid": "c4ee726532178e556d923372f29163bd206d7732"
+          }
+        },
+        {
+          "name": "9.1.0",
+          "target": {
+            "oid": "a33701196adfad74917046096bf5a2aa0ab0bb50"
+          }
+        },
+        {
+          "name": "v0.11.0",
+          "target": {
+            "oid": "45397e5046fd866489551827c63ea4ef1280e1c3"
+          }
+        }
+      ],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "cmrc",
+      "source": "vector-of-bool/cmrc",
+      "source_url": "https://github.com/vector-of-bool/cmrc",
+      "fork": "ankelkoss/cmrc",
+      "fork_url": "https://github.com/ankelkoss/cmrc",
+      "category": "Вложенные submodules зависимостей",
+      "description_ru": "Встраивание ресурсов в CMake; submodule tiny-cuda-nn.",
+      "license": "MIT",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "952ffddba731fc110bd50409e8d2b8a06abbd237",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "952ffddba731fc110bd50409e8d2b8a06abbd237"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "2.0.0",
+          "target": {
+            "oid": "692890b61220c4889ad84a0bac076e9c4d3101c1"
+          }
+        },
+        {
+          "name": "2.0.1",
+          "target": {
+            "oid": "9a80e17c75fca503a55a38ea011dcfaf2a830cc9"
+          }
+        }
+      ],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "pytorch-ssim",
+      "source": "Po-Hsun-Su/pytorch-ssim",
+      "source_url": "https://github.com/Po-Hsun-Su/pytorch-ssim",
+      "fork": "ankelkoss/pytorch-ssim",
+      "fork_url": "https://github.com/ankelkoss/pytorch-ssim",
+      "category": "Вложенные submodules зависимостей",
+      "description_ru": "Метрика SSIM для PyTorch; submodule barf.",
+      "license": "NOASSERTION",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "3add4532d3f633316cba235da1c69e90f0dfb952",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "3add4532d3f633316cba235da1c69e90f0dfb952"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "0.1",
+          "target": {
+            "oid": "27776af245d0bd4864a37bf1b6104bd8b2a99678"
+          }
+        }
+      ],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "DSDL",
+      "source": "dronecan/DSDL",
+      "source_url": "https://github.com/dronecan/DSDL",
+      "fork": "ankelkoss/DSDL",
+      "fork_url": "https://github.com/ankelkoss/DSDL",
+      "category": "Вложенные submodules зависимостей",
+      "description_ru": "Описания сообщений DroneCAN; submodule uavcan.",
+      "license": "MIT",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "a63c1cb6dc49d3950797f4eb61661f8f9677c0c2",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "a63c1cb6dc49d3950797f4eb61661f8f9677c0c2"
+          }
+        },
+        {
+          "name": "pr-artifact-version",
+          "target": {
+            "oid": "cc02b223c63216d19baa438a1a953d578d4cdda2"
+          }
+        },
+        {
+          "name": "pr-batterytag",
+          "target": {
+            "oid": "84021200a0c522030ebe8a176ace52f9fee1aca9"
+          }
+        },
+        {
+          "name": "pr-himark-servo",
+          "target": {
+            "oid": "2f719de0bb0f8ce5b8c31c81dd9e18d1bc57937d"
+          }
+        },
+        {
+          "name": "pr-magfield-hires",
+          "target": {
+            "oid": "39acd52377e28b89a6b2f052da2733e12056bf4f"
+          }
+        },
+        {
+          "name": "pr-remoteid-system-update",
+          "target": {
+            "oid": "6142fde83fae734c91f02d9d85e6cc5a42fb34af"
+          }
+        },
+        {
+          "name": "pr-tunnel-targeted",
+          "target": {
+            "oid": "953715e5259bd3665d968ff94e4601da1b7f959d"
+          }
+        },
+        {
+          "name": "stable-4.1",
+          "target": {
+            "oid": "192295c4f9b67f4a20b0eabf74757b6597415f2b"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "pydronecan",
+      "source": "dronecan/pydronecan",
+      "source_url": "https://github.com/dronecan/pydronecan",
+      "fork": "ankelkoss/pydronecan",
+      "fork_url": "https://github.com/ankelkoss/pydronecan",
+      "category": "Вложенные submodules зависимостей",
+      "description_ru": "DroneCAN на Python; submodule uavcan.",
+      "license": "MIT",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "092d09cb9e6b115e262efe4cb42f7b65e6054f26",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "092d09cb9e6b115e262efe4cb42f7b65e6054f26"
+          }
+        },
+        {
+          "name": "pr-add-mavcan-exit",
+          "target": {
+            "oid": "85beba03ee5d122d5b9bd21ab4c69669fc5f649f"
+          }
+        }
+      ],
+      "upstream_tags": [
+        {
+          "name": "1.0.1",
+          "target": {
+            "oid": "4ee50c6d7bb74254f40f0eeeac1f9cf59f45ddc9"
+          }
+        },
+        {
+          "name": "1.0.10",
+          "target": {
+            "oid": "ba4d741aea194c4b5ccb3fd0a751e7390c0f04b9"
+          }
+        },
+        {
+          "name": "1.0.11",
+          "target": {
+            "oid": "af248cd8cbf60295b4b3c1bd5043b2bceeddd626"
+          }
+        },
+        {
+          "name": "1.0.12",
+          "target": {
+            "oid": "21eab6f065a7fc61672e6324b65a95d6127bb103"
+          }
+        },
+        {
+          "name": "1.0.13",
+          "target": {
+            "oid": "25188dd2eda8a731ade6c0ed11276e4bafb9b692"
+          }
+        },
+        {
+          "name": "1.0.14",
+          "target": {
+            "oid": "fd585e5c1c03ddeecfe6f1005f40801f2b6a7abc"
+          }
+        },
+        {
+          "name": "1.0.15",
+          "target": {
+            "oid": "2e673de5a315cf36e3cab251fd32bd6c71a67672"
+          }
+        },
+        {
+          "name": "1.0.16",
+          "target": {
+            "oid": "97e387d08fa872d8e37824d720cc40c8b5f328b8"
+          }
+        },
+        {
+          "name": "1.0.17",
+          "target": {
+            "oid": "c452504dedb90d7d4c3488ad93f9cc9a129443bd"
+          }
+        },
+        {
+          "name": "1.0.18",
+          "target": {
+            "oid": "af6ad8e3392fdffac627fa2719576e78bae9938c"
+          }
+        },
+        {
+          "name": "1.0.19",
+          "target": {
+            "oid": "00794a1d18137bd4ffa045e44b75035fc874dd80"
+          }
+        },
+        {
+          "name": "1.0.2",
+          "target": {
+            "oid": "4f6f216571afe0570bab19107b6a5e2c0cf4b516"
+          }
+        },
+        {
+          "name": "1.0.20",
+          "target": {
+            "oid": "ce39d51205242ef32404c8ec55febbbc0afb8259"
+          }
+        },
+        {
+          "name": "1.0.21",
+          "target": {
+            "oid": "1d1173acb8b6f7921e509b3ee872f0b6668eed9d"
+          }
+        },
+        {
+          "name": "1.0.22",
+          "target": {
+            "oid": "75d8beb3bb8bd62ed9f32d3ec5350dfa75a26c5a"
+          }
+        },
+        {
+          "name": "1.0.23",
+          "target": {
+            "oid": "ff8373f3f9b3b498e91c22450aa9024c69f26248"
+          }
+        },
+        {
+          "name": "1.0.24",
+          "target": {
+            "oid": "9ac3f7520e544803aca46026297a6973f6062b46"
+          }
+        },
+        {
+          "name": "1.0.25",
+          "target": {
+            "oid": "49b26e7ade210fd92bee1fe61c0a544c6c61ed95"
+          }
+        },
+        {
+          "name": "1.0.26",
+          "target": {
+            "oid": "4b6f3d3646da1bfd983f113fc0d501fb21932c7c"
+          }
+        },
+        {
+          "name": "1.0.3",
+          "target": {
+            "oid": "4c5b1eb297eadb78ea14f582ccb2b7b4343b9483"
+          }
+        },
+        {
+          "name": "1.0.4",
+          "target": {
+            "oid": "a68b101cccb6aa8ba21003efd34c17c9237db9ee"
+          }
+        },
+        {
+          "name": "1.0.5",
+          "target": {
+            "oid": "5b23fb86042a7f948eb744e4f9aad47cc7d9cabf"
+          }
+        },
+        {
+          "name": "1.0.6",
+          "target": {
+            "oid": "5364fb14d4072b4121e5e81d706b4b9346004249"
+          }
+        },
+        {
+          "name": "1.0.7",
+          "target": {
+            "oid": "b3a6c586f345763e20cdbc7fec778c41390e9298"
+          }
+        },
+        {
+          "name": "1.0.8",
+          "target": {
+            "oid": "2e8ef8ebb2f392c697653afd02a988bf93ca93dc"
+          }
+        },
+        {
+          "name": "1.0.9",
+          "target": {
+            "oid": "eea5d16e76931a34fd65d34c453c6664b7ee055e"
+          }
+        },
+        {
+          "name": "initial-version",
+          "target": {
+            "oid": "4ee50c6d7bb74254f40f0eeeac1f9cf59f45ddc9"
+          }
+        },
+        {
+          "name": "v1.0.27",
+          "target": {
+            "oid": "08cda37aaf2958657399606653b99ceb5a6beae0"
+          }
+        }
+      ],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "jMAVlib",
+      "source": "PX4/jMAVlib",
+      "source_url": "https://github.com/PX4/jMAVlib",
+      "fork": "ankelkoss/jMAVlib",
+      "fork_url": "https://github.com/ankelkoss/jMAVlib",
+      "category": "Вложенные submodules зависимостей",
+      "description_ru": "Java-библиотека MAVLink; submodule jMAVSim.",
+      "license": null,
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "c08380767b21938391bec676a43b36b837af9ba4",
+      "upstream_branches": [
+        {
+          "name": "in_jar_definition",
+          "target": {
+            "oid": "0c1e8e5e851301efd8e65f781e204ad79460e98a"
+          }
+        },
+        {
+          "name": "master",
+          "target": {
+            "oid": "c08380767b21938391bec676a43b36b837af9ba4"
+          }
+        },
+        {
+          "name": "pr-maven",
+          "target": {
+            "oid": "7bda9de8e91af052c45a73d66231d43f305fbd20"
+          }
+        },
+        {
+          "name": "ulog_format",
+          "target": {
+            "oid": "25e6f451ddfbf46197cc2e6aab3bfc051c394e9d"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "OpticalFlow",
+      "source": "PX4/OpticalFlow",
+      "source_url": "https://github.com/PX4/OpticalFlow",
+      "fork": "ankelkoss/OpticalFlow",
+      "fork_url": "https://github.com/ankelkoss/OpticalFlow",
+      "category": "Вложенные submodules зависимостей",
+      "description_ru": "Расчёт оптического потока PX4; submodule sitl_gazebo.",
+      "license": "BSD-3-Clause",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "8758bd5567aadf2f8ab5deee97701d2c495d0756",
+      "upstream_branches": [
+        {
+          "name": "PX4Module",
+          "target": {
+            "oid": "97081d7b5dbb9b16f6278d7dceb45209381d8cd5"
+          }
+        },
+        {
+          "name": "master",
+          "target": {
+            "oid": "8758bd5567aadf2f8ab5deee97701d2c495d0756"
+          }
+        },
+        {
+          "name": "mrpollo/add-license",
+          "target": {
+            "oid": "11561fb078735a6bec61edabaccbb123166c419c"
+          }
+        },
+        {
+          "name": "pr-fix-implicit-double-promotion",
+          "target": {
+            "oid": "0db111ca1e522aaca6a3d1dda3acc8d62a9bd5ed"
+          }
+        },
+        {
+          "name": "pr-fix_cmake",
+          "target": {
+            "oid": "e9dc315af24fd0c6a0d91c46545a3e820b8a8437"
+          }
+        },
+        {
+          "name": "pr-revert_cmake",
+          "target": {
+            "oid": "e97bfac3b2c02ba99bdcb26768d089104d224d79"
+          }
+        },
+        {
+          "name": "pr-submodule",
+          "target": {
+            "oid": "56aad84ff1319721a1df36a172166da5bae3bcdf"
+          }
+        },
+        {
+          "name": "pr-update_submodule",
+          "target": {
+            "oid": "54eae56931a4cbd2a093690cb758fc263a0e3e88"
+          }
+        },
+        {
+          "name": "static_lib",
+          "target": {
+            "oid": "39732aa201c21be5f627c91ba55510cebe7f8bbd"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "source_current_name": "PX4/PX4-OpticalFlow",
+      "releases": []
+    },
+    {
+      "name": "klt_feature_tracker",
+      "source": "ethz-ait/klt_feature_tracker",
+      "source_url": "https://github.com/ethz-ait/klt_feature_tracker",
+      "fork": "ankelkoss/klt_feature_tracker",
+      "fork_url": "https://github.com/ankelkoss/klt_feature_tracker",
+      "category": "Вложенные submodules зависимостей",
+      "description_ru": "Отслеживание особых точек; submodule OpticalFlow.",
+      "license": "BSD-3-Clause",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "9b5b567ae77f93d1ef4d36151529ba2506a46e7a",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "9b5b567ae77f93d1ef4d36151529ba2506a46e7a"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "source_current_name": null,
+      "releases": [],
+      "protective_branches": [
+        {
+          "name": "pr-cmake",
+          "target": {
+            "oid": "a2733b54f17b571dd958be498b57479a4104d8cd"
+          },
+          "copied_from": "PX4/klt_feature_tracker",
+          "reason": "commit pinned by OpticalFlow, absent from ethz-ait branches"
+        }
+      ]
+    },
+    {
+      "name": "FlightGear-Rascal",
+      "source": "ThunderFly-aerospace/FlightGear-Rascal",
+      "source_url": "https://github.com/ThunderFly-aerospace/FlightGear-Rascal",
+      "fork": "ankelkoss/FlightGear-Rascal",
+      "fork_url": "https://github.com/ankelkoss/FlightGear-Rascal",
+      "category": "Вложенные submodules зависимостей",
+      "description_ru": "Модель самолёта для FlightGear; submodule PX4-FlightGear-Bridge.",
+      "license": "GPL-3.0",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "add3958a81a7e9676f83859b8bf564377ecbbe03",
+      "upstream_branches": [
+        {
+          "name": "electric",
+          "target": {
+            "oid": "2f38dd073dda2712cc3dea946e264b1303e073c1"
+          }
+        },
+        {
+          "name": "master",
+          "target": {
+            "oid": "add3958a81a7e9676f83859b8bf564377ecbbe03"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "FlightGear-TF-G1",
+      "source": "ThunderFly-aerospace/FlightGear-TF-G1",
+      "source_url": "https://github.com/ThunderFly-aerospace/FlightGear-TF-G1",
+      "fork": "ankelkoss/FlightGear-TF-G1",
+      "fork_url": "https://github.com/ankelkoss/FlightGear-TF-G1",
+      "category": "Вложенные submodules зависимостей",
+      "description_ru": "Модель автожира TF-G1; submodule PX4-FlightGear-Bridge.",
+      "license": "GPL-3.0",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "fdb6dd685f55097230c0eb29aa7e9f5b8d0abf1e",
+      "upstream_branches": [
+        {
+          "name": "electric",
+          "target": {
+            "oid": "91f785b387dc93c72c4f920b2d40c234ea85ae0a"
+          }
+        },
+        {
+          "name": "master",
+          "target": {
+            "oid": "fdb6dd685f55097230c0eb29aa7e9f5b8d0abf1e"
+          }
+        },
+        {
+          "name": "platform_takeoff",
+          "target": {
+            "oid": "cdae8dd0bf25c7120a8f99319c1310a0b2289d9f"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "FlightGear-TF-R1",
+      "source": "ThunderFly-aerospace/FlightGear-TF-R1",
+      "source_url": "https://github.com/ThunderFly-aerospace/FlightGear-TF-R1",
+      "fork": "ankelkoss/FlightGear-TF-R1",
+      "fork_url": "https://github.com/ankelkoss/FlightGear-TF-R1",
+      "category": "Вложенные submodules зависимостей",
+      "description_ru": "Модель аппарата TF-R1; submodule PX4-FlightGear-Bridge.",
+      "license": "GPL-3.0",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "158e429a0110589b1e2adfe868e166271470e144",
+      "upstream_branches": [
+        {
+          "name": "master",
+          "target": {
+            "oid": "158e429a0110589b1e2adfe868e166271470e144"
+          }
+        },
+        {
+          "name": "van",
+          "target": {
+            "oid": "29dc6b05b3681e0dceb0e721b1aa0fd46d4fe50f"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "source_current_name": null,
+      "releases": []
+    },
+    {
+      "name": "FlightGear-TF-G2",
+      "source": "ThunderFly-aerospace/FlightGear-TF-G2",
+      "source_url": "https://github.com/ThunderFly-aerospace/FlightGear-TF-G2",
+      "fork": "ankelkoss/FlightGear-TF-G2",
+      "fork_url": "https://github.com/ankelkoss/FlightGear-TF-G2",
+      "category": "Вложенные submodules зависимостей",
+      "description_ru": "Модель автожира TF-G2; submodule PX4-FlightGear-Bridge.",
+      "license": "GPL-3.0",
+      "archived_upstream": false,
+      "default_branch": "master",
+      "default_commit": "adff544daf9cf8e0b2685006b4581140e2ce21b7",
+      "upstream_branches": [
+        {
+          "name": "helijah",
+          "target": {
+            "oid": "00c099994a4ef567aa2f90e5918466e4b28ccff2"
+          }
+        },
+        {
+          "name": "master",
+          "target": {
+            "oid": "adff544daf9cf8e0b2685006b4581140e2ce21b7"
+          }
+        }
+      ],
+      "upstream_tags": [],
+      "source_current_name": null,
+      "releases": []
     }
   ],
   "upstream_issues_export": "upstream-issues/index.json",
-  "additional_generated_at": "2026-12-07T08:41:09.944363+00:00"
+  "additional_generated_at": "2026-12-08T13:24:31.822447+00:00"
 }

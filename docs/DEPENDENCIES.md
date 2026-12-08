@@ -1,11 +1,11 @@
 # Submodules: кто что подтягивает
 
-Проверено по commit-ам, зафиксированным в `archive-index.json`: всего 53 ссылок на submodules.
+Проверено по commit-ам, зафиксированным в `archive-index.json`: всего 54 ссылок на submodules.
 Колонка «Откуда брать» показывает, есть ли зависимость в архиве.
 
 | Проект | Путь внутри проекта | Оригинальный адрес | Commit | Откуда брать |
 |---|---|---|---|---|
-| barf | `external/pohsun_ssim` | https://github.com/Po-Hsun-Su/pytorch-ssim | `d6adfb5094` | **нет в архиве** |
+| barf | `external/pohsun_ssim` | https://github.com/Po-Hsun-Su/pytorch-ssim | `d6adfb5094` | [ankelkoss/pytorch-ssim](https://github.com/ankelkoss/pytorch-ssim) |
 | dspal | `cmake_hexagon` | https://github.com/ATLFlight/cmake_hexagon | `07168bd571` | [ankelkoss/cmake_hexagon](https://github.com/ankelkoss/cmake_hexagon) |
 | FAST_LIO | `include/ikd-Tree` | https://github.com/hku-mars/ikd-Tree.git | `e2e3f4e9d3` | [ankelkoss/ikd-Tree](https://github.com/ankelkoss/ikd-Tree) |
 | FAST_LIO_LOCALIZATION | `include/ikd-Tree` | https://github.com/hku-mars/ikd-Tree.git | `3d115a4137` | [ankelkoss/ikd-Tree](https://github.com/ankelkoss/ikd-Tree) |
@@ -18,7 +18,7 @@
 | GS-SDF | `submodules/tcnn_binding` | https://github.com/jianhengLiu/tcnn_binding.git | `64cf5c5766` | [ankelkoss/tcnn_binding](https://github.com/ankelkoss/tcnn_binding) |
 | gsplat | `gsplat/cuda/csrc/third_party/glm` | https://github.com/g-truc/glm.git | `33b4a621a6` | [ankelkoss/glm](https://github.com/ankelkoss/glm) |
 | gsplat_cpp | `submodules/gsplat` | https://github.com/jianhengLiu/gsplat.git | `37f2ed9538` | [ankelkoss/gsplat](https://github.com/ankelkoss/gsplat) |
-| jMAVSim | `jMAVlib` | https://github.com/PX4/jMAVlib.git | `c08380767b` | **нет в архиве** |
+| jMAVSim | `jMAVlib` | https://github.com/PX4/jMAVlib.git | `c08380767b` | [ankelkoss/jMAVlib](https://github.com/ankelkoss/jMAVlib) |
 | kaolin | `third_party/cub` | https://github.com/NVIDIA/cub | `499a7bad34` | [ankelkoss/cub](https://github.com/ankelkoss/cub) |
 | kaolin_wisp_cpp | `submodules/kaolin` | https://github.com/jianhengLiu/kaolin.git | `208653a428` | [ankelkoss/kaolin](https://github.com/ankelkoss/kaolin) |
 | M2Mapping | `include/utils/ply_utils` | https://github.com/jianhengLiu/ply_utils.git | `43ec748285` | [ankelkoss/ply_utils](https://github.com/ankelkoss/ply_utils) |
@@ -33,6 +33,7 @@
 | nerfacc | `benchmarks/tineuvox` | https://github.com/liruilong940607/tineuvox.git | `0999858745` | [ankelkoss/tineuvox](https://github.com/ankelkoss/tineuvox) |
 | nerfacc | `examples/pycolmap` | https://github.com/rmbrualla/pycolmap.git | `18c64d8fe9` | [ankelkoss/pycolmap](https://github.com/ankelkoss/pycolmap) |
 | nerfacc_cpp | `submodules/nerfacc` | https://github.com/jianhengLiu/nerfacc.git | `ee9fdfade5` | [ankelkoss/nerfacc](https://github.com/ankelkoss/nerfacc) |
+| OpticalFlow | `external/klt_feature_tracker` | https://github.com/PX4/klt_feature_tracker.git | `a2733b54f1` | [ankelkoss/klt_feature_tracker](https://github.com/ankelkoss/klt_feature_tracker) |
 | PULSAR | `3-PX4_Firmware/PULSAR_PX4` | https://github.com/lawrence-cn/PULSAR_PX4 | `c33728c192` | [ankelkoss/PULSAR_PX4](https://github.com/ankelkoss/PULSAR_PX4) |
 | PULSAR_PX4 | `Tools/flightgear_bridge` | https://github.com/PX4/PX4-FlightGear-Bridge.git | `44b51d5b1c` | [ankelkoss/PX4-FlightGear-Bridge](https://github.com/ankelkoss/PX4-FlightGear-Bridge) |
 | PULSAR_PX4 | `Tools/jMAVSim` | https://github.com/PX4/jMAVSim.git | `14ce7868fb` | [ankelkoss/jMAVSim](https://github.com/ankelkoss/jMAVSim) |
@@ -47,18 +48,20 @@
 | PULSAR_PX4 | `src/lib/ecl` | https://github.com/PX4/ecl.git | `5ead6fbf47` | [ankelkoss/ecl](https://github.com/ankelkoss/ecl) |
 | PULSAR_PX4 | `src/lib/matrix` | https://github.com/PX4/Matrix.git | `84014f10b9` | [ankelkoss/Matrix](https://github.com/ankelkoss/Matrix) |
 | PULSAR_PX4 | `src/modules/micrortps_bridge/micro-CDR` | https://github.com/PX4/micro-CDR.git | `56b2696e4a` | [ankelkoss/micro-CDR](https://github.com/ankelkoss/micro-CDR) |
-| PX4-FlightGear-Bridge | `models/Rascal` | https://github.com/ThunderFly-aerospace/FlightGear-Rascal.git | `cbdb2fc7dd` | **нет в архиве** |
-| PX4-FlightGear-Bridge | `models/TF-G1` | https://github.com/ThunderFly-aerospace/FlightGear-TF-G1.git | `fdb6dd685f` | **нет в архиве** |
-| PX4-FlightGear-Bridge | `models/TF-G2` | https://github.com/ThunderFly-aerospace/FlightGear-TF-G2.git | `9952941353` | **нет в архиве** |
-| PX4-FlightGear-Bridge | `models/TF-R1` | https://github.com/ThunderFly-aerospace/FlightGear-TF-R1.git | `158e429a01` | **нет в архиве** |
-| sitl_gazebo | `external/OpticalFlow` | https://github.com/PX4/OpticalFlow.git | `28ef45c1fc` | **нет в архиве** |
+| PX4-FlightGear-Bridge | `models/Rascal` | https://github.com/ThunderFly-aerospace/FlightGear-Rascal.git | `cbdb2fc7dd` | [ankelkoss/FlightGear-Rascal](https://github.com/ankelkoss/FlightGear-Rascal) |
+| PX4-FlightGear-Bridge | `models/TF-G1` | https://github.com/ThunderFly-aerospace/FlightGear-TF-G1.git | `fdb6dd685f` | [ankelkoss/FlightGear-TF-G1](https://github.com/ankelkoss/FlightGear-TF-G1) |
+| PX4-FlightGear-Bridge | `models/TF-G2` | https://github.com/ThunderFly-aerospace/FlightGear-TF-G2.git | `9952941353` | [ankelkoss/FlightGear-TF-G2](https://github.com/ankelkoss/FlightGear-TF-G2) |
+| PX4-FlightGear-Bridge | `models/TF-R1` | https://github.com/ThunderFly-aerospace/FlightGear-TF-R1.git | `158e429a01` | [ankelkoss/FlightGear-TF-R1](https://github.com/ankelkoss/FlightGear-TF-R1) |
+| sitl_gazebo | `external/OpticalFlow` | https://github.com/PX4/OpticalFlow.git | `28ef45c1fc` | [ankelkoss/OpticalFlow](https://github.com/ankelkoss/OpticalFlow) |
 | tcnn_binding | `submodules/tiny-cuda-nn` | https://github.com/NVlabs/tiny-cuda-nn | `c91138bcd4` | [ankelkoss/tiny-cuda-nn](https://github.com/ankelkoss/tiny-cuda-nn) |
-| tiny-cuda-nn | `dependencies/cmrc` | https://github.com/vector-of-bool/cmrc | `952ffddba7` | **нет в архиве** |
-| tiny-cuda-nn | `dependencies/cutlass` | https://github.com/NVIDIA/cutlass | `82f5075946` | **нет в архиве** |
-| tiny-cuda-nn | `dependencies/fmt` | https://github.com/fmtlib/fmt | `fa2eb2d2e3` | **нет в архиве** |
-| uavcan | `dsdl` | https://github.com/dronecan/DSDL | `5d303e1a9e` | **нет в архиве** |
-| uavcan | `libuavcan/dsdl_compiler/pyuavcan` | https://github.com/dronecan/pydronecan | `7aed0a9705` | **нет в архиве** |
+| tiny-cuda-nn | `dependencies/cmrc` | https://github.com/vector-of-bool/cmrc | `952ffddba7` | [ankelkoss/cmrc](https://github.com/ankelkoss/cmrc) |
+| tiny-cuda-nn | `dependencies/cutlass` | https://github.com/NVIDIA/cutlass | `82f5075946` | [ankelkoss/cutlass](https://github.com/ankelkoss/cutlass) |
+| tiny-cuda-nn | `dependencies/fmt` | https://github.com/fmtlib/fmt | `fa2eb2d2e3` | [ankelkoss/fmt](https://github.com/ankelkoss/fmt) |
+| uavcan | `dsdl` | https://github.com/dronecan/DSDL | `5d303e1a9e` | [ankelkoss/DSDL](https://github.com/ankelkoss/DSDL) |
+| uavcan | `libuavcan/dsdl_compiler/pyuavcan` | https://github.com/dronecan/pydronecan | `7aed0a9705` | [ankelkoss/pydronecan](https://github.com/ankelkoss/pydronecan) |
 
-В архиве есть 41 из 53. Отсутствуют 12: все они — вложенные зависимости дополнительных форков.
+Все 54 ссылки ведут на репозитории из архива.
 
-Таблица составлена по commit-ам из `archive-index.json`. Родитель может закреплять другой commit вложенного проекта, и внутри отсутствующих зависимостей бывают свои submodules (например, `ethz-ait/klt_feature_tracker` внутри `PX4/OpticalFlow`).
+Таблица показывает прямые submodules на commit-ах из `archive-index.json`. Закреплённые commit-ы вложенных проектов часто старее и ссылаются на прежние адреса; эти цепочки тоже пройдены, адреса для них есть в [tools/archive-mirrors.gitconfig](../tools/archive-mirrors.gitconfig).
+
+Три commit-а прошивки PULSAR не закреплены ветками в форках, см. раздел 5 [руководства](../ARCHIVE-GUIDE.md).

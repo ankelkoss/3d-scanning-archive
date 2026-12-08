@@ -2117,5 +2117,14 @@
       "reason": "compressed size 13 557 728 242 bytes exceeds available local disk and release limits; Docker Hub API metadata saved in the private registry"
     }
   ],
-  "generated_at_additions": "2026-12-07T08:41:09.944363+00:00"
+  "generated_at_additions": "2026-12-08T13:24:31.822447+00:00",
+  "additional_forks_2026_12_08": {
+    "forks": 22,
+    "branches": 324,
+    "tags": 326,
+    "missing_refs": 0,
+    "divergent_refs": 0,
+    "upstream_ahead": [],
+    "note": "External build dependencies and nested submodules"
+  }
 }

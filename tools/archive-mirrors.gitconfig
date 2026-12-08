@@ -2,6 +2,10 @@
 # Использование (путь к этому файлу обязательно полный):
 #   git -c include.path=C:/путь/archive-mirrors.gitconfig clone --recurse-submodules https://github.com/hku-mars/M2Mapping
 # Глобальные настройки Git не меняются.
+#
+# Git сравнивает только начало адреса. Поэтому чужой репозиторий, имя которого начинается так же,
+# как у архивного (например, osqp/osqp-python), тоже подменится и не склонируется.
+# Известные случаи перечислены в конце файла и оставлены как есть. Для нового добавьте туда такую же пару строк.
 [url "https://github.com/ankelkoss/BALM"]
 	insteadOf = https://github.com/hku-mars/BALM
 	insteadOf = https://github.com/hku-mars/BALM.git
@@ -25,12 +29,18 @@
 	insteadOf = https://github.com/ATLFlight/cmake_hexagon.git
 	insteadOf = https://github.com/PX4/cmake_hexagon
 	insteadOf = https://github.com/PX4/cmake_hexagon.git
+[url "https://github.com/ankelkoss/cmrc"]
+	insteadOf = https://github.com/vector-of-bool/cmrc
+	insteadOf = https://github.com/vector-of-bool/cmrc.git
 [url "https://github.com/ankelkoss/cub"]
 	insteadOf = https://github.com/NVIDIA/cub
 	insteadOf = https://github.com/NVIDIA/cub.git
 [url "https://github.com/ankelkoss/CuMCubes"]
 	insteadOf = https://github.com/lzhnb/CuMCubes
 	insteadOf = https://github.com/lzhnb/CuMCubes.git
+[url "https://github.com/ankelkoss/cutlass"]
+	insteadOf = https://github.com/NVIDIA/cutlass
+	insteadOf = https://github.com/NVIDIA/cutlass.git
 [url "https://github.com/ankelkoss/D-Map"]
 	insteadOf = https://github.com/hku-mars/D-Map
 	insteadOf = https://github.com/hku-mars/D-Map.git
@@ -40,6 +50,11 @@
 [url "https://github.com/ankelkoss/decentralized_loam"]
 	insteadOf = https://github.com/hku-mars/decentralized_loam
 	insteadOf = https://github.com/hku-mars/decentralized_loam.git
+[url "https://github.com/ankelkoss/DSDL"]
+	insteadOf = https://github.com/UAVCAN/dsdl
+	insteadOf = https://github.com/UAVCAN/dsdl.git
+	insteadOf = https://github.com/dronecan/DSDL
+	insteadOf = https://github.com/dronecan/DSDL.git
 [url "https://github.com/ankelkoss/dspal"]
 	insteadOf = https://github.com/ATLFlight/dspal
 	insteadOf = https://github.com/ATLFlight/dspal.git
@@ -72,12 +87,33 @@
 [url "https://github.com/ankelkoss/FAST_LIO_LOCALIZATION"]
 	insteadOf = https://github.com/HViktorTsoi/FAST_LIO_LOCALIZATION
 	insteadOf = https://github.com/HViktorTsoi/FAST_LIO_LOCALIZATION.git
+[url "https://github.com/ankelkoss/FlightGear-Rascal"]
+	insteadOf = https://github.com/ThunderFly-aerospace/FlightGear-Rascal
+	insteadOf = https://github.com/ThunderFly-aerospace/FlightGear-Rascal.git
+[url "https://github.com/ankelkoss/FlightGear-TF-G1"]
+	insteadOf = https://github.com/ThunderFly-aerospace/FlightGear-TF-G1
+	insteadOf = https://github.com/ThunderFly-aerospace/FlightGear-TF-G1.git
+[url "https://github.com/ankelkoss/FlightGear-TF-G2"]
+	insteadOf = https://github.com/ThunderFly-aerospace/FlightGear-TF-G2
+	insteadOf = https://github.com/ThunderFly-aerospace/FlightGear-TF-G2.git
+[url "https://github.com/ankelkoss/FlightGear-TF-R1"]
+	insteadOf = https://github.com/ThunderFly-aerospace/FlightGear-TF-R1
+	insteadOf = https://github.com/ThunderFly-aerospace/FlightGear-TF-R1.git
+[url "https://github.com/ankelkoss/fmt"]
+	insteadOf = https://github.com/fmtlib/fmt
+	insteadOf = https://github.com/fmtlib/fmt.git
+[url "https://github.com/ankelkoss/geometry2"]
+	insteadOf = https://github.com/BadgerTechnologies/geometry2
+	insteadOf = https://github.com/BadgerTechnologies/geometry2.git
 [url "https://github.com/ankelkoss/glm"]
 	insteadOf = https://github.com/g-truc/glm
 	insteadOf = https://github.com/g-truc/glm.git
 [url "https://github.com/ankelkoss/Global-LVBA"]
 	insteadOf = https://github.com/xuankuzcr/Global-LVBA
 	insteadOf = https://github.com/xuankuzcr/Global-LVBA.git
+[url "https://github.com/ankelkoss/gnss_comm"]
+	insteadOf = https://github.com/HKUST-Aerial-Robotics/gnss_comm
+	insteadOf = https://github.com/HKUST-Aerial-Robotics/gnss_comm.git
 [url "https://github.com/ankelkoss/GpsDrivers"]
 	insteadOf = https://github.com/PX4/GpsDrivers
 	insteadOf = https://github.com/PX4/GpsDrivers.git
@@ -92,6 +128,9 @@
 [url "https://github.com/ankelkoss/gsplat_cpp"]
 	insteadOf = https://github.com/jianhengLiu/gsplat_cpp
 	insteadOf = https://github.com/jianhengLiu/gsplat_cpp.git
+[url "https://github.com/ankelkoss/gtsam"]
+	insteadOf = https://github.com/borglab/gtsam
+	insteadOf = https://github.com/borglab/gtsam.git
 [url "https://github.com/ankelkoss/Handheld_ws"]
 	insteadOf = https://github.com/xuankuzcr/Handheld_ws
 	insteadOf = https://github.com/xuankuzcr/Handheld_ws.git
@@ -113,6 +152,12 @@
 [url "https://github.com/ankelkoss/ImMesh_release"]
 	insteadOf = https://github.com/ziv-lin/ImMesh_release
 	insteadOf = https://github.com/ziv-lin/ImMesh_release.git
+[url "https://github.com/ankelkoss/IPC"]
+	insteadOf = https://github.com/hku-mars/IPC
+	insteadOf = https://github.com/hku-mars/IPC.git
+[url "https://github.com/ankelkoss/jMAVlib"]
+	insteadOf = https://github.com/PX4/jMAVlib
+	insteadOf = https://github.com/PX4/jMAVlib.git
 [url "https://github.com/ankelkoss/jMAVSim"]
 	insteadOf = https://github.com/PX4/jMAVSim
 	insteadOf = https://github.com/PX4/jMAVSim.git
@@ -125,6 +170,11 @@
 [url "https://github.com/ankelkoss/kaolin_wisp_cpp"]
 	insteadOf = https://github.com/jianhengLiu/kaolin_wisp_cpp
 	insteadOf = https://github.com/jianhengLiu/kaolin_wisp_cpp.git
+[url "https://github.com/ankelkoss/klt_feature_tracker"]
+	insteadOf = https://github.com/PX4/klt_feature_tracker
+	insteadOf = https://github.com/PX4/klt_feature_tracker.git
+	insteadOf = https://github.com/ethz-ait/klt_feature_tracker
+	insteadOf = https://github.com/ethz-ait/klt_feature_tracker.git
 [url "https://github.com/ankelkoss/kplanes"]
 	insteadOf = https://github.com/liruilong940607/kplanes
 	insteadOf = https://github.com/liruilong940607/kplanes.git
@@ -226,6 +276,21 @@
 [url "https://github.com/ankelkoss/NuttX-apps"]
 	insteadOf = https://github.com/PX4/NuttX-apps
 	insteadOf = https://github.com/PX4/NuttX-apps.git
+[url "https://github.com/ankelkoss/OpticalFlow"]
+	insteadOf = https://github.com/PX4/OpticalFlow
+	insteadOf = https://github.com/PX4/OpticalFlow.git
+	insteadOf = https://github.com/PX4/PX4-OpticalFlow
+	insteadOf = https://github.com/PX4/PX4-OpticalFlow.git
+[url "https://github.com/ankelkoss/osqp"]
+	insteadOf = https://github.com/osqp/osqp
+	insteadOf = https://github.com/osqp/osqp.git
+	insteadOf = https://github.com/oxfordcontrol/osqp
+	insteadOf = https://github.com/oxfordcontrol/osqp.git
+[url "https://github.com/ankelkoss/osqp-eigen"]
+	insteadOf = https://github.com/gbionics/osqp-eigen
+	insteadOf = https://github.com/gbionics/osqp-eigen.git
+	insteadOf = https://github.com/robotology/osqp-eigen
+	insteadOf = https://github.com/robotology/osqp-eigen.git
 [url "https://github.com/ankelkoss/our_sensor_suit"]
 	insteadOf = https://github.com/xuankuzcr/our_sensor_suit
 	insteadOf = https://github.com/xuankuzcr/our_sensor_suit.git
@@ -247,6 +312,19 @@
 [url "https://github.com/ankelkoss/pycolmap"]
 	insteadOf = https://github.com/rmbrualla/pycolmap
 	insteadOf = https://github.com/rmbrualla/pycolmap.git
+[url "https://github.com/ankelkoss/pydronecan"]
+	insteadOf = https://github.com/UAVCAN/pyuavcan
+	insteadOf = https://github.com/UAVCAN/pyuavcan.git
+	insteadOf = https://github.com/dronecan/pydronecan
+	insteadOf = https://github.com/dronecan/pydronecan.git
+[url "https://github.com/ankelkoss/pytorch-ssim"]
+	insteadOf = https://github.com/Po-Hsun-Su/pytorch-ssim
+	insteadOf = https://github.com/Po-Hsun-Su/pytorch-ssim.git
+[url "https://github.com/ankelkoss/qdldl"]
+	insteadOf = https://github.com/osqp/qdldl
+	insteadOf = https://github.com/osqp/qdldl.git
+	insteadOf = https://github.com/oxfordcontrol/qdldl
+	insteadOf = https://github.com/oxfordcontrol/qdldl.git
 [url "https://github.com/ankelkoss/r2live"]
 	insteadOf = https://github.com/hku-mars/r2live
 	insteadOf = https://github.com/hku-mars/r2live.git
@@ -299,6 +377,12 @@
 [url "https://github.com/ankelkoss/slope_inspection"]
 	insteadOf = https://github.com/hku-mars/slope_inspection
 	insteadOf = https://github.com/hku-mars/slope_inspection.git
+[url "https://github.com/ankelkoss/Sophus"]
+	insteadOf = https://github.com/strasdat/Sophus
+	insteadOf = https://github.com/strasdat/Sophus.git
+[url "https://github.com/ankelkoss/Sophus_bitcat-tech"]
+	insteadOf = https://github.com/bitcat-tech/Sophus
+	insteadOf = https://github.com/bitcat-tech/Sophus.git
 [url "https://github.com/ankelkoss/SpaRV"]
 	insteadOf = https://github.com/hku-mars/SpaRV
 	insteadOf = https://github.com/hku-mars/SpaRV.git
@@ -352,3 +436,10 @@
 [url "https://github.com/ankelkoss/VoxelMap"]
 	insteadOf = https://github.com/hku-mars/VoxelMap
 	insteadOf = https://github.com/hku-mars/VoxelMap.git
+# Не архивированы: адрес «подменяется» сам на себя, чтобы его не перехватило более короткое правило.
+[url "https://github.com/osqp/osqp-python"]
+	insteadOf = https://github.com/osqp/osqp-python
+[url "https://github.com/osqp/osqp_benchmarks"]
+	insteadOf = https://github.com/osqp/osqp_benchmarks
+[url "https://github.com/osqp/qdldl-python"]
+	insteadOf = https://github.com/osqp/qdldl-python
